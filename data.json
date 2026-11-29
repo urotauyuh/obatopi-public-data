@@ -4450,14 +4450,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-11-28T15:37:14.928847+00:00",
+          "checkedAt": "2026-11-29T15:35:07.487602+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-11-28T15:37:14.928847+00:00",
+          "checkedAt": "2026-11-29T15:35:07.487602+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -4491,8 +4491,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-11-28T15:37:14.928847+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:14.928847+00:00",
+        "matchesCheckedAt": "2026-11-29T15:35:07.487602+00:00",
+        "standingsCheckedAt": "2026-11-29T15:35:07.487602+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -5721,14 +5721,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-11-28T15:37:14.928847+00:00",
+          "checkedAt": "2026-11-29T15:35:07.487602+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-11-28T15:37:14.928847+00:00",
+          "checkedAt": "2026-11-29T15:35:07.487602+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -5762,8 +5762,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-11-28T15:37:14.928847+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:14.928847+00:00",
+        "matchesCheckedAt": "2026-11-29T15:35:07.487602+00:00",
+        "standingsCheckedAt": "2026-11-29T15:35:07.487602+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -11147,7 +11147,7 @@
           "cn-auto-standings-6ad30108ad4833475faf43c2"
         ],
         "sourceUpdatedLabel": "公式更新日時の表示なし",
-        "checkedAt": "2026-11-28T15:37:15.419590+00:00"
+        "checkedAt": "2026-11-29T15:35:07.757513+00:00"
       },
       "events": [
         {
@@ -11257,28 +11257,28 @@
           "title": "中国公式：常规赛-瑞士轮",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6aba339090913e8f755fc7b4",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-11-28T15:37:15.419590+00:00"
+          "checkedAt": "2026-11-29T15:35:07.757513+00:00"
         },
         {
           "id": "cn-auto-6ad30108ad4833475faf43c2",
           "title": "中国公式：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-11-28T15:37:15.419590+00:00"
+          "checkedAt": "2026-11-29T15:35:07.757513+00:00"
         },
         {
           "id": "cn-auto-6ae721fdaaa57cd583a8c970",
           "title": "中国公式：季后赛",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=playoffs&match_uuid=6ae721fdaaa57cd583a8c970",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-11-28T15:37:15.419590+00:00"
+          "checkedAt": "2026-11-29T15:35:07.757513+00:00"
         },
         {
           "id": "cn-auto-standings-6ad30108ad4833475faf43c2",
           "title": "中国公式順位：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/team_statistics?match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-11-28T15:37:15.419590+00:00"
+          "checkedAt": "2026-11-29T15:35:07.757513+00:00"
         }
       ],
       "platforms": [
@@ -11311,8 +11311,8 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-11-28T15:37:15.419590+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:15.419590+00:00",
+        "matchesCheckedAt": "2026-11-29T15:35:07.757513+00:00",
+        "standingsCheckedAt": "2026-11-29T15:35:07.757513+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "standingsTeamCount": 6,
         "sourceType": "official"
@@ -14704,9 +14704,14 @@
     }
   },
   "refresh": {
-    "attemptedAt": "2026-11-28T15:37:14.928847+00:00",
-    "completedAt": "2026-11-28T15:37:20.246702+00:00",
-    "errors": {},
+    "attemptedAt": "2026-11-29T15:35:07.487602+00:00",
+    "completedAt": "2026-11-29T15:35:11.650498+00:00",
+    "errors": {
+      "jp": "KeyError: 'data'",
+      "kr": "KeyError: 'data'",
+      "pac": "KeyError: 'data'",
+      "asia": "KeyError: 'data'"
+    },
     "aiCalls": 0,
     "automatedRegions": [
       "na",
