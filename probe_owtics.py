@@ -32,6 +32,20 @@ def decode_html(text):
             result.extend(decode(ref) for ref in value)
             return result
         return value
-    return decode(0)['loaderData']['app/routes/esports/tournament.$slug']['data']['competitionBySlug']
-
-
+    root = decode(0)['loaderData']
+    # React Router may inline the competition or wrap it inside a query.
+    stack = [root]
+    visited = set()
+    while stack:
+        obj = stack.pop()
+        if id(obj) in visited:
+            continue
+        visited.add(id(obj))
+        if isinstance(obj, dict):
+            if {'matches','teams','phases','startDate'} <= obj.keys():
+                return obj
+            stack.extend(obj.values())
+        elif isinstance(obj, list):
+            stack.extend(obj)
+    keys = [list(v)[:18] for v in root.values() if isinstance(v, dict)]
+    raise ValueError('No competition record, loader fields: '+str(keys)[:380])
