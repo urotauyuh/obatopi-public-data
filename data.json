@@ -1293,7 +1293,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-21T09:00:00+00:00"
+          "scheduledAt": "2026-09-21T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcxNg",
@@ -1313,7 +1313,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-21T10:25:00+00:00"
+          "scheduledAt": "2026-09-21T10:25:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcxNw",
@@ -1333,7 +1333,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-21T12:50:00+00:00"
+          "scheduledAt": "2026-09-21T12:50:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcxOA",
@@ -1353,7 +1353,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-22T09:00:00+00:00"
+          "scheduledAt": "2026-09-22T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcxOQ",
@@ -1373,7 +1373,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-22T10:20:00+00:00"
+          "scheduledAt": "2026-09-22T10:20:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyMA",
@@ -1393,7 +1393,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-22T11:35:00+00:00"
+          "scheduledAt": "2026-09-22T11:35:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyMQ",
@@ -1413,7 +1413,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-28T09:00:00+00:00"
+          "scheduledAt": "2026-09-28T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyMg",
@@ -1433,7 +1433,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-28T10:30:00+00:00"
+          "scheduledAt": "2026-09-28T10:30:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyMw",
@@ -1453,7 +1453,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-28T12:00:00+00:00"
+          "scheduledAt": "2026-09-28T12:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyNA",
@@ -1473,7 +1473,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-29T09:00:00+00:00"
+          "scheduledAt": "2026-09-29T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyNQ",
@@ -1493,7 +1493,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-29T11:15:00+00:00"
+          "scheduledAt": "2026-09-29T11:15:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyNg",
@@ -1513,7 +1513,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-09-29T12:00:00+00:00"
+          "scheduledAt": "2026-09-29T12:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyNw",
@@ -1533,7 +1533,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-05T09:00:00+00:00"
+          "scheduledAt": "2026-10-05T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyOA",
@@ -1553,7 +1553,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-05T10:05:00+00:00"
+          "scheduledAt": "2026-10-05T10:05:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjcyOQ",
@@ -1573,7 +1573,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-05T11:20:00+00:00"
+          "scheduledAt": "2026-10-05T11:20:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczMQ",
@@ -1593,7 +1593,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-06T09:00:00+00:00"
+          "scheduledAt": "2026-10-06T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczMA",
@@ -1613,7 +1613,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-06T10:45:00+00:00"
+          "scheduledAt": "2026-10-06T10:45:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczMg",
@@ -1633,7 +1633,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-06T11:55:00+00:00"
+          "scheduledAt": "2026-10-06T11:55:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczMw",
@@ -1653,7 +1653,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-12T09:00:00+00:00"
+          "scheduledAt": "2026-10-12T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczNA",
@@ -1673,7 +1673,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-12T11:00:00+00:00"
+          "scheduledAt": "2026-10-12T11:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczNQ",
@@ -1693,7 +1693,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-12T12:50:00+00:00"
+          "scheduledAt": "2026-10-12T12:50:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczNg",
@@ -1713,7 +1713,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-13T09:00:00+00:00"
+          "scheduledAt": "2026-10-13T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6MjczNw",
@@ -1733,7 +1733,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-13T10:20:00+00:00"
+          "scheduledAt": "2026-10-13T10:20:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6Mjg2Mg",
@@ -1753,7 +1753,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-13T11:55:00+00:00"
+          "scheduledAt": "2026-10-13T11:55:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6Mjg2Mw",
@@ -1773,7 +1773,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-14T09:00:00+00:00"
+          "scheduledAt": "2026-10-14T09:00:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6Mjg2NA",
@@ -1793,7 +1793,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-14T10:05:00+00:00"
+          "scheduledAt": "2026-10-14T10:05:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6Mjg2NQ",
@@ -1813,7 +1813,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-14T11:15:00+00:00"
+          "scheduledAt": "2026-10-14T11:15:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6Mjg2Ng",
@@ -1833,7 +1833,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-14T12:45:00+00:00"
+          "scheduledAt": "2026-10-14T12:45:00.000Z"
         },
         {
           "id": "jp-2026-s3-owtics-TWF0Y2g6Mjg2Nw",
@@ -1856,7 +1856,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-19T09:30:00+00:00",
+          "scheduledAt": "2026-10-19T09:30:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=pKHw7tl_4Jc"
         },
         {
@@ -1879,7 +1879,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-19T12:40:00+00:00",
+          "scheduledAt": "2026-10-19T12:40:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=pKHw7tl_4Jc"
         },
         {
@@ -1901,7 +1901,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-20T09:00:00+00:00",
+          "scheduledAt": "2026-10-20T09:00:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=CEbGW1zAJIo"
         },
         {
@@ -1924,7 +1924,7 @@
             "owtics-jp-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-20T12:00:00+00:00",
+          "scheduledAt": "2026-10-20T12:00:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=CEbGW1zAJIo"
         }
       ],
@@ -2059,7 +2059,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 JP",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-japan-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-11-28T15:37:19.205295+00:00",
+          "checkedAt": "2026-12-13T07:30:27.048663+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -2085,11 +2085,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-11-28T15:37:19.205295+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:19.205295+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:27.048663+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:27.048663+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-11-28T15:37:19.205295+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:30:27.048663+00:00",
         "supplementalMatchCount": 32,
         "resolvedMatchCount": 32,
         "unresolvedMatchIds": [],
@@ -2102,7 +2102,7 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": null,
           "phaseInfo": {
@@ -2111,10 +2111,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 2,
@@ -2126,7 +2124,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -2135,7 +2132,7 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": null,
           "phaseInfo": {
@@ -2144,10 +2141,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 5,
@@ -2159,7 +2154,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -2168,7 +2162,7 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": null,
           "phaseInfo": {
@@ -2177,10 +2171,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 3,
@@ -2192,7 +2184,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -2201,7 +2192,7 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": null,
           "phaseInfo": {
@@ -2210,10 +2201,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 7,
@@ -2224,11 +2213,9 @@
           "rank": 1,
           "position": 1,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkx",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkx"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -2237,7 +2224,7 @@
             "name": "99DIVINE",
             "abbreviation": "99D",
             "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
           "phaseInfo": {
@@ -2246,10 +2233,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 6,
@@ -2260,11 +2245,9 @@
           "rank": 2,
           "position": 2,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkx",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkx"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "99divine"
         },
         {
@@ -2273,7 +2256,7 @@
             "name": "99DIVINE",
             "abbreviation": "99D",
             "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
           "phaseInfo": {
@@ -2282,10 +2265,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -2297,7 +2278,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "99divine"
         },
         {
@@ -2306,7 +2286,7 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": null,
           "phaseInfo": {
@@ -2315,10 +2295,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 2,
@@ -2330,7 +2308,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -2339,7 +2316,7 @@
             "name": "99DIVINE",
             "abbreviation": "99D",
             "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
           "phaseInfo": {
@@ -2348,10 +2325,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -2363,7 +2338,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "99divine"
         },
         {
@@ -2372,7 +2346,7 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -2381,10 +2355,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -2396,7 +2368,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -2405,7 +2376,7 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -2414,10 +2385,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 5,
@@ -2428,11 +2397,9 @@
           "rank": 3,
           "position": 3,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkx",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkx"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -2441,7 +2408,7 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -2450,10 +2417,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -2465,7 +2430,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -2474,7 +2438,7 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": null,
           "phaseInfo": {
@@ -2483,10 +2447,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -2498,7 +2460,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -2507,7 +2468,7 @@
             "name": "Please Not Hero Ban",
             "abbreviation": "PNHB",
             "logoUrl": "https://assets.owtics.gg/team/please-not-hero-ban.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/please-not-hero-ban"
           },
           "group": null,
           "phaseInfo": {
@@ -2516,10 +2477,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -2531,7 +2490,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "please-not-hero-ban"
         },
         {
@@ -2540,7 +2498,7 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": null,
           "phaseInfo": {
@@ -2549,10 +2507,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -2564,7 +2520,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -2573,7 +2528,7 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -2582,10 +2537,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -2597,7 +2550,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -2606,7 +2558,7 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": null,
           "phaseInfo": {
@@ -2615,10 +2567,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 4,
@@ -2629,11 +2579,9 @@
           "rank": 4,
           "position": 4,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkx",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkx"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -2642,7 +2590,7 @@
             "name": "Lazuli",
             "abbreviation": "LZ",
             "logoUrl": "https://assets.owtics.gg/team/lazuli.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/lazuli"
           },
           "group": null,
           "phaseInfo": {
@@ -2651,10 +2599,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 3,
@@ -2665,11 +2611,9 @@
           "rank": 5,
           "position": 5,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjky",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjky"
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "lazuli"
         },
         {
@@ -2678,7 +2622,7 @@
             "name": "Uwinks",
             "abbreviation": "UWS",
             "logoUrl": "https://assets.owtics.gg/team/unwinks-ee03a954.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/uwinks"
           },
           "group": null,
           "phaseInfo": {
@@ -2687,10 +2631,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 1,
@@ -2702,7 +2644,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "uwinks"
         },
         {
@@ -2711,7 +2652,7 @@
             "name": "Lazuli",
             "abbreviation": "LZ",
             "logoUrl": "https://assets.owtics.gg/team/lazuli.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/lazuli"
           },
           "group": null,
           "phaseInfo": {
@@ -2720,10 +2661,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 2,
@@ -2735,7 +2674,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "lazuli"
         },
         {
@@ -2744,7 +2682,7 @@
             "name": "99DIVINE",
             "abbreviation": "99D",
             "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
           "phaseInfo": {
@@ -2753,10 +2691,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -2768,7 +2704,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "99divine"
         },
         {
@@ -2777,7 +2712,7 @@
             "name": "Uwinks",
             "abbreviation": "UWS",
             "logoUrl": "https://assets.owtics.gg/team/unwinks-ee03a954.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/uwinks"
           },
           "group": null,
           "phaseInfo": {
@@ -2786,10 +2721,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -2800,11 +2733,9 @@
           "rank": 6,
           "position": 6,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjky",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjky"
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "uwinks"
         },
         {
@@ -2813,7 +2744,7 @@
             "name": "Please Not Hero Ban",
             "abbreviation": "PNHB",
             "logoUrl": "https://assets.owtics.gg/team/please-not-hero-ban.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/please-not-hero-ban"
           },
           "group": null,
           "phaseInfo": {
@@ -2822,10 +2753,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 1,
@@ -2837,7 +2766,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "please-not-hero-ban"
         },
         {
@@ -2846,7 +2774,7 @@
             "name": "Please Not Hero Ban",
             "abbreviation": "PNHB",
             "logoUrl": "https://assets.owtics.gg/team/please-not-hero-ban.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/please-not-hero-ban"
           },
           "group": null,
           "phaseInfo": {
@@ -2855,10 +2783,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -2870,7 +2796,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "please-not-hero-ban"
         },
         {
@@ -2879,7 +2804,7 @@
             "name": "Lazuli",
             "abbreviation": "LZ",
             "logoUrl": "https://assets.owtics.gg/team/lazuli.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/lazuli"
           },
           "group": null,
           "phaseInfo": {
@@ -2888,10 +2813,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -2903,7 +2826,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "lazuli"
         },
         {
@@ -2912,7 +2834,7 @@
             "name": "Please Not Hero Ban",
             "abbreviation": "PNHB",
             "logoUrl": "https://assets.owtics.gg/team/please-not-hero-ban.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/please-not-hero-ban"
           },
           "group": null,
           "phaseInfo": {
@@ -2921,10 +2843,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 1,
@@ -2935,11 +2855,9 @@
           "rank": 7,
           "position": 7,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjky",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjky"
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "please-not-hero-ban"
         },
         {
@@ -2948,7 +2866,7 @@
             "name": "Uwinks",
             "abbreviation": "UWS",
             "logoUrl": "https://assets.owtics.gg/team/unwinks-ee03a954.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/uwinks"
           },
           "group": null,
           "phaseInfo": {
@@ -2957,10 +2875,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -2972,7 +2888,6 @@
           "position": 7,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "uwinks"
         },
         {
@@ -2981,7 +2896,7 @@
             "name": "Lazuli",
             "abbreviation": "LZ",
             "logoUrl": "https://assets.owtics.gg/team/lazuli.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/lazuli"
           },
           "group": null,
           "phaseInfo": {
@@ -2990,10 +2905,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 1,
@@ -3005,7 +2918,6 @@
           "position": 7,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "lazuli"
         },
         {
@@ -3014,7 +2926,7 @@
             "name": "Uwinks",
             "abbreviation": "UWS",
             "logoUrl": "https://assets.owtics.gg/team/unwinks-ee03a954.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/uwinks"
           },
           "group": null,
           "phaseInfo": {
@@ -3023,10 +2935,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -3038,7 +2948,6 @@
           "position": 7,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "uwinks"
         },
         {
@@ -3047,7 +2956,7 @@
             "name": "REVATI",
             "abbreviation": "REV",
             "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/revati"
           },
           "group": null,
           "phaseInfo": {
@@ -3056,10 +2965,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 0,
@@ -3071,7 +2978,6 @@
           "position": 8,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "revati"
         },
         {
@@ -3080,7 +2986,7 @@
             "name": "REVATI",
             "abbreviation": "REV",
             "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/revati"
           },
           "group": null,
           "phaseInfo": {
@@ -3089,10 +2995,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -3104,7 +3008,6 @@
           "position": 8,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "revati"
         },
         {
@@ -3113,7 +3016,7 @@
             "name": "REVATI",
             "abbreviation": "REV",
             "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/revati"
           },
           "group": null,
           "phaseInfo": {
@@ -3122,10 +3025,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 0,
@@ -3136,11 +3037,9 @@
           "rank": 8,
           "position": 8,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjky",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjky"
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "revati"
         },
         {
@@ -3149,7 +3048,7 @@
             "name": "REVATI",
             "abbreviation": "REV",
             "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/revati"
           },
           "group": null,
           "phaseInfo": {
@@ -3158,10 +3057,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -3173,7 +3070,6 @@
           "position": 8,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "revati"
         }
       ],
@@ -4450,14 +4346,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-13T05:48:24.884224+00:00",
+          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-13T05:48:24.884224+00:00",
+          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -4491,8 +4387,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-13T05:48:24.884224+00:00",
-        "standingsCheckedAt": "2026-12-13T05:48:24.884224+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:23.170073+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:23.170073+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -5721,14 +5617,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-13T05:48:24.884224+00:00",
+          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-13T05:48:24.884224+00:00",
+          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -5762,8 +5658,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-13T05:48:24.884224+00:00",
-        "standingsCheckedAt": "2026-12-13T05:48:24.884224+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:23.170073+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:23.170073+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -6693,7 +6589,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-02T08:00:00+00:00"
+          "scheduledAt": "2026-10-02T08:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2Mg",
@@ -6713,7 +6609,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-02T09:40:00+00:00"
+          "scheduledAt": "2026-10-02T09:40:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2Mw",
@@ -6733,7 +6629,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-02T11:15:00+00:00"
+          "scheduledAt": "2026-10-02T11:15:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2NA",
@@ -6753,7 +6649,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-03T06:00:00+00:00"
+          "scheduledAt": "2026-10-03T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2NQ",
@@ -6773,7 +6669,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-03T07:30:00+00:00"
+          "scheduledAt": "2026-10-03T07:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2Ng",
@@ -6793,7 +6689,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-03T09:25:00+00:00"
+          "scheduledAt": "2026-10-03T09:25:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2Nw",
@@ -6813,7 +6709,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-04T06:00:00+00:00"
+          "scheduledAt": "2026-10-04T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2OA",
@@ -6833,7 +6729,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-04T07:55:00+00:00"
+          "scheduledAt": "2026-10-04T07:55:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc2OQ",
@@ -6853,7 +6749,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-04T09:55:00+00:00"
+          "scheduledAt": "2026-10-04T09:55:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3MA",
@@ -6873,7 +6769,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-09T08:00:00+00:00"
+          "scheduledAt": "2026-10-09T08:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3MQ",
@@ -6893,7 +6789,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-09T09:30:00+00:00"
+          "scheduledAt": "2026-10-09T09:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3Mg",
@@ -6913,7 +6809,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-09T10:55:00+00:00"
+          "scheduledAt": "2026-10-09T10:55:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3Mw",
@@ -6933,7 +6829,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-10T06:00:00+00:00"
+          "scheduledAt": "2026-10-10T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3NA",
@@ -6953,7 +6849,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-10T08:15:00+00:00"
+          "scheduledAt": "2026-10-10T08:15:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3NQ",
@@ -6973,7 +6869,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-10T10:00:00+00:00"
+          "scheduledAt": "2026-10-10T10:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3Ng",
@@ -6993,7 +6889,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-11T06:00:00+00:00"
+          "scheduledAt": "2026-10-11T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3Nw",
@@ -7013,7 +6909,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-11T08:30:00+00:00"
+          "scheduledAt": "2026-10-11T08:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3OA",
@@ -7033,7 +6929,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-11T10:35:00+00:00"
+          "scheduledAt": "2026-10-11T10:35:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc3OQ",
@@ -7053,7 +6949,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-16T08:00:00+00:00"
+          "scheduledAt": "2026-10-16T08:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4MA",
@@ -7073,7 +6969,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-16T09:40:00+00:00"
+          "scheduledAt": "2026-10-16T09:40:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4MQ",
@@ -7093,7 +6989,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-16T11:10:00+00:00"
+          "scheduledAt": "2026-10-16T11:10:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4Mg",
@@ -7113,7 +7009,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-17T06:00:00+00:00"
+          "scheduledAt": "2026-10-17T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4Mw",
@@ -7133,7 +7029,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-17T08:35:00+00:00"
+          "scheduledAt": "2026-10-17T08:35:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4NA",
@@ -7153,7 +7049,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-17T10:05:00+00:00"
+          "scheduledAt": "2026-10-17T10:05:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4NQ",
@@ -7173,7 +7069,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-18T06:00:00+00:00"
+          "scheduledAt": "2026-10-18T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4Ng",
@@ -7193,7 +7089,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-18T07:30:00+00:00"
+          "scheduledAt": "2026-10-18T07:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4Nw",
@@ -7213,7 +7109,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-18T09:00:00+00:00"
+          "scheduledAt": "2026-10-18T09:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc4OA",
@@ -7234,7 +7130,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-23T08:00:00+00:00",
+          "scheduledAt": "2026-10-23T08:00:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=teJo1FwC6_8"
         },
         {
@@ -7256,7 +7152,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-23T09:25:00+00:00",
+          "scheduledAt": "2026-10-23T09:25:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=teJo1FwC6_8"
         },
         {
@@ -7278,7 +7174,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-23T10:45:00+00:00",
+          "scheduledAt": "2026-10-23T10:45:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=teJo1FwC6_8"
         },
         {
@@ -7302,7 +7198,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-24T06:00:00+00:00",
+          "scheduledAt": "2026-10-24T06:00:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=b0XgSOXbTgk"
         },
         {
@@ -7326,7 +7222,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-24T08:20:00+00:00",
+          "scheduledAt": "2026-10-24T08:20:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=b0XgSOXbTgk"
         },
         {
@@ -7350,7 +7246,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-24T10:10:00+00:00",
+          "scheduledAt": "2026-10-24T10:10:00.000Z",
           "archiveUrl": "https://www.youtube.com/watch?v=b0XgSOXbTgk"
         },
         {
@@ -7373,7 +7269,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-25T06:00:00+00:00"
+          "scheduledAt": "2026-10-25T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc5NQ",
@@ -7395,7 +7291,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-25T08:30:00+00:00"
+          "scheduledAt": "2026-10-25T08:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc5Ng",
@@ -7417,7 +7313,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-25T09:50:00+00:00"
+          "scheduledAt": "2026-10-25T09:50:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc5Nw",
@@ -7437,7 +7333,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-30T08:00:00+00:00"
+          "scheduledAt": "2026-10-30T08:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc5OA",
@@ -7457,7 +7353,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-30T09:25:00+00:00"
+          "scheduledAt": "2026-10-30T09:25:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6Mjc5OQ",
@@ -7477,7 +7373,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-30T10:45:00+00:00"
+          "scheduledAt": "2026-10-30T10:45:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwMA",
@@ -7497,7 +7393,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-31T06:00:00+00:00"
+          "scheduledAt": "2026-10-31T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwMQ",
@@ -7517,7 +7413,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-31T07:45:00+00:00"
+          "scheduledAt": "2026-10-31T07:45:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwMg",
@@ -7537,7 +7433,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-10-31T09:00:00+00:00"
+          "scheduledAt": "2026-10-31T09:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwMw",
@@ -7557,7 +7453,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-01T06:00:00+00:00"
+          "scheduledAt": "2026-11-01T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwNA",
@@ -7577,7 +7473,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-01T08:30:00+00:00"
+          "scheduledAt": "2026-11-01T08:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwNQ",
@@ -7597,7 +7493,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-01T10:45:00+00:00"
+          "scheduledAt": "2026-11-01T10:45:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwNg",
@@ -7617,7 +7513,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-06T08:00:00+00:00"
+          "scheduledAt": "2026-11-06T08:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwNw",
@@ -7637,7 +7533,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-06T10:30:00+00:00"
+          "scheduledAt": "2026-11-06T10:30:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwOA",
@@ -7657,7 +7553,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-07T06:00:00+00:00"
+          "scheduledAt": "2026-11-07T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgwOQ",
@@ -7677,7 +7573,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-07T08:20:00+00:00"
+          "scheduledAt": "2026-11-07T08:20:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgxMA",
@@ -7697,7 +7593,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-08T06:00:00+00:00"
+          "scheduledAt": "2026-11-08T06:00:00.000Z"
         },
         {
           "id": "kr-2026-s3-owtics-TWF0Y2g6MjgxMQ",
@@ -7717,7 +7613,7 @@
             "owtics-kr-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-08T08:45:00+00:00"
+          "scheduledAt": "2026-11-08T08:45:00.000Z"
         }
       ],
       "standings": {
@@ -7975,7 +7871,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 KR",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-korea-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-11-28T15:37:19.453031+00:00",
+          "checkedAt": "2026-12-13T07:30:27.489780+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -8001,11 +7897,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-11-28T15:37:19.453031+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:19.453031+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:27.489780+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:27.489780+00:00",
         "standingsTeamCount": 9,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-11-28T15:37:19.453031+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:30:27.489780+00:00",
         "supplementalMatchCount": 51,
         "resolvedMatchCount": 51,
         "unresolvedMatchIds": [],
@@ -8019,7 +7915,7 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
           "phaseInfo": {
@@ -8028,10 +7924,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 6,
@@ -8043,7 +7937,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -8052,7 +7945,7 @@
             "name": "Cheeseburger",
             "abbreviation": "CB",
             "logoUrl": "https://assets.owtics.gg/team/cheeseburger-9cd88458.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/cheeseburger"
           },
           "group": null,
           "phaseInfo": {
@@ -8061,10 +7954,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 2,
@@ -8076,7 +7967,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "cheeseburger"
         },
         {
@@ -8085,7 +7975,7 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
           "phaseInfo": {
@@ -8094,10 +7984,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 8,
@@ -8108,11 +7996,9 @@
           "rank": 1,
           "position": 1,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg1",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg1"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -8121,7 +8007,7 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
           "phaseInfo": {
@@ -8130,10 +8016,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 3,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 5,
           "wins": 3,
@@ -8144,11 +8028,9 @@
           "rank": 1,
           "position": 1,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkw",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkw"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -8157,7 +8039,7 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
           "phaseInfo": {
@@ -8166,10 +8048,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 4,
@@ -8181,7 +8061,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -8190,7 +8069,7 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
           "phaseInfo": {
@@ -8199,10 +8078,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 2,
@@ -8214,7 +8091,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -8223,7 +8099,7 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": null,
           "phaseInfo": {
@@ -8232,10 +8108,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 7,
@@ -8246,11 +8120,9 @@
           "rank": 2,
           "position": 2,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg1",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg1"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -8259,7 +8131,7 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": null,
           "phaseInfo": {
@@ -8268,10 +8140,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 3,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 5,
           "wins": 2,
@@ -8282,11 +8152,9 @@
           "rank": 2,
           "position": 2,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkw",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkw"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -8295,7 +8163,7 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": null,
           "phaseInfo": {
@@ -8304,10 +8172,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 4,
@@ -8319,7 +8185,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -8328,7 +8193,7 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": null,
           "phaseInfo": {
@@ -8337,10 +8202,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 6,
@@ -8352,7 +8215,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -8361,7 +8223,7 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": null,
           "phaseInfo": {
@@ -8370,10 +8232,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 4,
@@ -8385,7 +8245,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -8394,7 +8253,7 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": null,
           "phaseInfo": {
@@ -8403,10 +8262,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 6,
@@ -8417,11 +8274,9 @@
           "rank": 3,
           "position": 3,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg1",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg1"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -8430,7 +8285,7 @@
             "name": "Cheeseburger",
             "abbreviation": "CB",
             "logoUrl": "https://assets.owtics.gg/team/cheeseburger-9cd88458.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/cheeseburger"
           },
           "group": null,
           "phaseInfo": {
@@ -8439,10 +8294,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 3,
@@ -8454,7 +8307,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "cheeseburger"
         },
         {
@@ -8463,7 +8315,7 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": null,
           "phaseInfo": {
@@ -8472,10 +8324,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 2,
@@ -8487,7 +8337,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -8496,7 +8345,7 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": null,
           "phaseInfo": {
@@ -8505,10 +8354,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 3,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 5,
           "wins": 1,
@@ -8519,11 +8366,9 @@
           "rank": 3,
           "position": 3,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkw",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkw"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -8532,7 +8377,7 @@
             "name": "Cheeseburger",
             "abbreviation": "CB",
             "logoUrl": "https://assets.owtics.gg/team/cheeseburger-9cd88458.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/cheeseburger"
           },
           "group": null,
           "phaseInfo": {
@@ -8541,10 +8386,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 3,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 5,
           "wins": 0,
@@ -8555,11 +8398,9 @@
           "rank": 4,
           "position": 4,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjkw",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjkw"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "cheeseburger"
         },
         {
@@ -8568,7 +8409,7 @@
             "name": "Cheeseburger",
             "abbreviation": "CB",
             "logoUrl": "https://assets.owtics.gg/team/cheeseburger-9cd88458.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/cheeseburger"
           },
           "group": null,
           "phaseInfo": {
@@ -8577,10 +8418,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 4,
@@ -8592,7 +8431,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "cheeseburger"
         },
         {
@@ -8601,7 +8439,7 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": null,
           "phaseInfo": {
@@ -8610,10 +8448,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -8625,7 +8461,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -8634,7 +8469,7 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": null,
           "phaseInfo": {
@@ -8643,10 +8478,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -8658,7 +8491,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -8667,7 +8499,7 @@
             "name": "Cheeseburger",
             "abbreviation": "CB",
             "logoUrl": "https://assets.owtics.gg/team/cheeseburger-9cd88458.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/cheeseburger"
           },
           "group": null,
           "phaseInfo": {
@@ -8676,10 +8508,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 5,
@@ -8690,11 +8520,9 @@
           "rank": 4,
           "position": 4,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg1",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg1"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "cheeseburger"
         },
         {
@@ -8703,7 +8531,7 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": null,
           "phaseInfo": {
@@ -8712,10 +8540,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -8727,7 +8553,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -8736,7 +8561,7 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": null,
           "phaseInfo": {
@@ -8745,10 +8570,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 4,
@@ -8759,11 +8582,9 @@
           "rank": 5,
           "position": 5,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg2",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg2"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -8772,7 +8593,7 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": null,
           "phaseInfo": {
@@ -8781,10 +8602,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -8796,7 +8615,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -8805,7 +8623,7 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": null,
           "phaseInfo": {
@@ -8814,10 +8632,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -8829,7 +8645,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -8838,7 +8653,7 @@
             "name": "O2 Blast",
             "abbreviation": "O2",
             "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
           "phaseInfo": {
@@ -8847,10 +8662,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 1,
@@ -8862,7 +8675,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "o2-blast"
         },
         {
@@ -8871,7 +8683,7 @@
             "name": "O2 Blast",
             "abbreviation": "O2",
             "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
           "phaseInfo": {
@@ -8880,10 +8692,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -8895,7 +8705,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "o2-blast"
         },
         {
@@ -8904,7 +8713,7 @@
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
             "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
           "phaseInfo": {
@@ -8913,10 +8722,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -8927,11 +8734,9 @@
           "rank": 6,
           "position": 6,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg2",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg2"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seiji-esports"
         },
         {
@@ -8940,7 +8745,7 @@
             "name": "O2 Blast",
             "abbreviation": "O2",
             "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
           "phaseInfo": {
@@ -8949,10 +8754,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -8964,7 +8767,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "o2-blast"
         },
         {
@@ -8973,7 +8775,7 @@
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
             "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -8982,10 +8784,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -8996,11 +8796,9 @@
           "rank": 7,
           "position": 7,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg2",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg2"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "rode-zanside-gaming"
         },
         {
@@ -9009,7 +8807,7 @@
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
             "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
           "phaseInfo": {
@@ -9018,10 +8816,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -9033,7 +8829,6 @@
           "position": 7,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seiji-esports"
         },
         {
@@ -9042,7 +8837,7 @@
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
             "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
           "phaseInfo": {
@@ -9051,10 +8846,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 1,
@@ -9066,7 +8859,6 @@
           "position": 7,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seiji-esports"
         },
         {
@@ -9075,7 +8867,7 @@
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
             "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -9084,10 +8876,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -9099,7 +8889,6 @@
           "position": 7,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "rode-zanside-gaming"
         },
         {
@@ -9108,7 +8897,7 @@
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
             "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -9117,10 +8906,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -9132,7 +8919,6 @@
           "position": 8,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "rode-zanside-gaming"
         },
         {
@@ -9141,7 +8927,7 @@
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
             "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
           "phaseInfo": {
@@ -9150,10 +8936,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 1,
@@ -9165,7 +8949,6 @@
           "position": 8,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "rode-zanside-gaming"
         },
         {
@@ -9174,7 +8957,7 @@
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
             "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
           "phaseInfo": {
@@ -9183,10 +8966,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -9198,7 +8979,6 @@
           "position": 8,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seiji-esports"
         },
         {
@@ -9207,7 +8987,7 @@
             "name": "O2 Blast",
             "abbreviation": "O2",
             "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
           "phaseInfo": {
@@ -9216,10 +8996,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 1,
@@ -9230,11 +9008,9 @@
           "rank": 8,
           "position": 8,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg2",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg2"
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "o2-blast"
         },
         {
@@ -9243,7 +9019,7 @@
             "name": "POKER FACE",
             "abbreviation": "PF",
             "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
           "phaseInfo": {
@@ -9252,10 +9028,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -9267,7 +9041,6 @@
           "position": 9,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "poker-face"
         },
         {
@@ -9276,7 +9049,7 @@
             "name": "POKER FACE",
             "abbreviation": "PF",
             "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
           "phaseInfo": {
@@ -9285,10 +9058,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 4,
           "wins": 1,
@@ -9299,11 +9070,9 @@
           "rank": 9,
           "position": 9,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjg3",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjg3"
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "poker-face"
         },
         {
@@ -9312,7 +9081,7 @@
             "name": "POKER FACE",
             "abbreviation": "PF",
             "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
           "phaseInfo": {
@@ -9321,10 +9090,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -9336,7 +9103,6 @@
           "position": 9,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "poker-face"
         },
         {
@@ -9345,7 +9111,7 @@
             "name": "POKER FACE",
             "abbreviation": "PF",
             "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
           "phaseInfo": {
@@ -9354,10 +9120,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "WEEK",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "WEEK"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -9369,7 +9133,6 @@
           "position": 9,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "poker-face"
         }
       ]
@@ -11147,7 +10910,7 @@
           "cn-auto-standings-6ad30108ad4833475faf43c2"
         ],
         "sourceUpdatedLabel": "公式更新日時の表示なし",
-        "checkedAt": "2026-12-13T05:48:25.548957+00:00"
+        "checkedAt": "2026-12-13T07:30:23.576751+00:00"
       },
       "events": [
         {
@@ -11257,28 +11020,28 @@
           "title": "中国公式：常规赛-瑞士轮",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6aba339090913e8f755fc7b4",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T05:48:25.548957+00:00"
+          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
         },
         {
           "id": "cn-auto-6ad30108ad4833475faf43c2",
           "title": "中国公式：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T05:48:25.548957+00:00"
+          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
         },
         {
           "id": "cn-auto-6ae721fdaaa57cd583a8c970",
           "title": "中国公式：季后赛",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=playoffs&match_uuid=6ae721fdaaa57cd583a8c970",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T05:48:25.548957+00:00"
+          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
         },
         {
           "id": "cn-auto-standings-6ad30108ad4833475faf43c2",
           "title": "中国公式順位：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/team_statistics?match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T05:48:25.548957+00:00"
+          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
         }
       ],
       "platforms": [
@@ -11311,8 +11074,8 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-13T05:48:25.548957+00:00",
-        "standingsCheckedAt": "2026-12-13T05:48:25.548957+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:23.576751+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:23.576751+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "standingsTeamCount": 6,
         "sourceType": "official"
@@ -11417,7 +11180,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-04T11:00:00+00:00"
+          "scheduledAt": "2026-11-04T11:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc0NA",
@@ -11437,7 +11200,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-04T12:30:00+00:00"
+          "scheduledAt": "2026-11-04T12:30:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc0NQ",
@@ -11457,7 +11220,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-04T14:00:00+00:00"
+          "scheduledAt": "2026-11-04T14:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc0Ng",
@@ -11477,7 +11240,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-05T11:00:00+00:00"
+          "scheduledAt": "2026-11-05T11:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc0Nw",
@@ -11497,7 +11260,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-05T12:05:00+00:00"
+          "scheduledAt": "2026-11-05T12:05:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc0OA",
@@ -11517,7 +11280,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-05T14:00:00+00:00"
+          "scheduledAt": "2026-11-05T14:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc0OQ",
@@ -11537,7 +11300,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-06T11:00:00+00:00"
+          "scheduledAt": "2026-11-06T11:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1MA",
@@ -11557,7 +11320,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-06T12:30:00+00:00"
+          "scheduledAt": "2026-11-06T12:30:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1MQ",
@@ -11577,7 +11340,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-06T14:00:00+00:00"
+          "scheduledAt": "2026-11-06T14:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1Mg",
@@ -11597,7 +11360,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-07T11:00:00+00:00"
+          "scheduledAt": "2026-11-07T11:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1Mw",
@@ -11617,7 +11380,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-07T12:45:00+00:00"
+          "scheduledAt": "2026-11-07T12:45:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1NA",
@@ -11637,7 +11400,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-07T14:45:00+00:00"
+          "scheduledAt": "2026-11-07T14:45:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1NQ",
@@ -11657,7 +11420,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-08T11:00:00+00:00"
+          "scheduledAt": "2026-11-08T11:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1Ng",
@@ -11677,7 +11440,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-08T13:00:00+00:00"
+          "scheduledAt": "2026-11-08T13:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1Nw",
@@ -11697,7 +11460,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-08T15:00:00+00:00"
+          "scheduledAt": "2026-11-08T15:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1OA",
@@ -11717,7 +11480,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-09T11:00:00+00:00"
+          "scheduledAt": "2026-11-09T11:00:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc1OQ",
@@ -11737,7 +11500,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-09T12:30:00+00:00"
+          "scheduledAt": "2026-11-09T12:30:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjc2MA",
@@ -11757,7 +11520,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-09T14:30:00+00:00"
+          "scheduledAt": "2026-11-09T14:30:00.000Z"
         },
         {
           "id": "pac-2026-s3-owtics-TWF0Y2g6Mjg3MQ",
@@ -11777,7 +11540,7 @@
             "owtics-pac-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-09T16:10:00+00:00"
+          "scheduledAt": "2026-11-09T16:10:00.000Z"
         }
       ],
       "standings": {
@@ -11826,18 +11589,18 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 PAC",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-pacific-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-11-28T15:37:19.695216+00:00",
+          "checkedAt": "2026-12-13T07:30:27.881328+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-11-28T15:37:19.695216+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:19.695216+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:27.881328+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:27.881328+00:00",
         "standingsTeamCount": 6,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-11-28T15:37:19.695216+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:30:27.881328+00:00",
         "supplementalMatchCount": 19,
         "resolvedMatchCount": 19,
         "unresolvedMatchIds": [],
@@ -11852,7 +11615,7 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": null,
           "phaseInfo": {
@@ -11861,10 +11624,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 4,
@@ -11876,7 +11637,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -11885,7 +11645,7 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": null,
           "phaseInfo": {
@@ -11894,10 +11654,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 3,
@@ -11909,7 +11667,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -11918,7 +11675,7 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": null,
           "phaseInfo": {
@@ -11927,10 +11684,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -11942,7 +11697,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -11951,7 +11705,7 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": null,
           "phaseInfo": {
@@ -11960,10 +11714,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -11975,7 +11727,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -11984,7 +11735,7 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": null,
           "phaseInfo": {
@@ -11993,10 +11744,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 5,
           "wins": 5,
@@ -12007,11 +11756,9 @@
           "rank": 1,
           "position": 1,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjE5OQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjE5OQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -12020,7 +11767,7 @@
             "name": "SeijiKING",
             "abbreviation": "SJK",
             "logoUrl": "https://assets.owtics.gg/team/trap12-x-seijiking-38ebf737.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seijiking"
           },
           "group": null,
           "phaseInfo": {
@@ -12029,10 +11776,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 5,
           "wins": 4,
@@ -12043,11 +11788,9 @@
           "rank": 2,
           "position": 2,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjE5OQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjE5OQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seijiking"
         },
         {
@@ -12056,7 +11799,7 @@
             "name": "Stronghold",
             "abbreviation": "STH",
             "logoUrl": "https://assets.owtics.gg/team/stronghold.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/stronghold"
           },
           "group": null,
           "phaseInfo": {
@@ -12065,10 +11808,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -12080,7 +11821,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "stronghold"
         },
         {
@@ -12089,7 +11829,7 @@
             "name": "SeijiKING",
             "abbreviation": "SJK",
             "logoUrl": "https://assets.owtics.gg/team/trap12-x-seijiking-38ebf737.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seijiking"
           },
           "group": null,
           "phaseInfo": {
@@ -12098,10 +11838,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 4,
@@ -12113,7 +11851,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seijiking"
         },
         {
@@ -12122,7 +11859,7 @@
             "name": "SeijiKING",
             "abbreviation": "SJK",
             "logoUrl": "https://assets.owtics.gg/team/trap12-x-seijiking-38ebf737.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seijiking"
           },
           "group": null,
           "phaseInfo": {
@@ -12131,10 +11868,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -12146,7 +11881,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seijiking"
         },
         {
@@ -12155,7 +11889,7 @@
             "name": "SeijiKING",
             "abbreviation": "SJK",
             "logoUrl": "https://assets.owtics.gg/team/trap12-x-seijiking-38ebf737.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seijiking"
           },
           "group": null,
           "phaseInfo": {
@@ -12164,10 +11898,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -12179,7 +11911,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seijiking"
         },
         {
@@ -12188,7 +11919,7 @@
             "name": "Stronghold",
             "abbreviation": "STH",
             "logoUrl": "https://assets.owtics.gg/team/stronghold.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/stronghold"
           },
           "group": null,
           "phaseInfo": {
@@ -12197,10 +11928,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -12212,7 +11941,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "stronghold"
         },
         {
@@ -12221,7 +11949,7 @@
             "name": "Stronghold",
             "abbreviation": "STH",
             "logoUrl": "https://assets.owtics.gg/team/stronghold.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/stronghold"
           },
           "group": null,
           "phaseInfo": {
@@ -12230,10 +11958,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -12245,7 +11971,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "stronghold"
         },
         {
@@ -12254,7 +11979,7 @@
             "name": "Team Benxxn",
             "abbreviation": "BXN",
             "logoUrl": "https://assets.owtics.gg/team/bxn-b4d4c2a1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-benxxn"
           },
           "group": null,
           "phaseInfo": {
@@ -12263,10 +11988,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 5,
           "wins": 3,
@@ -12277,11 +12000,9 @@
           "rank": 3,
           "position": 3,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjE5OQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjE5OQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-benxxn"
         },
         {
@@ -12290,7 +12011,7 @@
             "name": "Stronghold",
             "abbreviation": "STH",
             "logoUrl": "https://assets.owtics.gg/team/stronghold.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/stronghold"
           },
           "group": null,
           "phaseInfo": {
@@ -12299,10 +12020,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 2,
@@ -12314,7 +12033,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "stronghold"
         },
         {
@@ -12323,7 +12041,7 @@
             "name": "SeijiKING",
             "abbreviation": "SJK",
             "logoUrl": "https://assets.owtics.gg/team/trap12-x-seijiking-38ebf737.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/seijiking"
           },
           "group": null,
           "phaseInfo": {
@@ -12332,10 +12050,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -12347,7 +12063,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "seijiking"
         },
         {
@@ -12356,7 +12071,7 @@
             "name": "Team Benxxn",
             "abbreviation": "BXN",
             "logoUrl": "https://assets.owtics.gg/team/bxn-b4d4c2a1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-benxxn"
           },
           "group": null,
           "phaseInfo": {
@@ -12365,10 +12080,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -12380,7 +12093,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-benxxn"
         },
         {
@@ -12389,7 +12101,7 @@
             "name": "junjilopzfx0764",
             "abbreviation": "JUN",
             "logoUrl": "https://assets.owtics.gg/team/junjilopzfx0764-9617a9eb.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/junjilopzfx0764"
           },
           "group": null,
           "phaseInfo": {
@@ -12398,10 +12110,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -12413,7 +12123,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "junjilopzfx0764"
         },
         {
@@ -12422,7 +12131,7 @@
             "name": "Team Benxxn",
             "abbreviation": "BXN",
             "logoUrl": "https://assets.owtics.gg/team/bxn-b4d4c2a1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-benxxn"
           },
           "group": null,
           "phaseInfo": {
@@ -12431,10 +12140,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -12446,7 +12153,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-benxxn"
         },
         {
@@ -12455,7 +12161,7 @@
             "name": "CantHear",
             "abbreviation": "CTH",
             "logoUrl": "https://assets.owtics.gg/team/canthear-947a54b5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/canthear"
           },
           "group": null,
           "phaseInfo": {
@@ -12464,10 +12170,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -12479,7 +12183,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "canthear"
         },
         {
@@ -12488,7 +12191,7 @@
             "name": "Stronghold",
             "abbreviation": "STH",
             "logoUrl": "https://assets.owtics.gg/team/stronghold.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/stronghold"
           },
           "group": null,
           "phaseInfo": {
@@ -12497,10 +12200,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 5,
           "wins": 2,
@@ -12511,11 +12212,9 @@
           "rank": 4,
           "position": 4,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjE5OQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjE5OQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "stronghold"
         },
         {
@@ -12524,7 +12223,7 @@
             "name": "junjilopzfx0764",
             "abbreviation": "JUN",
             "logoUrl": "https://assets.owtics.gg/team/junjilopzfx0764-9617a9eb.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/junjilopzfx0764"
           },
           "group": null,
           "phaseInfo": {
@@ -12533,10 +12232,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 0,
@@ -12548,7 +12245,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "junjilopzfx0764"
         },
         {
@@ -12557,7 +12253,7 @@
             "name": "junjilopzfx0764",
             "abbreviation": "JUN",
             "logoUrl": "https://assets.owtics.gg/team/junjilopzfx0764-9617a9eb.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/junjilopzfx0764"
           },
           "group": null,
           "phaseInfo": {
@@ -12566,10 +12262,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 5,
           "wins": 1,
@@ -12580,11 +12274,9 @@
           "rank": 5,
           "position": 5,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjE5OA==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjE5OA=="
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "junjilopzfx0764"
         },
         {
@@ -12593,7 +12285,7 @@
             "name": "Team Benxxn",
             "abbreviation": "BXN",
             "logoUrl": "https://assets.owtics.gg/team/bxn-b4d4c2a1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-benxxn"
           },
           "group": null,
           "phaseInfo": {
@@ -12602,10 +12294,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -12617,7 +12307,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-benxxn"
         },
         {
@@ -12626,7 +12315,7 @@
             "name": "junjilopzfx0764",
             "abbreviation": "JUN",
             "logoUrl": "https://assets.owtics.gg/team/junjilopzfx0764-9617a9eb.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/junjilopzfx0764"
           },
           "group": null,
           "phaseInfo": {
@@ -12635,10 +12324,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 0,
@@ -12650,7 +12337,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "junjilopzfx0764"
         },
         {
@@ -12659,7 +12345,7 @@
             "name": "CantHear",
             "abbreviation": "CTH",
             "logoUrl": "https://assets.owtics.gg/team/canthear-947a54b5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/canthear"
           },
           "group": null,
           "phaseInfo": {
@@ -12668,10 +12354,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -12683,7 +12367,6 @@
           "position": 5,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "canthear"
         },
         {
@@ -12692,7 +12375,7 @@
             "name": "CantHear",
             "abbreviation": "CTH",
             "logoUrl": "https://assets.owtics.gg/team/canthear-947a54b5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/canthear"
           },
           "group": null,
           "phaseInfo": {
@@ -12701,10 +12384,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 0,
@@ -12716,7 +12397,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "canthear"
         },
         {
@@ -12725,7 +12405,7 @@
             "name": "Team Benxxn",
             "abbreviation": "BXN",
             "logoUrl": "https://assets.owtics.gg/team/bxn-b4d4c2a1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-benxxn"
           },
           "group": null,
           "phaseInfo": {
@@ -12734,10 +12414,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -12749,7 +12427,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-benxxn"
         },
         {
@@ -12758,7 +12435,7 @@
             "name": "CantHear",
             "abbreviation": "CTH",
             "logoUrl": "https://assets.owtics.gg/team/canthear-947a54b5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/canthear"
           },
           "group": null,
           "phaseInfo": {
@@ -12767,10 +12444,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 5,
           "wins": 0,
@@ -12781,11 +12456,9 @@
           "rank": 6,
           "position": 6,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjE5OA==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjE5OA=="
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "canthear"
         },
         {
@@ -12794,7 +12467,7 @@
             "name": "junjilopzfx0764",
             "abbreviation": "JUN",
             "logoUrl": "https://assets.owtics.gg/team/junjilopzfx0764-9617a9eb.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/junjilopzfx0764"
           },
           "group": null,
           "phaseInfo": {
@@ -12803,10 +12476,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -12818,7 +12489,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "junjilopzfx0764"
         },
         {
@@ -12827,7 +12497,7 @@
             "name": "CantHear",
             "abbreviation": "CTH",
             "logoUrl": "https://assets.owtics.gg/team/canthear-947a54b5.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/canthear"
           },
           "group": null,
           "phaseInfo": {
@@ -12836,10 +12506,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 0,
@@ -12851,7 +12519,6 @@
           "position": 6,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "canthear"
         }
       ]
@@ -12977,7 +12644,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-11T08:00:00+00:00",
+          "scheduledAt": "2026-11-11T08:00:00.000Z",
           "scheduledStartAt": "2026-11-11T17:00:00+09:00",
           "timeKind": "scheduled",
           "group": "A"
@@ -13001,7 +12668,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-11T09:25:00+00:00",
+          "scheduledAt": "2026-11-11T09:25:00.000Z",
           "scheduledStartAt": "2026-11-11T18:45:00+09:00",
           "timeKind": "scheduled",
           "group": "B"
@@ -13025,7 +12692,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-11T11:05:00+00:00",
+          "scheduledAt": "2026-11-11T11:05:00.000Z",
           "scheduledStartAt": "2026-11-11T20:30:00+09:00",
           "timeKind": "scheduled",
           "group": "A"
@@ -13049,7 +12716,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-11T12:15:00+00:00",
+          "scheduledAt": "2026-11-11T12:15:00.000Z",
           "scheduledStartAt": "2026-11-11T22:15:00+09:00",
           "timeKind": "scheduled",
           "group": "B"
@@ -13073,7 +12740,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-12T08:00:00+00:00",
+          "scheduledAt": "2026-11-12T08:00:00.000Z",
           "scheduledStartAt": "2026-11-12T17:00:00+09:00",
           "timeKind": "scheduled",
           "group": "A"
@@ -13097,7 +12764,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-12T09:40:00+00:00",
+          "scheduledAt": "2026-11-12T09:40:00.000Z",
           "scheduledStartAt": "2026-11-12T18:45:00+09:00",
           "timeKind": "scheduled",
           "group": "B"
@@ -13121,7 +12788,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-12T10:35:00+00:00",
+          "scheduledAt": "2026-11-12T10:35:00.000Z",
           "scheduledStartAt": "2026-11-12T20:30:00+09:00",
           "timeKind": "scheduled",
           "group": "A"
@@ -13145,7 +12812,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-12T11:35:00+00:00",
+          "scheduledAt": "2026-11-12T11:35:00.000Z",
           "scheduledStartAt": "2026-11-12T22:15:00+09:00",
           "timeKind": "scheduled",
           "group": "B"
@@ -13169,7 +12836,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-13T08:00:00+00:00",
+          "scheduledAt": "2026-11-13T08:00:00.000Z",
           "scheduledStartAt": "2026-11-13T17:00:00+09:00",
           "timeKind": "scheduled",
           "group": "A"
@@ -13193,7 +12860,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-13T09:40:00+00:00",
+          "scheduledAt": "2026-11-13T09:40:00.000Z",
           "scheduledStartAt": "2026-11-13T18:45:00+09:00",
           "timeKind": "scheduled",
           "group": "B"
@@ -13217,7 +12884,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-13T11:00:00+00:00",
+          "scheduledAt": "2026-11-13T11:00:00.000Z",
           "scheduledStartAt": "2026-11-13T20:30:00+09:00",
           "timeKind": "scheduled",
           "group": "A"
@@ -13241,7 +12908,7 @@
             "wdg-asia-official-schedule"
           ],
           "note": "日程・開始予定時刻はWDG公式。結果はOWTICS.GG補助資料。実開始時刻ではありません。",
-          "scheduledAt": "2026-11-13T13:15:00+00:00",
+          "scheduledAt": "2026-11-13T13:15:00.000Z",
           "scheduledStartAt": "2026-11-13T22:15:00+09:00",
           "timeKind": "scheduled",
           "group": "B"
@@ -13264,7 +12931,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-20T07:00:00+00:00"
+          "scheduledAt": "2026-11-20T07:00:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyMw",
@@ -13284,7 +12951,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-20T08:45:00+00:00"
+          "scheduledAt": "2026-11-20T08:45:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyNA",
@@ -13304,7 +12971,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-20T10:00:00+00:00"
+          "scheduledAt": "2026-11-20T10:00:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyNQ",
@@ -13324,7 +12991,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-21T07:00:00+00:00"
+          "scheduledAt": "2026-11-21T07:00:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyNg",
@@ -13344,7 +13011,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-21T09:20:00+00:00"
+          "scheduledAt": "2026-11-21T09:20:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyNw",
@@ -13364,7 +13031,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-21T10:55:00+00:00"
+          "scheduledAt": "2026-11-21T10:55:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyOA",
@@ -13384,7 +13051,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-22T08:40:00+00:00"
+          "scheduledAt": "2026-11-22T08:40:00.000Z"
         },
         {
           "id": "asia-2026-s3-owtics-TWF0Y2g6MjkyOQ",
@@ -13404,7 +13071,7 @@
             "owtics-asia-2026-s3-supplement"
           ],
           "note": "OWTICS.GG補助資料。日時は予定日時に基づく日付で、実開始時刻は未確認。",
-          "scheduledAt": "2026-11-22T11:20:00+00:00"
+          "scheduledAt": "2026-11-22T11:20:00.000Z"
         }
       ],
       "standings": {
@@ -13463,7 +13130,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 ASIA",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-stage-3-grand-finals",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-11-28T15:37:19.921100+00:00",
+          "checkedAt": "2026-12-13T07:30:28.136297+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         },
         {
@@ -13471,22 +13138,22 @@
           "title": "WDG公式：OWCS Asia Stage 3日程",
           "url": "https://www.owcsasia.com/competition.js",
           "publisher": "WDG / Overwatch Esports Asia",
-          "checkedAt": "2026-11-28T15:37:20.245481+00:00"
+          "checkedAt": "2026-12-13T07:30:29.041064+00:00"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-11-28T15:37:19.921100+00:00",
-        "standingsCheckedAt": "2026-11-28T15:37:19.921100+00:00",
+        "matchesCheckedAt": "2026-12-13T07:30:28.136297+00:00",
+        "standingsCheckedAt": "2026-12-13T07:30:28.136297+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-11-28T15:37:19.921100+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:30:28.136297+00:00",
         "supplementalMatchCount": 20,
         "resolvedMatchCount": 20,
         "unresolvedMatchIds": [],
         "supplementalSource": "OWTICS.GG（第三者・補助資料）",
-        "officialScheduleCheckedAt": "2026-11-28T15:37:20.245481+00:00",
+        "officialScheduleCheckedAt": "2026-12-13T07:30:29.041064+00:00",
         "officialScheduleMatchCount": 12,
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false
@@ -13498,12 +13165,11 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13511,10 +13177,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -13526,7 +13190,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -13535,12 +13198,11 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13548,10 +13210,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -13563,7 +13223,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -13572,12 +13231,11 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13585,10 +13243,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -13600,7 +13256,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -13609,12 +13264,11 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13622,10 +13276,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 3,
@@ -13637,7 +13289,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -13646,12 +13297,11 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13659,10 +13309,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 3,
@@ -13673,11 +13321,9 @@
           "rank": 1,
           "position": 1,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIwOA==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIwOA=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -13686,12 +13332,11 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13699,10 +13344,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 3,
@@ -13713,11 +13356,9 @@
           "rank": 1,
           "position": 1,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIwOA==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIwOA=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -13726,12 +13367,11 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13739,10 +13379,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -13754,7 +13392,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -13763,12 +13400,11 @@
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
             "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13776,10 +13412,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -13791,7 +13425,6 @@
           "position": 1,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "zeta-division"
         },
         {
@@ -13800,12 +13433,11 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13813,10 +13445,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -13827,11 +13457,9 @@
           "rank": 2,
           "position": 2,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIwOQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIwOQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -13840,12 +13468,11 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13853,10 +13480,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 2,
@@ -13867,11 +13492,9 @@
           "rank": 2,
           "position": 2,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIwOQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIwOQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -13880,12 +13503,11 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13893,10 +13515,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -13908,7 +13528,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -13917,12 +13536,11 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13930,10 +13548,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -13945,7 +13561,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -13954,12 +13569,11 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -13967,10 +13581,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 1,
@@ -13982,7 +13594,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -13991,12 +13602,11 @@
             "name": "Crazy Raccoon",
             "abbreviation": "CR",
             "logoUrl": "https://assets.owtics.gg/team/crazy-raccoon-b7062033.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/crazy-raccoon"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14004,10 +13614,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 2,
@@ -14019,7 +13627,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "crazy-raccoon"
         },
         {
@@ -14028,12 +13635,11 @@
             "name": "T1",
             "abbreviation": "T1",
             "logoUrl": "https://assets.owtics.gg/team/t1.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/t1"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14041,10 +13647,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 2,
@@ -14056,7 +13660,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "t1"
         },
         {
@@ -14065,12 +13668,11 @@
             "name": "Team Falcons",
             "abbreviation": "FLC",
             "logoUrl": "https://assets.owtics.gg/team/team-falcons.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/team-falcons"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14078,10 +13680,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 2,
@@ -14093,7 +13693,6 @@
           "position": 2,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "team-falcons"
         },
         {
@@ -14102,12 +13701,11 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14115,10 +13713,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -14130,7 +13726,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -14139,12 +13734,11 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14152,10 +13746,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -14167,7 +13759,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -14176,12 +13767,11 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14189,10 +13779,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 1,
@@ -14204,7 +13792,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -14213,12 +13800,11 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14226,10 +13812,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 1,
@@ -14240,11 +13824,9 @@
           "rank": 3,
           "position": 3,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIwOQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIwOQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -14253,12 +13835,11 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14266,10 +13847,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 1,
@@ -14280,11 +13859,9 @@
           "rank": 3,
           "position": 3,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIwOQ==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIwOQ=="
           },
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -14293,12 +13870,11 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14306,10 +13882,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -14321,7 +13895,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -14330,12 +13903,11 @@
             "name": "The Gatos Guapos",
             "abbreviation": "TGG",
             "logoUrl": "https://assets.owtics.gg/team/the-gatos-guapos-bb429d9e.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/the-gatos-guapos"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14343,10 +13915,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -14358,7 +13928,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "the-gatos-guapos"
         },
         {
@@ -14367,12 +13936,11 @@
             "name": "VARREL",
             "abbreviation": "VL",
             "logoUrl": "https://assets.owtics.gg/team/varrel-33435217.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/varrel"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14380,10 +13948,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -14395,7 +13961,6 @@
           "position": 3,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "varrel"
         },
         {
@@ -14404,12 +13969,11 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14417,10 +13981,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 0,
@@ -14432,7 +13994,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -14441,12 +14002,11 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14454,10 +14014,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 3,
           "wins": 0,
@@ -14469,7 +14027,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -14478,12 +14035,11 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14491,10 +14047,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -14506,7 +14060,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -14515,12 +14068,11 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14528,10 +14080,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 2,
           "wins": 0,
@@ -14543,7 +14093,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -14552,12 +14101,11 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14565,10 +14113,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 0,
@@ -14579,11 +14125,9 @@
           "rank": 4,
           "position": 4,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIxMA==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIxMA=="
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -14592,12 +14136,11 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14605,10 +14148,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -14620,7 +14161,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         },
         {
@@ -14629,12 +14169,11 @@
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
             "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3Mw==",
-            "name": "Group A",
-            "__typename": "CompetitionGroup"
+            "name": "Group A"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14642,10 +14181,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 1,
           "wins": 0,
@@ -14657,7 +14194,6 @@
           "position": 4,
           "outcome": null,
           "isEliminated": false,
-          "__typename": "CompetitionStanding",
           "teamId": "murash-gaming"
         },
         {
@@ -14666,12 +14202,11 @@
             "name": "ENTER FORCE.36",
             "abbreviation": "E36",
             "logoUrl": "https://assets.owtics.gg/team/enter-force36-384ae9b6.webp",
-            "__typename": "Team"
+            "detailsUrl": "/esports/team/enter-force36"
           },
           "group": {
             "id": "Q29tcGV0aXRpb25Hcm91cDo3NA==",
-            "name": "Group B",
-            "__typename": "CompetitionGroup"
+            "name": "Group B"
           },
           "phaseInfo": {
             "id": "Q29tcGV0aXRpb25QaGFzZToxNjg=",
@@ -14679,10 +14214,8 @@
             "format": "ROUND_ROBIN",
             "sortOrder": 1,
             "config": {
-              "roundLabel": "MATCHDAY",
-              "__typename": "PhaseConfig"
-            },
-            "__typename": "CompetitionPhase"
+              "roundLabel": "MATCHDAY"
+            }
           },
           "round": 4,
           "wins": 0,
@@ -14693,25 +14226,18 @@
           "rank": 4,
           "position": 4,
           "outcome": {
-            "id": "UGhhc2VPdXRjb21lOjIxMA==",
-            "__typename": "PhaseOutcome"
+            "id": "UGhhc2VPdXRjb21lOjIxMA=="
           },
           "isEliminated": true,
-          "__typename": "CompetitionStanding",
           "teamId": "enter-force-36"
         }
       ]
     }
   },
   "refresh": {
-    "attemptedAt": "2026-12-13T05:48:24.884224+00:00",
-    "completedAt": "2026-12-13T05:48:31.805496+00:00",
-    "errors": {
-      "jp": "KeyError: 'data'",
-      "kr": "KeyError: 'data'",
-      "pac": "KeyError: 'data'",
-      "asia": "KeyError: 'data'"
-    },
+    "attemptedAt": "2026-12-13T07:30:23.170073+00:00",
+    "completedAt": "2026-12-13T07:30:29.042153+00:00",
+    "errors": {},
     "aiCalls": 0,
     "automatedRegions": [
       "na",
