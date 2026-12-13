@@ -181,6 +181,88 @@ def download(url):
     return body.decode('utf-8')
 
 
+
+EVENT_BASE = 'https://owtics.gg/en-US/esports/tournament'
+EVENT_SEEDS = ["2026-owcs-world-finals","2026-owcs-midseason-championship","2026-owcs-champions-clash","2026-owcs-asia-japan-stage-1","2026-owcs-asia-korea-stage-1","2026-owcs-asia-pacific-stage-1","2026-owcs-china-stage-1","2026-owcs-emea-stage-1","2026-owcs-na-stage-1","2026-owcs-asia-japan-stage-2","2026-owcs-asia-korea-stage-2","2026-owcs-asia-pacific-stage-2","2026-owcs-china-stage-2","2026-owcs-emea-stage-2","2026-owcs-na-stage-2","2026-owcs-asia-stage-1","2026-owcs-pre-season-bootcamp"]
+REGIONAL = {'2026-owcs-'+s for s in ('asia-japan-stage-3','asia-korea-stage-3','asia-pacific-stage-3','asia-stage-3-grand-finals','china-stage-3','na-stage-3','emea-stage-3')}
+
+
+def event_record(slug, previous):
+    from probe_owtics import decode_html
+    url = EVENT_BASE+'/'+slug
+    c = decode_html(download(url))
+    if c['detailsUrl'] != '/esports/tournament/'+slug or 'OWCS' not in c['title'].upper():
+        raise ValueError('Competition mismatch')
+    teams = {}
+    ids = {}
+    for i,t in enumerate(c['teams']):
+        key = re.sub('[^a-zA-Z0-9_-]', '', t.get('abbreviation') or '') or 'team'+str(i)
+        if key in teams or t['id'] in ids or not t['name']:
+            raise ValueError('Ambiguous team')
+        teams[key] = t['name']
+        ids[t['id']] = key
+    phases = {p['id']:p.get('name') or p.get('title') or 'OWCS' for p in c['phases']}
+    matches = []
+    seen = set()
+    results = {}
+    for m in c['matches']:
+        if m['id'] in seen:
+            raise ValueError('Duplicate match')
+        seen.add(m['id'])
+        if m['status'] == 'UPCOMING' and not (m['teamA'] and m['teamB']):
+            continue
+        a,b = [ids[m[k]['id']] for k in ('teamA','teamB')]
+        time = datetime.fromisoformat(m['scheduledAt'])
+        if a == b or time.tzinfo is None or time.year not in (int(slug[:4]),int(slug[:4])+1):
+            raise ValueError('Invalid sides or date')
+        x=y=None
+        if m['status']=='COMPLETED':
+            r=m['result']
+            x,y=r['teamAScore'],r['teamBScore']
+            if not all(type(n)==int and 0<=n<=4 for n in (x,y)) or x==y or m['format']!='FT'+str(max(x,y)) or ids[r['winner']['id']]!=(a if x>y else b):
+                raise ValueError('Invalid result')
+            results[m['id']]={teams[a]:x,teams[b]:y}
+        elif m['status'] not in ('UPCOMING','LIVE'):
+            raise ValueError('Unexpected status')
+        matches.append([time.isoformat(),a,x,y,b,phases[m['phaseInfo']['id']]])
+    if not matches or any(results.get(k)!=v for k,v in previous.get('results',{}).items()):
+        raise ValueError('Missing or changed result')
+    matches.sort(key=lambda row: datetime.fromisoformat(row[0]))
+    ranks=[]
+    if len(results)==len(seen):
+        for p in sorted(c.get('placements') or [],key=lambda p:p['placementStart']):
+            if p['placementStart']!=sum(map(len,ranks))+1:
+                ranks=[];break
+            ranks.append([ids[t['id']] for t in p['teams']])
+        flat=sum(ranks,[])
+        if len(set(flat))!=len(teams) or len(flat)!=len(teams):
+            ranks=[]
+    return dict(name=c['title'],url=url,teams=teams,matches=matches,ranks=ranks,results=results,checkedAt=datetime.now(timezone.utc).isoformat())
+
+
+def refresh_events(result,errors):
+    records=result.setdefault('tournaments',{})
+    pending=set(result.get('pendingEvents',[]))
+    targets=set(EVENT_SEEDS)|set(records)|pending
+    try:
+        html=download(EVENT_BASE)
+        found=set(re.findall(r'/esports/tournament/(20[2-9][0-9]-owcs-[a-z0-9-]+)',html))
+        if not found:
+            raise ValueError('Empty event catalogue')
+        targets.update(s for s in found if s[:4]>='2026')
+    except Exception as exc:
+        errors['event:catalog']=str(exc)[:110]
+    for slug in sorted(targets-REGIONAL,reverse=True):
+        if not re.fullmatch(r'20[2-9][0-9]-owcs-[a-z0-9-]+',slug):
+            continue
+        try:
+            records[slug]=event_record(slug,records.get(slug,{}))
+            pending.discard(slug)
+        except Exception as exc:
+            pending.add(slug)
+            errors['event:'+slug]=type(exc).__name__+': '+str(exc)[:110]
+    result['pendingEvents']=sorted(pending)
+
 def run(folder, fixture=None):
     checked = datetime.now(timezone.utc).isoformat()
     target = folder / 'data.json'
@@ -218,10 +300,12 @@ def run(folder, fixture=None):
                     errors['asia-official-schedule'] = type(exc).__name__ + ': ' + str(exc)
         except Exception as exc:
             errors[region] = type(exc).__name__ + ': ' + str(exc)
+    if not fixture:
+        refresh_events(result,errors)
     result['refresh'] = dict(attemptedAt=checked, completedAt=datetime.now(timezone.utc).isoformat(), errors=errors, aiCalls=0,
         automatedRegions=['na', 'emea', 'jp', 'kr', 'cn', 'pac', 'asia'], manualRegions=[],
         rosterMode='separately_verified_not_automated', schedule='00:00 Asia/Tokyo',
-        scope='2026 Stage 3; official NA/EMEA/CN; JP/KR/PAC/Asia third-party supplements explicitly labelled; Asia online schedule official WDG; roster unchanged')
+        scope='OWCS 2026 onward; tournament catalogue plus regional Stage 3; official NA/EMEA/CN; JP/KR/PAC/Asia third-party supplements explicitly labelled; Asia online schedule official WDG; roster unchanged')
     # One atomic replacement means interrupted runs never publish truncated JSON.
     encoded = json.dumps(result, ensure_ascii=False, indent=2) + '\n'
     temporary = target.with_suffix('.tmp')
