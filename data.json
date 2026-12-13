@@ -2059,7 +2059,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 JP",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-japan-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-13T07:30:27.048663+00:00",
+          "checkedAt": "2026-12-13T07:31:54.919053+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -2085,11 +2085,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-13T07:30:27.048663+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:27.048663+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:54.919053+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:54.919053+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-13T07:30:27.048663+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:31:54.919053+00:00",
         "supplementalMatchCount": 32,
         "resolvedMatchCount": 32,
         "unresolvedMatchIds": [],
@@ -4346,14 +4346,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
+          "checkedAt": "2026-12-13T07:31:51.559239+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
+          "checkedAt": "2026-12-13T07:31:51.559239+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -4387,8 +4387,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-13T07:30:23.170073+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:23.170073+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:51.559239+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:51.559239+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -5617,14 +5617,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
+          "checkedAt": "2026-12-13T07:31:51.559239+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-13T07:30:23.170073+00:00",
+          "checkedAt": "2026-12-13T07:31:51.559239+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -5658,8 +5658,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-13T07:30:23.170073+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:23.170073+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:51.559239+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:51.559239+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -7871,7 +7871,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 KR",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-korea-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-13T07:30:27.489780+00:00",
+          "checkedAt": "2026-12-13T07:31:55.144279+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -7897,11 +7897,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-13T07:30:27.489780+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:27.489780+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:55.144279+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:55.144279+00:00",
         "standingsTeamCount": 9,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-13T07:30:27.489780+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:31:55.144279+00:00",
         "supplementalMatchCount": 51,
         "resolvedMatchCount": 51,
         "unresolvedMatchIds": [],
@@ -10910,7 +10910,7 @@
           "cn-auto-standings-6ad30108ad4833475faf43c2"
         ],
         "sourceUpdatedLabel": "公式更新日時の表示なし",
-        "checkedAt": "2026-12-13T07:30:23.576751+00:00"
+        "checkedAt": "2026-12-13T07:31:52.530356+00:00"
       },
       "events": [
         {
@@ -11020,28 +11020,28 @@
           "title": "中国公式：常规赛-瑞士轮",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6aba339090913e8f755fc7b4",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
+          "checkedAt": "2026-12-13T07:31:52.530356+00:00"
         },
         {
           "id": "cn-auto-6ad30108ad4833475faf43c2",
           "title": "中国公式：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
+          "checkedAt": "2026-12-13T07:31:52.530356+00:00"
         },
         {
           "id": "cn-auto-6ae721fdaaa57cd583a8c970",
           "title": "中国公式：季后赛",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=playoffs&match_uuid=6ae721fdaaa57cd583a8c970",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
+          "checkedAt": "2026-12-13T07:31:52.530356+00:00"
         },
         {
           "id": "cn-auto-standings-6ad30108ad4833475faf43c2",
           "title": "中国公式順位：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/team_statistics?match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-13T07:30:23.576751+00:00"
+          "checkedAt": "2026-12-13T07:31:52.530356+00:00"
         }
       ],
       "platforms": [
@@ -11074,8 +11074,8 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-13T07:30:23.576751+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:23.576751+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:52.530356+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:52.530356+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "standingsTeamCount": 6,
         "sourceType": "official"
@@ -11589,18 +11589,18 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 PAC",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-pacific-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-13T07:30:27.881328+00:00",
+          "checkedAt": "2026-12-13T07:31:55.356465+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-12-13T07:30:27.881328+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:27.881328+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:55.356465+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:55.356465+00:00",
         "standingsTeamCount": 6,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-13T07:30:27.881328+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:31:55.356465+00:00",
         "supplementalMatchCount": 19,
         "resolvedMatchCount": 19,
         "unresolvedMatchIds": [],
@@ -13130,7 +13130,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 ASIA",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-stage-3-grand-finals",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-13T07:30:28.136297+00:00",
+          "checkedAt": "2026-12-13T07:31:55.669195+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         },
         {
@@ -13138,22 +13138,22 @@
           "title": "WDG公式：OWCS Asia Stage 3日程",
           "url": "https://www.owcsasia.com/competition.js",
           "publisher": "WDG / Overwatch Esports Asia",
-          "checkedAt": "2026-12-13T07:30:29.041064+00:00"
+          "checkedAt": "2026-12-13T07:31:56.263225+00:00"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-12-13T07:30:28.136297+00:00",
-        "standingsCheckedAt": "2026-12-13T07:30:28.136297+00:00",
+        "matchesCheckedAt": "2026-12-13T07:31:55.669195+00:00",
+        "standingsCheckedAt": "2026-12-13T07:31:55.669195+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-13T07:30:28.136297+00:00",
+        "supplementalCheckedAt": "2026-12-13T07:31:55.669195+00:00",
         "supplementalMatchCount": 20,
         "resolvedMatchCount": 20,
         "unresolvedMatchIds": [],
         "supplementalSource": "OWTICS.GG（第三者・補助資料）",
-        "officialScheduleCheckedAt": "2026-12-13T07:30:29.041064+00:00",
+        "officialScheduleCheckedAt": "2026-12-13T07:31:56.263225+00:00",
         "officialScheduleMatchCount": 12,
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false
@@ -14235,8 +14235,8 @@
     }
   },
   "refresh": {
-    "attemptedAt": "2026-12-13T07:30:23.170073+00:00",
-    "completedAt": "2026-12-13T07:30:29.042153+00:00",
+    "attemptedAt": "2026-12-13T07:31:51.559239+00:00",
+    "completedAt": "2026-12-13T07:32:02.773906+00:00",
     "errors": {},
     "aiCalls": 0,
     "automatedRegions": [
@@ -14251,6 +14251,6178 @@
     "manualRegions": [],
     "rosterMode": "separately_verified_not_automated",
     "schedule": "00:00 Asia/Tokyo",
-    "scope": "2026 Stage 3; official NA/EMEA/CN; JP/KR/PAC/Asia third-party supplements explicitly labelled; Asia online schedule official WDG; roster unchanged"
-  }
+    "scope": "OWCS 2026 onward; tournament catalogue plus regional Stage 3; official NA/EMEA/CN; JP/KR/PAC/Asia third-party supplements explicitly labelled; Asia online schedule official WDG; roster unchanged"
+  },
+  "tournaments": {
+    "2026-owcs-world-finals": {
+      "name": "2026 OWCS WORLD FINALS",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-world-finals",
+      "teams": {
+        "VL": "VARREL",
+        "PEPS": "Team Peps",
+        "DAL": "Dallas Fuel",
+        "TSM": "TSM",
+        "T1": "T1",
+        "CR": "Crazy Raccoon",
+        "TL": "Team Liquid",
+        "ZETA": "ZETA DIVISION",
+        "WBG": "Weibo Gaming",
+        "AG": "All Gamers",
+        "TM": "Twisted Minds",
+        "SSG": "Spacestation Gaming"
+      },
+      "matches": [
+        [
+          "2026-12-02T04:25:00+00:00",
+          "PEPS",
+          2,
+          0,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-02T06:00:00+00:00",
+          "CR",
+          2,
+          0,
+          "VL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-02T07:00:00+00:00",
+          "TL",
+          2,
+          0,
+          "TSM",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-02T08:00:00+00:00",
+          "AG",
+          0,
+          2,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-03T04:00:00+00:00",
+          "DAL",
+          2,
+          3,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-03T06:35:00+00:00",
+          "TM",
+          1,
+          3,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-03T08:45:00+00:00",
+          "WBG",
+          3,
+          0,
+          "PEPS",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-03T10:00:00+00:00",
+          "T1",
+          3,
+          0,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-04T04:20:00+00:00",
+          "DAL",
+          2,
+          0,
+          "TSM",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-04T05:25:00+00:00",
+          "TM",
+          1,
+          2,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-04T07:10:00+00:00",
+          "TL",
+          2,
+          1,
+          "VL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-04T08:35:00+00:00",
+          "PEPS",
+          2,
+          0,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-04T10:10:00+00:00",
+          "DAL",
+          3,
+          1,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-04T12:00:00+00:00",
+          "PEPS",
+          2,
+          3,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-05T04:00:00+00:00",
+          "T1",
+          3,
+          1,
+          "WBG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-05T06:15:00+00:00",
+          "ZETA",
+          0,
+          3,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-05T08:25:00+00:00",
+          "WBG",
+          1,
+          3,
+          "DAL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-05T10:25:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-05T11:50:00+00:00",
+          "DAL",
+          0,
+          3,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-06T05:05:00+00:00",
+          "T1",
+          3,
+          2,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-06T07:35:00+00:00",
+          "CR",
+          0,
+          3,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-12-06T09:30:00+00:00",
+          "T1",
+          4,
+          3,
+          "ZETA",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "T1"
+        ],
+        [
+          "ZETA"
+        ],
+        [
+          "CR"
+        ],
+        [
+          "DAL"
+        ],
+        [
+          "TL",
+          "WBG"
+        ],
+        [
+          "SSG",
+          "PEPS"
+        ],
+        [
+          "AG",
+          "TSM",
+          "TM",
+          "VL"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjkzMA==": {
+          "Team Peps": 2,
+          "Spacestation Gaming": 0
+        },
+        "TWF0Y2g6MjkzMQ==": {
+          "Crazy Raccoon": 2,
+          "VARREL": 0
+        },
+        "TWF0Y2g6MjkzMg==": {
+          "Team Liquid": 2,
+          "TSM": 0
+        },
+        "TWF0Y2g6MjkzMw==": {
+          "All Gamers": 0,
+          "ZETA DIVISION": 2
+        },
+        "TWF0Y2g6MjkzNA==": {
+          "Dallas Fuel": 2,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjkzNQ==": {
+          "Twisted Minds": 1,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MjkzNg==": {
+          "Weibo Gaming": 3,
+          "Team Peps": 0
+        },
+        "TWF0Y2g6MjkzNw==": {
+          "T1": 3,
+          "Team Liquid": 0
+        },
+        "TWF0Y2g6MjkzOA==": {
+          "Dallas Fuel": 2,
+          "TSM": 0
+        },
+        "TWF0Y2g6MjkzOQ==": {
+          "Twisted Minds": 1,
+          "Spacestation Gaming": 2
+        },
+        "TWF0Y2g6Mjk0MQ==": {
+          "Team Liquid": 2,
+          "VARREL": 1
+        },
+        "TWF0Y2g6Mjk0MA==": {
+          "Team Peps": 2,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6Mjk0Mg==": {
+          "Dallas Fuel": 3,
+          "Spacestation Gaming": 1
+        },
+        "TWF0Y2g6Mjk0Mw==": {
+          "Team Peps": 2,
+          "Team Liquid": 3
+        },
+        "TWF0Y2g6Mjk0NA==": {
+          "T1": 3,
+          "Weibo Gaming": 1
+        },
+        "TWF0Y2g6Mjk0NQ==": {
+          "ZETA DIVISION": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6Mjk0Ng==": {
+          "Weibo Gaming": 1,
+          "Dallas Fuel": 3
+        },
+        "TWF0Y2g6Mjk0Nw==": {
+          "ZETA DIVISION": 3,
+          "Team Liquid": 0
+        },
+        "TWF0Y2g6Mjk0OA==": {
+          "Dallas Fuel": 0,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6Mjk0OQ==": {
+          "T1": 3,
+          "Crazy Raccoon": 2
+        },
+        "TWF0Y2g6Mjk1MA==": {
+          "Crazy Raccoon": 0,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6Mjk1MQ==": {
+          "T1": 4,
+          "ZETA DIVISION": 3
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:56.733255+00:00"
+    },
+    "2026-owcs-pre-season-bootcamp": {
+      "name": "2026 OWCS Pre-Season Bootcamp",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-pre-season-bootcamp",
+      "teams": {
+        "DAL": "Dallas Fuel",
+        "DSG": "Disguised",
+        "FLC": "Team Falcons",
+        "TL": "Team Liquid",
+        "PEPS": "Team Peps",
+        "VP": "Virtus.Pro",
+        "CR": "Crazy Raccoon",
+        "VL": "VARREL",
+        "TM": "Twisted Minds",
+        "T1": "T1",
+        "AG": "All Gamers",
+        "WBG": "Weibo Gaming"
+      },
+      "matches": [
+        [
+          "2026-02-13T06:00:00+00:00",
+          "DSG",
+          2,
+          3,
+          "PEPS",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-13T08:50:00+00:00",
+          "VL",
+          0,
+          3,
+          "FLC",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-13T10:10:00+00:00",
+          "DAL",
+          1,
+          3,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-13T12:05:00+00:00",
+          "VP",
+          3,
+          0,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-14T06:00:00+00:00",
+          "CR",
+          3,
+          1,
+          "PEPS",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-14T07:50:00+00:00",
+          "WBG",
+          2,
+          3,
+          "FLC",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-14T11:45:00+00:00",
+          "TM",
+          3,
+          0,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-14T13:00:00+00:00",
+          "TL",
+          3,
+          1,
+          "VP",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-15T06:10:00+00:00",
+          "CR",
+          3,
+          2,
+          "FLC",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-15T08:00:00+00:00",
+          "TM",
+          3,
+          2,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-02-15T10:00:00+00:00",
+          "CR",
+          1,
+          4,
+          "TM",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "TM"
+        ],
+        [
+          "CR"
+        ],
+        [
+          "FLC",
+          "TL"
+        ],
+        [
+          "T1",
+          "PEPS",
+          "VP",
+          "WBG"
+        ],
+        [
+          "AG",
+          "DAL",
+          "DSG",
+          "VL"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MTk1NQ==": {
+          "Disguised": 2,
+          "Team Peps": 3
+        },
+        "TWF0Y2g6MTk1Ng==": {
+          "VARREL": 0,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MTk1Nw==": {
+          "Dallas Fuel": 1,
+          "T1": 3
+        },
+        "TWF0Y2g6MTk1OA==": {
+          "Virtus.Pro": 3,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6MTk1OQ==": {
+          "Crazy Raccoon": 3,
+          "Team Peps": 1
+        },
+        "TWF0Y2g6MTk2MA==": {
+          "Weibo Gaming": 2,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MTk2MQ==": {
+          "Twisted Minds": 3,
+          "T1": 0
+        },
+        "TWF0Y2g6MTk2Mg==": {
+          "Team Liquid": 3,
+          "Virtus.Pro": 1
+        },
+        "TWF0Y2g6MTk2Mw==": {
+          "Crazy Raccoon": 3,
+          "Team Falcons": 2
+        },
+        "TWF0Y2g6MTk2NA==": {
+          "Twisted Minds": 3,
+          "Team Liquid": 2
+        },
+        "TWF0Y2g6MTk2NQ==": {
+          "Crazy Raccoon": 1,
+          "Twisted Minds": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:56.932705+00:00"
+    },
+    "2026-owcs-na-stage-2": {
+      "name": "2026 OWCS NA STAGE 2",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-na-stage-2",
+      "teams": {
+        "KAFE": "The Kafe",
+        "DSG": "Disguised",
+        "TL": "Team Liquid",
+        "SSG": "Spacestation Gaming",
+        "DAL": "Dallas Fuel",
+        "LNX": "LuneX Gaming"
+      },
+      "matches": [
+        [
+          "2026-06-13T19:35:00+00:00",
+          "DAL",
+          0,
+          3,
+          "SSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T21:00:00+00:00",
+          "TL",
+          3,
+          1,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T23:00:00+00:00",
+          "LNX",
+          3,
+          0,
+          "KAFE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T21:30:00+00:00",
+          "DAL",
+          3,
+          0,
+          "KAFE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T22:50:00+00:00",
+          "TL",
+          3,
+          1,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T21:30:00+00:00",
+          "LNX",
+          3,
+          0,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T23:00:00+00:00",
+          "SSG",
+          3,
+          1,
+          "KAFE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T20:00:00+00:00",
+          "SSG",
+          3,
+          0,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T21:30:00+00:00",
+          "KAFE",
+          3,
+          1,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T23:00:00+00:00",
+          "DAL",
+          3,
+          1,
+          "TL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T21:30:00+00:00",
+          "SSG",
+          3,
+          0,
+          "TL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T23:00:00+00:00",
+          "DAL",
+          3,
+          0,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T20:00:00+00:00",
+          "TL",
+          3,
+          0,
+          "KAFE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T21:30:00+00:00",
+          "SSG",
+          3,
+          1,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T23:00:00+00:00",
+          "DAL",
+          3,
+          1,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-03T19:55:00+00:00",
+          "SSG",
+          3,
+          0,
+          "LNX",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-03T20:50:00+00:00",
+          "DAL",
+          0,
+          3,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-04T20:00:00+00:00",
+          "LNX",
+          0,
+          3,
+          "DAL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-04T21:30:00+00:00",
+          "SSG",
+          3,
+          1,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T22:10:00+00:00",
+          "DAL",
+          3,
+          1,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T23:45:00+00:00",
+          "SSG",
+          2,
+          4,
+          "DAL",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "DAL"
+        ],
+        [
+          "SSG"
+        ],
+        [
+          "TL"
+        ],
+        [
+          "LNX"
+        ],
+        [
+          "KAFE"
+        ],
+        [
+          "DSG"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjUwNg==": {
+          "Dallas Fuel": 0,
+          "Spacestation Gaming": 3
+        },
+        "TWF0Y2g6MjUwNw==": {
+          "Team Liquid": 3,
+          "Disguised": 1
+        },
+        "TWF0Y2g6MjUwOA==": {
+          "LuneX Gaming": 3,
+          "The Kafe": 0
+        },
+        "TWF0Y2g6MjUwOQ==": {
+          "Dallas Fuel": 3,
+          "The Kafe": 0
+        },
+        "TWF0Y2g6MjUxMA==": {
+          "Team Liquid": 3,
+          "LuneX Gaming": 1
+        },
+        "TWF0Y2g6MjUxMQ==": {
+          "LuneX Gaming": 3,
+          "Disguised": 0
+        },
+        "TWF0Y2g6MjUxMg==": {
+          "Spacestation Gaming": 3,
+          "The Kafe": 1
+        },
+        "TWF0Y2g6MjUxMw==": {
+          "Spacestation Gaming": 3,
+          "LuneX Gaming": 0
+        },
+        "TWF0Y2g6MjUxNA==": {
+          "The Kafe": 3,
+          "Disguised": 1
+        },
+        "TWF0Y2g6MjUxNQ==": {
+          "Dallas Fuel": 3,
+          "Team Liquid": 1
+        },
+        "TWF0Y2g6MjUxNg==": {
+          "Spacestation Gaming": 3,
+          "Team Liquid": 0
+        },
+        "TWF0Y2g6MjUxNw==": {
+          "Dallas Fuel": 3,
+          "Disguised": 0
+        },
+        "TWF0Y2g6MjUxOA==": {
+          "Team Liquid": 3,
+          "The Kafe": 0
+        },
+        "TWF0Y2g6MjUxOQ==": {
+          "Spacestation Gaming": 3,
+          "Disguised": 1
+        },
+        "TWF0Y2g6MjUyMA==": {
+          "Dallas Fuel": 3,
+          "LuneX Gaming": 1
+        },
+        "TWF0Y2g6MjYwMA==": {
+          "Spacestation Gaming": 3,
+          "LuneX Gaming": 0
+        },
+        "TWF0Y2g6MjYwMQ==": {
+          "Dallas Fuel": 0,
+          "Team Liquid": 3
+        },
+        "TWF0Y2g6MjYwMg==": {
+          "LuneX Gaming": 0,
+          "Dallas Fuel": 3
+        },
+        "TWF0Y2g6MjYwMw==": {
+          "Spacestation Gaming": 3,
+          "Team Liquid": 1
+        },
+        "TWF0Y2g6MjYwNA==": {
+          "Dallas Fuel": 3,
+          "Team Liquid": 1
+        },
+        "TWF0Y2g6MjYwNQ==": {
+          "Spacestation Gaming": 2,
+          "Dallas Fuel": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:57.262824+00:00"
+    },
+    "2026-owcs-na-stage-1": {
+      "name": "2026 OWCS NA STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-na-stage-1",
+      "teams": {
+        "EXN": "Extinction",
+        "DAL": "Dallas Fuel",
+        "SSG": "Spacestation Gaming",
+        "TL": "Team Liquid",
+        "LNX": "LuneX Gaming",
+        "DSG": "Disguised"
+      },
+      "matches": [
+        [
+          "2026-03-21T20:15:00+00:00",
+          "DAL",
+          3,
+          1,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T21:45:00+00:00",
+          "SSG",
+          3,
+          0,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T23:05:00+00:00",
+          "TL",
+          3,
+          2,
+          "EXN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T21:30:00+00:00",
+          "SSG",
+          3,
+          2,
+          "DSG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T22:50:00+00:00",
+          "LNX",
+          3,
+          0,
+          "EXN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T21:30:00+00:00",
+          "TL",
+          0,
+          3,
+          "DAL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T22:40:00+00:00",
+          "DSG",
+          0,
+          3,
+          "EXN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T19:20:00+00:00",
+          "DAL",
+          3,
+          2,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T21:30:00+00:00",
+          "SSG",
+          3,
+          0,
+          "EXN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T23:00:00+00:00",
+          "DSG",
+          3,
+          0,
+          "TL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T21:40:00+00:00",
+          "SSG",
+          2,
+          3,
+          "DAL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T23:20:00+00:00",
+          "TL",
+          3,
+          1,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T20:00:00+00:00",
+          "DSG",
+          1,
+          3,
+          "LNX",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T21:30:00+00:00",
+          "DAL",
+          3,
+          0,
+          "EXN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T23:00:00+00:00",
+          "SSG",
+          3,
+          1,
+          "TL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-10T20:05:00+00:00",
+          "DAL",
+          3,
+          0,
+          "LNX",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-10T21:15:00+00:00",
+          "SSG",
+          3,
+          2,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-11T19:25:00+00:00",
+          "LNX",
+          0,
+          3,
+          "TL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-11T20:55:00+00:00",
+          "DAL",
+          3,
+          1,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-12T20:30:00+00:00",
+          "TL",
+          0,
+          3,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-12T21:45:00+00:00",
+          "DAL",
+          4,
+          1,
+          "SSG",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "DAL"
+        ],
+        [
+          "SSG"
+        ],
+        [
+          "TL"
+        ],
+        [
+          "LNX"
+        ],
+        [
+          "EXN"
+        ],
+        [
+          "DSG"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjA5Mw==": {
+          "Dallas Fuel": 3,
+          "Disguised": 1
+        },
+        "TWF0Y2g6MjA5NA==": {
+          "Spacestation Gaming": 3,
+          "LuneX Gaming": 0
+        },
+        "TWF0Y2g6MjA5NQ==": {
+          "Team Liquid": 3,
+          "Extinction": 2
+        },
+        "TWF0Y2g6MjA5Ng==": {
+          "Spacestation Gaming": 3,
+          "Disguised": 2
+        },
+        "TWF0Y2g6MjA5Nw==": {
+          "LuneX Gaming": 3,
+          "Extinction": 0
+        },
+        "TWF0Y2g6MjA5OA==": {
+          "Team Liquid": 0,
+          "Dallas Fuel": 3
+        },
+        "TWF0Y2g6MjA5OQ==": {
+          "Disguised": 0,
+          "Extinction": 3
+        },
+        "TWF0Y2g6MjEwMA==": {
+          "Dallas Fuel": 3,
+          "LuneX Gaming": 2
+        },
+        "TWF0Y2g6MjEwMQ==": {
+          "Spacestation Gaming": 3,
+          "Extinction": 0
+        },
+        "TWF0Y2g6MjEwMg==": {
+          "Disguised": 3,
+          "Team Liquid": 0
+        },
+        "TWF0Y2g6MjEwMw==": {
+          "Spacestation Gaming": 2,
+          "Dallas Fuel": 3
+        },
+        "TWF0Y2g6MjEwNA==": {
+          "Team Liquid": 3,
+          "LuneX Gaming": 1
+        },
+        "TWF0Y2g6MjEwNQ==": {
+          "Disguised": 1,
+          "LuneX Gaming": 3
+        },
+        "TWF0Y2g6MjEwNg==": {
+          "Dallas Fuel": 3,
+          "Extinction": 0
+        },
+        "TWF0Y2g6MjEwNw==": {
+          "Spacestation Gaming": 3,
+          "Team Liquid": 1
+        },
+        "TWF0Y2g6MjE2NA==": {
+          "Dallas Fuel": 3,
+          "LuneX Gaming": 0
+        },
+        "TWF0Y2g6MjE2NQ==": {
+          "Spacestation Gaming": 3,
+          "Team Liquid": 2
+        },
+        "TWF0Y2g6MjE2Nw==": {
+          "LuneX Gaming": 0,
+          "Team Liquid": 3
+        },
+        "TWF0Y2g6MjE2Ng==": {
+          "Dallas Fuel": 3,
+          "Spacestation Gaming": 1
+        },
+        "TWF0Y2g6MjE2OA==": {
+          "Team Liquid": 0,
+          "Spacestation Gaming": 3
+        },
+        "TWF0Y2g6MjE2OQ==": {
+          "Dallas Fuel": 4,
+          "Spacestation Gaming": 1
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:57.628089+00:00"
+    },
+    "2026-owcs-midseason-championship": {
+      "name": "2026 OWCS MIDSEASON CHAMPIONSHIP",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-midseason-championship",
+      "teams": {
+        "T1": "T1",
+        "ZETA": "ZETA DIVISION",
+        "WBG": "Weibo Gaming",
+        "TM": "Twisted Minds",
+        "9ZG": "9z Globant",
+        "FLC": "Team Falcons",
+        "CR": "Crazy Raccoon",
+        "VL": "VARREL",
+        "TS": "Team Secret",
+        "AG": "All Gamers",
+        "JDG": "JD Gaming",
+        "VP": "Virtus.Pro",
+        "GK": "Geekay Esports",
+        "TL": "Team Liquid",
+        "SSG": "Spacestation Gaming",
+        "DAL": "Dallas Fuel"
+      },
+      "matches": [
+        [
+          "2026-07-29T10:00:00+00:00",
+          "ZETA",
+          2,
+          0,
+          "VL",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T11:10:00+00:00",
+          "CR",
+          2,
+          0,
+          "TS",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T12:30:00+00:00",
+          "GK",
+          2,
+          0,
+          "AG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T13:45:00+00:00",
+          "SSG",
+          2,
+          1,
+          "JDG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T15:20:00+00:00",
+          "T1",
+          1,
+          2,
+          "TM",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T16:15:00+00:00",
+          "WBG",
+          2,
+          1,
+          "TL",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T17:30:00+00:00",
+          "VP",
+          2,
+          0,
+          "9ZG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-29T18:45:00+00:00",
+          "DAL",
+          0,
+          2,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-30T10:00:00+00:00",
+          "CR",
+          2,
+          0,
+          "SSG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-30T10:55:00+00:00",
+          "WBG",
+          2,
+          1,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-30T12:20:00+00:00",
+          "AG",
+          1,
+          2,
+          "VL",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-30T13:30:00+00:00",
+          "TS",
+          0,
+          2,
+          "JDG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-30T14:30:00+00:00",
+          "9ZG",
+          0,
+          2,
+          "T1",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-30T16:15:00+00:00",
+          "TL",
+          0,
+          2,
+          "DAL",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-31T10:00:00+00:00",
+          "VP",
+          0,
+          2,
+          "TM",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-31T11:15:00+00:00",
+          "GK",
+          1,
+          2,
+          "ZETA",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-31T12:30:00+00:00",
+          "FLC",
+          0,
+          2,
+          "T1",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-31T13:45:00+00:00",
+          "SSG",
+          2,
+          1,
+          "VL",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-31T15:00:00+00:00",
+          "VP",
+          0,
+          2,
+          "DAL",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-31T16:15:00+00:00",
+          "GK",
+          2,
+          0,
+          "JDG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-08-01T10:00:00+00:00",
+          "CR",
+          0,
+          3,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-01T11:40:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "DAL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-01T12:55:00+00:00",
+          "WBG",
+          3,
+          1,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-01T14:45:00+00:00",
+          "TM",
+          3,
+          1,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-02T10:00:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-02T11:15:00+00:00",
+          "TM",
+          3,
+          2,
+          "WBG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-02T13:35:00+00:00",
+          "WBG",
+          0,
+          3,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-08-02T15:30:00+00:00",
+          "TM",
+          2,
+          4,
+          "ZETA",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "ZETA"
+        ],
+        [
+          "TM"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "WBG"
+        ],
+        [
+          "CR",
+          "DAL",
+          "GK",
+          "SSG"
+        ],
+        [
+          "JDG",
+          "FLC",
+          "VL",
+          "VP"
+        ],
+        [
+          "9ZG",
+          "AG",
+          "TL",
+          "TS"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjY2MQ==": {
+          "ZETA DIVISION": 2,
+          "VARREL": 0
+        },
+        "TWF0Y2g6MjY2Mg==": {
+          "Crazy Raccoon": 2,
+          "Team Secret": 0
+        },
+        "TWF0Y2g6MjY2Mw==": {
+          "Geekay Esports": 2,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6MjY2NA==": {
+          "Spacestation Gaming": 2,
+          "JD Gaming": 1
+        },
+        "TWF0Y2g6MjY2NQ==": {
+          "T1": 1,
+          "Twisted Minds": 2
+        },
+        "TWF0Y2g6MjY2Ng==": {
+          "Weibo Gaming": 2,
+          "Team Liquid": 1
+        },
+        "TWF0Y2g6MjY2Nw==": {
+          "Virtus.Pro": 2,
+          "9z Globant": 0
+        },
+        "TWF0Y2g6MjY2OA==": {
+          "Dallas Fuel": 0,
+          "Team Falcons": 2
+        },
+        "TWF0Y2g6MjYzNA==": {
+          "Crazy Raccoon": 2,
+          "Spacestation Gaming": 0
+        },
+        "TWF0Y2g6MjYzOQ==": {
+          "Weibo Gaming": 2,
+          "Team Falcons": 1
+        },
+        "TWF0Y2g6MjYzOA==": {
+          "All Gamers": 1,
+          "VARREL": 2
+        },
+        "TWF0Y2g6MjYzNw==": {
+          "Team Secret": 0,
+          "JD Gaming": 2
+        },
+        "TWF0Y2g6MjYzNQ==": {
+          "9z Globant": 0,
+          "T1": 2
+        },
+        "TWF0Y2g6MjYzNg==": {
+          "Team Liquid": 0,
+          "Dallas Fuel": 2
+        },
+        "TWF0Y2g6MjYzMw==": {
+          "Virtus.Pro": 0,
+          "Twisted Minds": 2
+        },
+        "TWF0Y2g6MjY0MA==": {
+          "Geekay Esports": 1,
+          "ZETA DIVISION": 2
+        },
+        "TWF0Y2g6MjY0MQ==": {
+          "Team Falcons": 0,
+          "T1": 2
+        },
+        "TWF0Y2g6MjY0NA==": {
+          "Spacestation Gaming": 2,
+          "VARREL": 1
+        },
+        "TWF0Y2g6MjY0Mg==": {
+          "Virtus.Pro": 0,
+          "Dallas Fuel": 2
+        },
+        "TWF0Y2g6MjY0Mw==": {
+          "Geekay Esports": 2,
+          "JD Gaming": 0
+        },
+        "TWF0Y2g6MjY1Mw==": {
+          "Crazy Raccoon": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjY1Mg==": {
+          "ZETA DIVISION": 3,
+          "Dallas Fuel": 0
+        },
+        "TWF0Y2g6MjY1MQ==": {
+          "Weibo Gaming": 3,
+          "Spacestation Gaming": 1
+        },
+        "TWF0Y2g6MjY0NQ==": {
+          "Twisted Minds": 3,
+          "Geekay Esports": 1
+        },
+        "TWF0Y2g6MjY1OA==": {
+          "ZETA DIVISION": 3,
+          "T1": 0
+        },
+        "TWF0Y2g6MjY1Nw==": {
+          "Twisted Minds": 3,
+          "Weibo Gaming": 2
+        },
+        "TWF0Y2g6MjY1OQ==": {
+          "Weibo Gaming": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjY2MA==": {
+          "Twisted Minds": 2,
+          "ZETA DIVISION": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:58.015374+00:00"
+    },
+    "2026-owcs-emea-stage-2": {
+      "name": "2026 OWCS EMEA STAGE 2",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-emea-stage-2",
+      "teams": {
+        "QAD": "Al Qadsiah",
+        "TM": "Twisted Minds",
+        "VP": "Virtus.Pro",
+        "GK": "Geekay Esports",
+        "1234": "1234",
+        "TLC": "Telacy Esport"
+      },
+      "matches": [
+        [
+          "2026-06-13T17:00:00+00:00",
+          "GK",
+          0,
+          3,
+          "QAD",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T18:20:00+00:00",
+          "TM",
+          0,
+          3,
+          "VP",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T17:00:00+00:00",
+          "QAD",
+          2,
+          3,
+          "1234",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T18:30:00+00:00",
+          "TM",
+          3,
+          1,
+          "TLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T20:25:00+00:00",
+          "VP",
+          3,
+          0,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T17:00:00+00:00",
+          "GK",
+          3,
+          0,
+          "TLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T18:30:00+00:00",
+          "TM",
+          3,
+          2,
+          "1234",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T20:00:00+00:00",
+          "VP",
+          3,
+          2,
+          "QAD",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T17:00:00+00:00",
+          "GK",
+          3,
+          2,
+          "1234",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T18:30:00+00:00",
+          "VP",
+          3,
+          0,
+          "TLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T17:00:00+00:00",
+          "QAD",
+          3,
+          1,
+          "TLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T18:35:00+00:00",
+          "VP",
+          3,
+          0,
+          "1234",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T19:30:00+00:00",
+          "TM",
+          3,
+          2,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T17:00:00+00:00",
+          "1234",
+          3,
+          1,
+          "TLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T18:35:00+00:00",
+          "TM",
+          3,
+          2,
+          "QAD",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-03T17:00:00+00:00",
+          "VP",
+          3,
+          0,
+          "QAD",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-03T18:10:00+00:00",
+          "TM",
+          2,
+          3,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-04T17:00:00+00:00",
+          "QAD",
+          0,
+          3,
+          "TM",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-04T18:30:00+00:00",
+          "VP",
+          3,
+          2,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T17:00:00+00:00",
+          "TM",
+          2,
+          3,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T18:30:00+00:00",
+          "VP",
+          4,
+          3,
+          "GK",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "VP"
+        ],
+        [
+          "GK"
+        ],
+        [
+          "TM"
+        ],
+        [
+          "QAD"
+        ],
+        [
+          "1234"
+        ],
+        [
+          "TLC"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjQ4Mw==": {
+          "Geekay Esports": 0,
+          "Al Qadsiah": 3
+        },
+        "TWF0Y2g6MjQ4NA==": {
+          "Twisted Minds": 0,
+          "Virtus.Pro": 3
+        },
+        "TWF0Y2g6MjQ4NQ==": {
+          "Al Qadsiah": 2,
+          "1234": 3
+        },
+        "TWF0Y2g6MjQ4Ng==": {
+          "Twisted Minds": 3,
+          "Telacy Esport": 1
+        },
+        "TWF0Y2g6MjQ4Nw==": {
+          "Virtus.Pro": 3,
+          "Geekay Esports": 0
+        },
+        "TWF0Y2g6MjQ4OA==": {
+          "Geekay Esports": 3,
+          "Telacy Esport": 0
+        },
+        "TWF0Y2g6MjQ4OQ==": {
+          "Twisted Minds": 3,
+          "1234": 2
+        },
+        "TWF0Y2g6MjQ5MA==": {
+          "Virtus.Pro": 3,
+          "Al Qadsiah": 2
+        },
+        "TWF0Y2g6MjQ5MQ==": {
+          "Geekay Esports": 3,
+          "1234": 2
+        },
+        "TWF0Y2g6MjQ5Mg==": {
+          "Virtus.Pro": 3,
+          "Telacy Esport": 0
+        },
+        "TWF0Y2g6MjQ5Mw==": {
+          "Al Qadsiah": 3,
+          "Telacy Esport": 1
+        },
+        "TWF0Y2g6MjQ5NA==": {
+          "Virtus.Pro": 3,
+          "1234": 0
+        },
+        "TWF0Y2g6MjQ5NQ==": {
+          "Twisted Minds": 3,
+          "Geekay Esports": 2
+        },
+        "TWF0Y2g6MjQ5Ng==": {
+          "1234": 3,
+          "Telacy Esport": 1
+        },
+        "TWF0Y2g6MjQ5Nw==": {
+          "Twisted Minds": 3,
+          "Al Qadsiah": 2
+        },
+        "TWF0Y2g6MjU5NA==": {
+          "Virtus.Pro": 3,
+          "Al Qadsiah": 0
+        },
+        "TWF0Y2g6MjU5NQ==": {
+          "Twisted Minds": 2,
+          "Geekay Esports": 3
+        },
+        "TWF0Y2g6MjU5Ng==": {
+          "Al Qadsiah": 0,
+          "Twisted Minds": 3
+        },
+        "TWF0Y2g6MjU5Nw==": {
+          "Virtus.Pro": 3,
+          "Geekay Esports": 2
+        },
+        "TWF0Y2g6MjU5OA==": {
+          "Twisted Minds": 2,
+          "Geekay Esports": 3
+        },
+        "TWF0Y2g6MjU5OQ==": {
+          "Virtus.Pro": 4,
+          "Geekay Esports": 3
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:58.365126+00:00"
+    },
+    "2026-owcs-emea-stage-1": {
+      "name": "2026 OWCS EMEA STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-emea-stage-1",
+      "teams": {
+        "TM": "Twisted Minds",
+        "VP": "Virtus.Pro",
+        "GK": "Geekay Esports",
+        "QAD": "Al Qadsiah",
+        "AL": "Anyone's Legend",
+        "PEPS": "Team Peps"
+      },
+      "matches": [
+        [
+          "2026-03-21T17:00:00+00:00",
+          "VP",
+          3,
+          1,
+          "QAD",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T18:55:00+00:00",
+          "TM",
+          3,
+          0,
+          "PEPS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T17:00:00+00:00",
+          "TM",
+          3,
+          0,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T18:00:00+00:00",
+          "VP",
+          3,
+          0,
+          "AL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T19:05:00+00:00",
+          "QAD",
+          3,
+          2,
+          "PEPS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T17:00:00+00:00",
+          "QAD",
+          2,
+          3,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T18:55:00+00:00",
+          "TM",
+          3,
+          0,
+          "AL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T20:00:00+00:00",
+          "VP",
+          3,
+          0,
+          "PEPS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T17:00:00+00:00",
+          "PEPS",
+          0,
+          3,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T18:05:00+00:00",
+          "QAD",
+          3,
+          0,
+          "AL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T17:00:00+00:00",
+          "QAD",
+          0,
+          3,
+          "TM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T18:20:00+00:00",
+          "AL",
+          3,
+          2,
+          "PEPS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T20:30:00+00:00",
+          "VP",
+          3,
+          1,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T17:00:00+00:00",
+          "VP",
+          0,
+          3,
+          "TM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T18:30:00+00:00",
+          "AL",
+          2,
+          3,
+          "GK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-10T17:00:00+00:00",
+          "TM",
+          3,
+          0,
+          "QAD",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-10T18:00:00+00:00",
+          "VP",
+          2,
+          3,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-11T17:00:00+00:00",
+          "QAD",
+          0,
+          3,
+          "VP",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-11T18:10:00+00:00",
+          "TM",
+          3,
+          0,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-12T17:00:00+00:00",
+          "VP",
+          3,
+          1,
+          "GK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-12T18:35:00+00:00",
+          "TM",
+          4,
+          1,
+          "VP",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "TM"
+        ],
+        [
+          "VP"
+        ],
+        [
+          "GK"
+        ],
+        [
+          "QAD"
+        ],
+        [
+          "AL"
+        ],
+        [
+          "PEPS"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjEwOA==": {
+          "Virtus.Pro": 3,
+          "Al Qadsiah": 1
+        },
+        "TWF0Y2g6MjEwOQ==": {
+          "Twisted Minds": 3,
+          "Team Peps": 0
+        },
+        "TWF0Y2g6MjExMA==": {
+          "Twisted Minds": 3,
+          "Geekay Esports": 0
+        },
+        "TWF0Y2g6MjExMQ==": {
+          "Virtus.Pro": 3,
+          "Anyone's Legend": 0
+        },
+        "TWF0Y2g6MjExMg==": {
+          "Al Qadsiah": 3,
+          "Team Peps": 2
+        },
+        "TWF0Y2g6MjExMw==": {
+          "Al Qadsiah": 2,
+          "Geekay Esports": 3
+        },
+        "TWF0Y2g6MjExNA==": {
+          "Twisted Minds": 3,
+          "Anyone's Legend": 0
+        },
+        "TWF0Y2g6MjExNQ==": {
+          "Virtus.Pro": 3,
+          "Team Peps": 0
+        },
+        "TWF0Y2g6MjExNg==": {
+          "Team Peps": 0,
+          "Geekay Esports": 3
+        },
+        "TWF0Y2g6MjExNw==": {
+          "Al Qadsiah": 3,
+          "Anyone's Legend": 0
+        },
+        "TWF0Y2g6MjExOA==": {
+          "Al Qadsiah": 0,
+          "Twisted Minds": 3
+        },
+        "TWF0Y2g6MjExOQ==": {
+          "Anyone's Legend": 3,
+          "Team Peps": 2
+        },
+        "TWF0Y2g6MjEyMA==": {
+          "Virtus.Pro": 3,
+          "Geekay Esports": 1
+        },
+        "TWF0Y2g6MjEyMQ==": {
+          "Virtus.Pro": 0,
+          "Twisted Minds": 3
+        },
+        "TWF0Y2g6MjEyMg==": {
+          "Anyone's Legend": 2,
+          "Geekay Esports": 3
+        },
+        "TWF0Y2g6MjE1Mw==": {
+          "Twisted Minds": 3,
+          "Al Qadsiah": 0
+        },
+        "TWF0Y2g6MjE1NA==": {
+          "Virtus.Pro": 2,
+          "Geekay Esports": 3
+        },
+        "TWF0Y2g6MjE1Ng==": {
+          "Al Qadsiah": 0,
+          "Virtus.Pro": 3
+        },
+        "TWF0Y2g6MjE1NQ==": {
+          "Twisted Minds": 3,
+          "Geekay Esports": 0
+        },
+        "TWF0Y2g6MjE1Nw==": {
+          "Virtus.Pro": 3,
+          "Geekay Esports": 1
+        },
+        "TWF0Y2g6MjE1OA==": {
+          "Twisted Minds": 4,
+          "Virtus.Pro": 1
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:58.715452+00:00"
+    },
+    "2026-owcs-china-stage-2": {
+      "name": "2026 OWCS CHINA STAGE 2",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-china-stage-2",
+      "teams": {
+        "SV": "Solus Victorem",
+        "HNG": "HUNENG Gaming",
+        "4AM": "Four Angry Men",
+        "RTZ": "ReturnZ",
+        "WBG": "Weibo Gaming",
+        "AG": "All Gamers",
+        "JDG": "JD Gaming",
+        "KK": "Kitsune Kage"
+      },
+      "matches": [
+        [
+          "2026-06-06T07:00:00+00:00",
+          "SV",
+          2,
+          3,
+          "HNG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-06T09:00:00+00:00",
+          "JDG",
+          3,
+          0,
+          "4AM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-06T11:00:00+00:00",
+          "WBG",
+          3,
+          0,
+          "KK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-06T13:00:00+00:00",
+          "AG",
+          3,
+          0,
+          "RTZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T07:00:00+00:00",
+          "SV",
+          3,
+          0,
+          "KK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T08:25:00+00:00",
+          "4AM",
+          3,
+          0,
+          "RTZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T09:50:00+00:00",
+          "WBG",
+          3,
+          0,
+          "HNG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T11:10:00+00:00",
+          "AG",
+          0,
+          3,
+          "JDG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T07:00:00+00:00",
+          "WBG",
+          1,
+          3,
+          "JDG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T09:00:00+00:00",
+          "SV",
+          3,
+          1,
+          "4AM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T11:00:00+00:00",
+          "AG",
+          3,
+          0,
+          "HNG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T07:00:00+00:00",
+          "4AM",
+          3,
+          0,
+          "KK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T08:20:00+00:00",
+          "HNG",
+          3,
+          0,
+          "RTZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T11:00:00+00:00",
+          "AG",
+          2,
+          3,
+          "SV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T13:00:00+00:00",
+          "HNG",
+          2,
+          3,
+          "4AM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-19T09:00:00+00:00",
+          "4AM",
+          1,
+          3,
+          "HNG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-19T11:00:00+00:00",
+          "WBG",
+          3,
+          1,
+          "SV",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-19T13:00:00+00:00",
+          "JDG",
+          3,
+          2,
+          "AG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-20T09:00:00+00:00",
+          "SV",
+          3,
+          0,
+          "4AM",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-20T10:40:00+00:00",
+          "JDG",
+          3,
+          0,
+          "HNG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-21T09:00:00+00:00",
+          "AG",
+          3,
+          0,
+          "HNG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-21T11:00:00+00:00",
+          "JDG",
+          3,
+          0,
+          "SV",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-21T13:00:00+00:00",
+          "WBG",
+          3,
+          0,
+          "4AM",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-26T09:00:00+00:00",
+          "AG",
+          3,
+          0,
+          "4AM",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-26T10:25:00+00:00",
+          "WBG",
+          3,
+          0,
+          "HNG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-27T09:00:00+00:00",
+          "SV",
+          3,
+          0,
+          "HNG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-27T10:25:00+00:00",
+          "WBG",
+          3,
+          0,
+          "AG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-27T11:55:00+00:00",
+          "JDG",
+          3,
+          0,
+          "4AM",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-28T09:00:00+00:00",
+          "SV",
+          0,
+          3,
+          "AG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-06-28T10:25:00+00:00",
+          "JDG",
+          0,
+          3,
+          "WBG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-07-04T09:00:00+00:00",
+          "WBG",
+          3,
+          0,
+          "SV",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-04T10:35:00+00:00",
+          "JDG",
+          3,
+          0,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-04T12:15:00+00:00",
+          "WBG",
+          3,
+          2,
+          "JDG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T09:00:00+00:00",
+          "SV",
+          0,
+          3,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T11:00:00+00:00",
+          "AG",
+          2,
+          3,
+          "JDG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-05T13:00:00+00:00",
+          "WBG",
+          4,
+          1,
+          "JDG",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "WBG"
+        ],
+        [
+          "JDG"
+        ],
+        [
+          "AG"
+        ],
+        [
+          "SV"
+        ],
+        [
+          "HNG"
+        ],
+        [
+          "4AM"
+        ],
+        [
+          "KK",
+          "RTZ"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjQ3MQ==": {
+          "Solus Victorem": 2,
+          "HUNENG Gaming": 3
+        },
+        "TWF0Y2g6MjQ3Mw==": {
+          "JD Gaming": 3,
+          "Four Angry Men": 0
+        },
+        "TWF0Y2g6MjQ3NA==": {
+          "Weibo Gaming": 3,
+          "Kitsune Kage": 0
+        },
+        "TWF0Y2g6MjQ3NQ==": {
+          "All Gamers": 3,
+          "ReturnZ": 0
+        },
+        "TWF0Y2g6MjQ3Ng==": {
+          "Solus Victorem": 3,
+          "Kitsune Kage": 0
+        },
+        "TWF0Y2g6MjQ3Nw==": {
+          "Four Angry Men": 3,
+          "ReturnZ": 0
+        },
+        "TWF0Y2g6MjQ3OA==": {
+          "Weibo Gaming": 3,
+          "HUNENG Gaming": 0
+        },
+        "TWF0Y2g6MjQ3OQ==": {
+          "All Gamers": 0,
+          "JD Gaming": 3
+        },
+        "TWF0Y2g6MjQ4MA==": {
+          "Weibo Gaming": 1,
+          "JD Gaming": 3
+        },
+        "TWF0Y2g6MjQ4MQ==": {
+          "Solus Victorem": 3,
+          "Four Angry Men": 1
+        },
+        "TWF0Y2g6MjQ4Mg==": {
+          "All Gamers": 3,
+          "HUNENG Gaming": 0
+        },
+        "TWF0Y2g6MjQ5OA==": {
+          "Four Angry Men": 3,
+          "Kitsune Kage": 0
+        },
+        "TWF0Y2g6MjQ5OQ==": {
+          "HUNENG Gaming": 3,
+          "ReturnZ": 0
+        },
+        "TWF0Y2g6MjUwMA==": {
+          "All Gamers": 2,
+          "Solus Victorem": 3
+        },
+        "TWF0Y2g6MjUwMQ==": {
+          "HUNENG Gaming": 2,
+          "Four Angry Men": 3
+        },
+        "TWF0Y2g6MjUyNQ==": {
+          "Four Angry Men": 1,
+          "HUNENG Gaming": 3
+        },
+        "TWF0Y2g6MjUyNg==": {
+          "Weibo Gaming": 3,
+          "Solus Victorem": 1
+        },
+        "TWF0Y2g6MjUyNw==": {
+          "JD Gaming": 3,
+          "All Gamers": 2
+        },
+        "TWF0Y2g6MjUyOA==": {
+          "Solus Victorem": 3,
+          "Four Angry Men": 0
+        },
+        "TWF0Y2g6MjUyOQ==": {
+          "JD Gaming": 3,
+          "HUNENG Gaming": 0
+        },
+        "TWF0Y2g6MjUzMA==": {
+          "All Gamers": 3,
+          "HUNENG Gaming": 0
+        },
+        "TWF0Y2g6MjUzMQ==": {
+          "JD Gaming": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjUzMg==": {
+          "Weibo Gaming": 3,
+          "Four Angry Men": 0
+        },
+        "TWF0Y2g6MjUzMw==": {
+          "All Gamers": 3,
+          "Four Angry Men": 0
+        },
+        "TWF0Y2g6MjUzNA==": {
+          "Weibo Gaming": 3,
+          "HUNENG Gaming": 0
+        },
+        "TWF0Y2g6MjUzNQ==": {
+          "Solus Victorem": 3,
+          "HUNENG Gaming": 0
+        },
+        "TWF0Y2g6MjUzNg==": {
+          "Weibo Gaming": 3,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6MjUzNw==": {
+          "JD Gaming": 3,
+          "Four Angry Men": 0
+        },
+        "TWF0Y2g6MjUzOA==": {
+          "Solus Victorem": 0,
+          "All Gamers": 3
+        },
+        "TWF0Y2g6MjUzOQ==": {
+          "JD Gaming": 0,
+          "Weibo Gaming": 3
+        },
+        "TWF0Y2g6MjU4Mg==": {
+          "Weibo Gaming": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjU4Mw==": {
+          "JD Gaming": 3,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6MjU4NA==": {
+          "Weibo Gaming": 3,
+          "JD Gaming": 2
+        },
+        "TWF0Y2g6MjU4NQ==": {
+          "Solus Victorem": 0,
+          "All Gamers": 3
+        },
+        "TWF0Y2g6MjU4Ng==": {
+          "All Gamers": 2,
+          "JD Gaming": 3
+        },
+        "TWF0Y2g6MjU4Nw==": {
+          "Weibo Gaming": 4,
+          "JD Gaming": 1
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:59.228818+00:00"
+    },
+    "2026-owcs-china-stage-1": {
+      "name": "2026 OWCS CHINA STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-china-stage-1",
+      "teams": {
+        "SV": "Solus Victorem",
+        "NP": "Naïve Piggy",
+        "WBG": "Weibo Gaming",
+        "AG": "All Gamers",
+        "JDG": "JD Gaming",
+        "MT": "Milk Tea",
+        "HE": "Homie E",
+        "DEG": "DEG"
+      },
+      "matches": [
+        [
+          "2026-03-21T07:10:00+00:00",
+          "MT",
+          2,
+          3,
+          "HE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T09:20:00+00:00",
+          "AG",
+          3,
+          0,
+          "DEG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T10:30:00+00:00",
+          "WBG",
+          3,
+          0,
+          "NP",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T11:40:00+00:00",
+          "JDG",
+          3,
+          1,
+          "SV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T07:00:00+00:00",
+          "MT",
+          0,
+          3,
+          "NP",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T08:30:00+00:00",
+          "DEG",
+          0,
+          3,
+          "SV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T09:50:00+00:00",
+          "JDG",
+          3,
+          0,
+          "AG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T11:35:00+00:00",
+          "WBG",
+          3,
+          0,
+          "HE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T07:00:00+00:00",
+          "AG",
+          3,
+          0,
+          "NP",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T08:40:00+00:00",
+          "HE",
+          0,
+          3,
+          "SV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-28T10:10:00+00:00",
+          "WBG",
+          3,
+          0,
+          "JDG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T07:00:00+00:00",
+          "HE",
+          0,
+          3,
+          "MT",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T08:35:00+00:00",
+          "NP",
+          3,
+          1,
+          "DEG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T11:40:00+00:00",
+          "AG",
+          3,
+          0,
+          "SV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-29T12:00:00+00:00",
+          "MT",
+          1,
+          3,
+          "NP",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T09:00:00+00:00",
+          "NP",
+          3,
+          2,
+          "MT",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-04T11:20:00+00:00",
+          "JDG",
+          2,
+          3,
+          "AG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-04T13:45:00+00:00",
+          "WBG",
+          3,
+          0,
+          "SV",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-05T09:00:00+00:00",
+          "AG",
+          3,
+          1,
+          "MT",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-05T11:05:00+00:00",
+          "WBG",
+          3,
+          0,
+          "NP",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-11T09:00:00+00:00",
+          "SV",
+          3,
+          0,
+          "NP",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-11T11:00:00+00:00",
+          "WBG",
+          3,
+          2,
+          "AG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-11T13:00:00+00:00",
+          "JDG",
+          3,
+          0,
+          "MT",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-12T09:00:00+00:00",
+          "SV",
+          3,
+          1,
+          "MT",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-12T11:00:00+00:00",
+          "JDG",
+          3,
+          0,
+          "NP",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-18T09:00:00+00:00",
+          "AG",
+          3,
+          2,
+          "NP",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-18T11:00:00+00:00",
+          "JDG",
+          3,
+          0,
+          "SV",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-18T13:00:00+00:00",
+          "WBG",
+          3,
+          0,
+          "MT",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-19T09:00:00+00:00",
+          "AG",
+          3,
+          0,
+          "SV",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-19T11:00:00+00:00",
+          "WBG",
+          3,
+          1,
+          "JDG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-04-25T09:00:00+00:00",
+          "WBG",
+          3,
+          0,
+          "SV",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-25T10:35:00+00:00",
+          "AG",
+          3,
+          0,
+          "JDG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-25T12:20:00+00:00",
+          "WBG",
+          3,
+          1,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-26T09:00:00+00:00",
+          "SV",
+          0,
+          3,
+          "JDG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-26T10:25:00+00:00",
+          "JDG",
+          2,
+          3,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-26T13:05:00+00:00",
+          "WBG",
+          4,
+          1,
+          "AG",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "WBG"
+        ],
+        [
+          "AG"
+        ],
+        [
+          "JDG"
+        ],
+        [
+          "SV"
+        ],
+        [
+          "NP"
+        ],
+        [
+          "MT"
+        ],
+        [
+          "HE"
+        ],
+        [
+          "DEG"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjEyMw==": {
+          "Milk Tea": 2,
+          "Homie E": 3
+        },
+        "TWF0Y2g6MjEyNA==": {
+          "All Gamers": 3,
+          "DEG": 0
+        },
+        "TWF0Y2g6MjEyNQ==": {
+          "Weibo Gaming": 3,
+          "Naïve Piggy": 0
+        },
+        "TWF0Y2g6MjEyNg==": {
+          "JD Gaming": 3,
+          "Solus Victorem": 1
+        },
+        "TWF0Y2g6MjEyNw==": {
+          "Milk Tea": 0,
+          "Naïve Piggy": 3
+        },
+        "TWF0Y2g6MjEyOA==": {
+          "DEG": 0,
+          "Solus Victorem": 3
+        },
+        "TWF0Y2g6MjEyOQ==": {
+          "JD Gaming": 3,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6MjEzMA==": {
+          "Weibo Gaming": 3,
+          "Homie E": 0
+        },
+        "TWF0Y2g6MjEzMQ==": {
+          "All Gamers": 3,
+          "Naïve Piggy": 0
+        },
+        "TWF0Y2g6MjEzMg==": {
+          "Homie E": 0,
+          "Solus Victorem": 3
+        },
+        "TWF0Y2g6MjEzMw==": {
+          "Weibo Gaming": 3,
+          "JD Gaming": 0
+        },
+        "TWF0Y2g6MjEzNA==": {
+          "Homie E": 0,
+          "Milk Tea": 3
+        },
+        "TWF0Y2g6MjEzNQ==": {
+          "Naïve Piggy": 3,
+          "DEG": 1
+        },
+        "TWF0Y2g6MjEzNg==": {
+          "All Gamers": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjEzNw==": {
+          "Milk Tea": 1,
+          "Naïve Piggy": 3
+        },
+        "TWF0Y2g6MjE1OQ==": {
+          "Naïve Piggy": 3,
+          "Milk Tea": 2
+        },
+        "TWF0Y2g6MjE2MA==": {
+          "JD Gaming": 2,
+          "All Gamers": 3
+        },
+        "TWF0Y2g6MjE2MQ==": {
+          "Weibo Gaming": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjE2Mg==": {
+          "All Gamers": 3,
+          "Milk Tea": 1
+        },
+        "TWF0Y2g6MjE2Mw==": {
+          "Weibo Gaming": 3,
+          "Naïve Piggy": 0
+        },
+        "TWF0Y2g6MjE3MA==": {
+          "Solus Victorem": 3,
+          "Naïve Piggy": 0
+        },
+        "TWF0Y2g6MjE3MQ==": {
+          "Weibo Gaming": 3,
+          "All Gamers": 2
+        },
+        "TWF0Y2g6MjE3Mg==": {
+          "JD Gaming": 3,
+          "Milk Tea": 0
+        },
+        "TWF0Y2g6MjE3Mw==": {
+          "Solus Victorem": 3,
+          "Milk Tea": 1
+        },
+        "TWF0Y2g6MjE3NA==": {
+          "JD Gaming": 3,
+          "Naïve Piggy": 0
+        },
+        "TWF0Y2g6MjE3NQ==": {
+          "All Gamers": 3,
+          "Naïve Piggy": 2
+        },
+        "TWF0Y2g6MjE3Ng==": {
+          "JD Gaming": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjE3Nw==": {
+          "Weibo Gaming": 3,
+          "Milk Tea": 0
+        },
+        "TWF0Y2g6MjE3OA==": {
+          "All Gamers": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjE3OQ==": {
+          "Weibo Gaming": 3,
+          "JD Gaming": 1
+        },
+        "TWF0Y2g6MjE4NA==": {
+          "Weibo Gaming": 3,
+          "Solus Victorem": 0
+        },
+        "TWF0Y2g6MjE4NQ==": {
+          "All Gamers": 3,
+          "JD Gaming": 0
+        },
+        "TWF0Y2g6MjE4Ng==": {
+          "Weibo Gaming": 3,
+          "All Gamers": 1
+        },
+        "TWF0Y2g6MjE4Nw==": {
+          "Solus Victorem": 0,
+          "JD Gaming": 3
+        },
+        "TWF0Y2g6MjE4OA==": {
+          "JD Gaming": 2,
+          "All Gamers": 3
+        },
+        "TWF0Y2g6MjE4OQ==": {
+          "Weibo Gaming": 4,
+          "All Gamers": 1
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:59.613647+00:00"
+    },
+    "2026-owcs-champions-clash": {
+      "name": "2026 OWCS CHAMPIONS CLASH",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-champions-clash",
+      "teams": {
+        "WBG": "Weibo Gaming",
+        "ZETA": "ZETA DIVISION",
+        "CR": "Crazy Raccoon",
+        "TM": "Twisted Minds",
+        "VP": "Virtus.Pro",
+        "SSG": "Spacestation Gaming",
+        "DAL": "Dallas Fuel",
+        "AG": "All Gamers"
+      },
+      "matches": [
+        [
+          "2026-05-22T03:00:00+00:00",
+          "WBG",
+          1,
+          2,
+          "VP",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-22T04:30:00+00:00",
+          "ZETA",
+          2,
+          0,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-22T05:25:00+00:00",
+          "DAL",
+          0,
+          2,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-22T06:25:00+00:00",
+          "TM",
+          2,
+          0,
+          "AG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-22T07:35:00+00:00",
+          "WBG",
+          2,
+          0,
+          "SSG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-22T08:25:00+00:00",
+          "AG",
+          0,
+          2,
+          "DAL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-23T03:00:00+00:00",
+          "TM",
+          0,
+          3,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-23T04:45:00+00:00",
+          "VP",
+          1,
+          3,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-23T06:30:00+00:00",
+          "DAL",
+          1,
+          3,
+          "VP",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-23T08:15:00+00:00",
+          "WBG",
+          1,
+          3,
+          "TM",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-23T10:30:00+00:00",
+          "VP",
+          1,
+          3,
+          "TM",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-24T03:00:00+00:00",
+          "CR",
+          3,
+          1,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-24T05:45:00+00:00",
+          "TM",
+          3,
+          1,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-24T08:40:00+00:00",
+          "CR",
+          4,
+          3,
+          "TM",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "CR"
+        ],
+        [
+          "TM"
+        ],
+        [
+          "ZETA"
+        ],
+        [
+          "VP"
+        ],
+        [
+          "DAL",
+          "WBG"
+        ],
+        [
+          "AG",
+          "SSG"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjMzMg==": {
+          "Weibo Gaming": 1,
+          "Virtus.Pro": 2
+        },
+        "TWF0Y2g6MjMzMw==": {
+          "ZETA DIVISION": 2,
+          "Spacestation Gaming": 0
+        },
+        "TWF0Y2g6MjMzMQ==": {
+          "Dallas Fuel": 0,
+          "Crazy Raccoon": 2
+        },
+        "TWF0Y2g6MjMzMA==": {
+          "Twisted Minds": 2,
+          "All Gamers": 0
+        },
+        "TWF0Y2g6MjMzOA==": {
+          "Weibo Gaming": 2,
+          "Spacestation Gaming": 0
+        },
+        "TWF0Y2g6MjMzNw==": {
+          "All Gamers": 0,
+          "Dallas Fuel": 2
+        },
+        "TWF0Y2g6MjMzNA==": {
+          "Twisted Minds": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjMzNQ==": {
+          "Virtus.Pro": 1,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MjMzOQ==": {
+          "Dallas Fuel": 1,
+          "Virtus.Pro": 3
+        },
+        "TWF0Y2g6MjM0MA==": {
+          "Weibo Gaming": 1,
+          "Twisted Minds": 3
+        },
+        "TWF0Y2g6MjM0MQ==": {
+          "Virtus.Pro": 1,
+          "Twisted Minds": 3
+        },
+        "TWF0Y2g6MjMzNg==": {
+          "Crazy Raccoon": 3,
+          "ZETA DIVISION": 1
+        },
+        "TWF0Y2g6MjM0Mg==": {
+          "Twisted Minds": 3,
+          "ZETA DIVISION": 1
+        },
+        "TWF0Y2g6MjM0Mw==": {
+          "Crazy Raccoon": 4,
+          "Twisted Minds": 3
+        }
+      },
+      "checkedAt": "2026-12-13T07:31:59.934291+00:00"
+    },
+    "2026-owcs-asia-stage-1": {
+      "name": "2026 OWCS ASIA STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-stage-1",
+      "teams": {
+        "T1": "T1",
+        "ZETA": "ZETA DIVISION",
+        "CR": "Crazy Raccoon",
+        "FLC": "Team Falcons",
+        "VL": "VARREL",
+        "PNHB": "Please Not Hero Ban",
+        "E36": "ENTER FORCE.36",
+        "TGG": "The Gatos Guapos"
+      },
+      "matches": [
+        [
+          "2026-05-05T06:00:00+00:00",
+          "ZETA",
+          2,
+          1,
+          "T1",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-05T07:30:00+00:00",
+          "FLC",
+          0,
+          2,
+          "CR",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-05T08:25:00+00:00",
+          "E36",
+          2,
+          0,
+          "TGG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-05T09:30:00+00:00",
+          "VL",
+          2,
+          0,
+          "PNHB",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-05T10:15:00+00:00",
+          "ZETA",
+          2,
+          0,
+          "E36",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-05T11:00:00+00:00",
+          "FLC",
+          2,
+          1,
+          "VL",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-06T06:00:00+00:00",
+          "T1",
+          2,
+          0,
+          "TGG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-06T07:00:00+00:00",
+          "CR",
+          2,
+          0,
+          "PNHB",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-06T07:50:00+00:00",
+          "ZETA",
+          2,
+          0,
+          "TGG",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-06T08:40:00+00:00",
+          "FLC",
+          2,
+          0,
+          "PNHB",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-06T09:25:00+00:00",
+          "T1",
+          2,
+          0,
+          "E36",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-06T10:20:00+00:00",
+          "CR",
+          1,
+          2,
+          "VL",
+          "ROUND_ROBIN_STAGE"
+        ],
+        [
+          "2026-05-09T06:00:00+00:00",
+          "ZETA",
+          3,
+          2,
+          "VL",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-09T08:20:00+00:00",
+          "CR",
+          3,
+          2,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-09T10:40:00+00:00",
+          "ZETA",
+          3,
+          1,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-10T06:00:00+00:00",
+          "VL",
+          0,
+          3,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-10T07:30:00+00:00",
+          "T1",
+          0,
+          3,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-10T08:50:00+00:00",
+          "ZETA",
+          4,
+          3,
+          "CR",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "ZETA"
+        ],
+        [
+          "CR"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "VL"
+        ],
+        [
+          "E36",
+          "FLC"
+        ],
+        [
+          "PNHB",
+          "TGG"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjIzOQ==": {
+          "ZETA DIVISION": 2,
+          "T1": 1
+        },
+        "TWF0Y2g6MjI0MA==": {
+          "Team Falcons": 0,
+          "Crazy Raccoon": 2
+        },
+        "TWF0Y2g6MjI0MQ==": {
+          "ENTER FORCE.36": 2,
+          "The Gatos Guapos": 0
+        },
+        "TWF0Y2g6MjI0Mg==": {
+          "VARREL": 2,
+          "Please Not Hero Ban": 0
+        },
+        "TWF0Y2g6MjI0Mw==": {
+          "ZETA DIVISION": 2,
+          "ENTER FORCE.36": 0
+        },
+        "TWF0Y2g6MjI0NA==": {
+          "Team Falcons": 2,
+          "VARREL": 1
+        },
+        "TWF0Y2g6MjI0NQ==": {
+          "T1": 2,
+          "The Gatos Guapos": 0
+        },
+        "TWF0Y2g6MjI0Ng==": {
+          "Crazy Raccoon": 2,
+          "Please Not Hero Ban": 0
+        },
+        "TWF0Y2g6MjI0Nw==": {
+          "ZETA DIVISION": 2,
+          "The Gatos Guapos": 0
+        },
+        "TWF0Y2g6MjI0OA==": {
+          "Team Falcons": 2,
+          "Please Not Hero Ban": 0
+        },
+        "TWF0Y2g6MjI0OQ==": {
+          "T1": 2,
+          "ENTER FORCE.36": 0
+        },
+        "TWF0Y2g6MjI1MA==": {
+          "Crazy Raccoon": 1,
+          "VARREL": 2
+        },
+        "TWF0Y2g6MjI1MQ==": {
+          "ZETA DIVISION": 3,
+          "VARREL": 2
+        },
+        "TWF0Y2g6MjI1Mg==": {
+          "Crazy Raccoon": 3,
+          "T1": 2
+        },
+        "TWF0Y2g6MjI1Mw==": {
+          "ZETA DIVISION": 3,
+          "Crazy Raccoon": 1
+        },
+        "TWF0Y2g6MjI1NA==": {
+          "VARREL": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjI1NQ==": {
+          "T1": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjI1Ng==": {
+          "ZETA DIVISION": 4,
+          "Crazy Raccoon": 3
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:00.371838+00:00"
+    },
+    "2026-owcs-asia-pacific-stage-2": {
+      "name": "2026 OWCS ASIA - PACIFIC STAGE 2",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-pacific-stage-2",
+      "teams": {
+        "ELMT": "Elemental",
+        "MG3": "MENG GONG 3",
+        "T12": "Trap12",
+        "TS": "Team Secret",
+        "SSE": "SHENGSHI Esports",
+        "NE": "Najdorf Esports"
+      },
+      "matches": [
+        [
+          "2026-06-04T11:00:00+00:00",
+          "ELMT",
+          0,
+          3,
+          "SSE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-04T12:30:00+00:00",
+          "MG3",
+          0,
+          3,
+          "T12",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-04T14:00:00+00:00",
+          "TS",
+          1,
+          3,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-11T11:00:00+00:00",
+          "T12",
+          2,
+          3,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-11T13:05:00+00:00",
+          "TS",
+          3,
+          0,
+          "ELMT",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-11T14:00:00+00:00",
+          "MG3",
+          0,
+          3,
+          "SSE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-18T11:00:00+00:00",
+          "ELMT",
+          1,
+          3,
+          "T12",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-18T12:30:00+00:00",
+          "SSE",
+          3,
+          1,
+          "TS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-18T14:00:00+00:00",
+          "MG3",
+          1,
+          3,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-25T11:00:00+00:00",
+          "T12",
+          0,
+          3,
+          "SSE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-25T12:30:00+00:00",
+          "ELMT",
+          1,
+          3,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-25T14:00:00+00:00",
+          "TS",
+          3,
+          0,
+          "MG3",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-02T11:00:00+00:00",
+          "MG3",
+          0,
+          3,
+          "ELMT",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-02T12:30:00+00:00",
+          "TS",
+          3,
+          0,
+          "T12",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-02T13:45:00+00:00",
+          "SSE",
+          3,
+          1,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-09T11:00:00+00:00",
+          "SSE",
+          3,
+          0,
+          "T12",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-09T12:30:00+00:00",
+          "NE",
+          1,
+          3,
+          "TS",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-09T14:00:00+00:00",
+          "T12",
+          1,
+          3,
+          "NE",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-09T15:30:00+00:00",
+          "SSE",
+          3,
+          4,
+          "TS",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "TS"
+        ],
+        [
+          "SSE"
+        ],
+        [
+          "NE"
+        ],
+        [
+          "T12"
+        ],
+        [
+          "ELMT"
+        ],
+        [
+          "MG3"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjQ1Ng==": {
+          "Elemental": 0,
+          "SHENGSHI Esports": 3
+        },
+        "TWF0Y2g6MjQ1Nw==": {
+          "MENG GONG 3": 0,
+          "Trap12": 3
+        },
+        "TWF0Y2g6MjQ1OA==": {
+          "Team Secret": 1,
+          "Najdorf Esports": 3
+        },
+        "TWF0Y2g6MjQ1OQ==": {
+          "Trap12": 2,
+          "Najdorf Esports": 3
+        },
+        "TWF0Y2g6MjQ2MA==": {
+          "Team Secret": 3,
+          "Elemental": 0
+        },
+        "TWF0Y2g6MjQ2MQ==": {
+          "MENG GONG 3": 0,
+          "SHENGSHI Esports": 3
+        },
+        "TWF0Y2g6MjQ2Mg==": {
+          "Elemental": 1,
+          "Trap12": 3
+        },
+        "TWF0Y2g6MjQ2Mw==": {
+          "SHENGSHI Esports": 3,
+          "Team Secret": 1
+        },
+        "TWF0Y2g6MjQ2NA==": {
+          "MENG GONG 3": 1,
+          "Najdorf Esports": 3
+        },
+        "TWF0Y2g6MjQ2NQ==": {
+          "Trap12": 0,
+          "SHENGSHI Esports": 3
+        },
+        "TWF0Y2g6MjQ2Ng==": {
+          "Elemental": 1,
+          "Najdorf Esports": 3
+        },
+        "TWF0Y2g6MjQ2Nw==": {
+          "Team Secret": 3,
+          "MENG GONG 3": 0
+        },
+        "TWF0Y2g6MjQ2OA==": {
+          "MENG GONG 3": 0,
+          "Elemental": 3
+        },
+        "TWF0Y2g6MjQ2OQ==": {
+          "Team Secret": 3,
+          "Trap12": 0
+        },
+        "TWF0Y2g6MjQ3MA==": {
+          "SHENGSHI Esports": 3,
+          "Najdorf Esports": 1
+        },
+        "TWF0Y2g6MjUwMg==": {
+          "SHENGSHI Esports": 3,
+          "Trap12": 0
+        },
+        "TWF0Y2g6MjUwMw==": {
+          "Najdorf Esports": 1,
+          "Team Secret": 3
+        },
+        "TWF0Y2g6MjUwNQ==": {
+          "Trap12": 1,
+          "Najdorf Esports": 3
+        },
+        "TWF0Y2g6MjUwNA==": {
+          "SHENGSHI Esports": 3,
+          "Team Secret": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:00.960646+00:00"
+    },
+    "2026-owcs-asia-pacific-stage-1": {
+      "name": "2026 OWCS ASIA - PACIFIC STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-pacific-stage-1",
+      "teams": {
+        "QE": "Quasar Esports",
+        "RK": "Rankers",
+        "TGG": "The Gatos Guapos",
+        "FURY": "FURY",
+        "MMY": "MIEMIEYANG",
+        "TS": "Team Secret"
+      },
+      "matches": [
+        [
+          "2026-03-26T11:30:00+00:00",
+          "TS",
+          3,
+          0,
+          "RK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-26T12:40:00+00:00",
+          "MMY",
+          0,
+          3,
+          "TGG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-26T13:50:00+00:00",
+          "FURY",
+          1,
+          3,
+          "QE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-02T11:00:00+00:00",
+          "FURY",
+          0,
+          3,
+          "TGG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-02T12:15:00+00:00",
+          "TS",
+          3,
+          0,
+          "MMY",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-02T13:20:00+00:00",
+          "QE",
+          2,
+          3,
+          "RK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-09T11:00:00+00:00",
+          "FURY",
+          0,
+          3,
+          "RK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-09T12:30:00+00:00",
+          "TGG",
+          3,
+          0,
+          "TS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-09T14:00:00+00:00",
+          "MMY",
+          1,
+          3,
+          "QE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-16T11:00:00+00:00",
+          "TS",
+          3,
+          0,
+          "FURY",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-16T12:30:00+00:00",
+          "QE",
+          0,
+          3,
+          "TGG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-16T14:00:00+00:00",
+          "MMY",
+          2,
+          3,
+          "RK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-23T11:00:00+00:00",
+          "TS",
+          3,
+          0,
+          "QE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-23T12:10:00+00:00",
+          "FURY",
+          3,
+          0,
+          "MMY",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-23T13:30:00+00:00",
+          "TGG",
+          0,
+          3,
+          "RK",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-30T11:00:00+00:00",
+          "TGG",
+          3,
+          1,
+          "QE",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-30T12:30:00+00:00",
+          "TS",
+          3,
+          0,
+          "RK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-30T13:40:00+00:00",
+          "QE",
+          0,
+          3,
+          "RK",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-30T15:00:00+00:00",
+          "TGG",
+          4,
+          1,
+          "TS",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "TGG"
+        ],
+        [
+          "TS"
+        ],
+        [
+          "RK"
+        ],
+        [
+          "QE"
+        ],
+        [
+          "FURY"
+        ],
+        [
+          "MMY"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjEzOA==": {
+          "Team Secret": 3,
+          "Rankers": 0
+        },
+        "TWF0Y2g6MjEzOQ==": {
+          "MIEMIEYANG": 0,
+          "The Gatos Guapos": 3
+        },
+        "TWF0Y2g6MjE0MA==": {
+          "FURY": 1,
+          "Quasar Esports": 3
+        },
+        "TWF0Y2g6MjE0Mw==": {
+          "FURY": 0,
+          "The Gatos Guapos": 3
+        },
+        "TWF0Y2g6MjE0Mg==": {
+          "Team Secret": 3,
+          "MIEMIEYANG": 0
+        },
+        "TWF0Y2g6MjE0MQ==": {
+          "Quasar Esports": 2,
+          "Rankers": 3
+        },
+        "TWF0Y2g6MjE0Ng==": {
+          "FURY": 0,
+          "Rankers": 3
+        },
+        "TWF0Y2g6MjE0NQ==": {
+          "The Gatos Guapos": 3,
+          "Team Secret": 0
+        },
+        "TWF0Y2g6MjE0NA==": {
+          "MIEMIEYANG": 1,
+          "Quasar Esports": 3
+        },
+        "TWF0Y2g6MjE0Nw==": {
+          "Team Secret": 3,
+          "FURY": 0
+        },
+        "TWF0Y2g6MjE0OA==": {
+          "Quasar Esports": 0,
+          "The Gatos Guapos": 3
+        },
+        "TWF0Y2g6MjE0OQ==": {
+          "MIEMIEYANG": 2,
+          "Rankers": 3
+        },
+        "TWF0Y2g6MjE1MA==": {
+          "Team Secret": 3,
+          "Quasar Esports": 0
+        },
+        "TWF0Y2g6MjE1Mg==": {
+          "FURY": 3,
+          "MIEMIEYANG": 0
+        },
+        "TWF0Y2g6MjE1MQ==": {
+          "The Gatos Guapos": 0,
+          "Rankers": 3
+        },
+        "TWF0Y2g6MjMyNg==": {
+          "The Gatos Guapos": 3,
+          "Quasar Esports": 1
+        },
+        "TWF0Y2g6MjMyNw==": {
+          "Team Secret": 3,
+          "Rankers": 0
+        },
+        "TWF0Y2g6MjMyOQ==": {
+          "Quasar Esports": 0,
+          "Rankers": 3
+        },
+        "TWF0Y2g6MjMyOA==": {
+          "The Gatos Guapos": 4,
+          "Team Secret": 1
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:01.275793+00:00"
+    },
+    "2026-owcs-asia-korea-stage-2": {
+      "name": "2026 OWCS ASIA - KOREA STAGE 2",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-korea-stage-2",
+      "teams": {
+        "T1": "T1",
+        "ZETA": "ZETA DIVISION",
+        "CR": "Crazy Raccoon",
+        "FLC": "Team Falcons",
+        "ROZE": "RØDE ZANSIDE GAMING",
+        "O2": "O2 Blast",
+        "CB": "Cheeseburger",
+        "SB": "SuperBad",
+        "PF": "POKER FACE"
+      },
+      "matches": [
+        [
+          "2026-06-05T08:00:00+00:00",
+          "O2",
+          3,
+          0,
+          "ROZE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-05T09:40:00+00:00",
+          "FLC",
+          0,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-05T11:00:00+00:00",
+          "T1",
+          3,
+          2,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-06T06:00:00+00:00",
+          "PF",
+          0,
+          3,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-06T07:30:00+00:00",
+          "T1",
+          3,
+          0,
+          "SB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-06T08:45:00+00:00",
+          "ROZE",
+          0,
+          3,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T06:00:00+00:00",
+          "SB",
+          0,
+          3,
+          "O2",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T07:30:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-07T09:15:00+00:00",
+          "CR",
+          3,
+          0,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-12T08:00:00+00:00",
+          "CB",
+          3,
+          0,
+          "SB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-12T09:30:00+00:00",
+          "O2",
+          0,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-12T11:00:00+00:00",
+          "CR",
+          3,
+          0,
+          "ROZE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T06:00:00+00:00",
+          "PF",
+          0,
+          3,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T07:20:00+00:00",
+          "T1",
+          3,
+          0,
+          "O2",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-13T08:40:00+00:00",
+          "SB",
+          0,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T06:00:00+00:00",
+          "ROZE",
+          3,
+          0,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T07:20:00+00:00",
+          "CR",
+          3,
+          0,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-14T08:35:00+00:00",
+          "FLC",
+          3,
+          2,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-19T08:00:00+00:00",
+          "ROZE",
+          3,
+          1,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-19T09:30:00+00:00",
+          "FLC",
+          3,
+          0,
+          "O2",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-19T11:00:00+00:00",
+          "T1",
+          1,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T06:00:00+00:00",
+          "PF",
+          2,
+          3,
+          "SB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T08:15:00+00:00",
+          "ZETA",
+          3,
+          2,
+          "ROZE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-20T10:35:00+00:00",
+          "CB",
+          0,
+          3,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T06:00:00+00:00",
+          "FLC",
+          3,
+          0,
+          "SB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T07:35:00+00:00",
+          "O2",
+          1,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-21T09:05:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-26T08:00:00+00:00",
+          "CB",
+          1,
+          3,
+          "O2",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-26T10:00:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-26T11:25:00+00:00",
+          "SB",
+          1,
+          3,
+          "ROZE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T06:00:00+00:00",
+          "PF",
+          0,
+          3,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T07:15:00+00:00",
+          "CB",
+          0,
+          3,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-27T08:25:00+00:00",
+          "SB",
+          0,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T06:00:00+00:00",
+          "O2",
+          3,
+          1,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T08:05:00+00:00",
+          "ROZE",
+          0,
+          3,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-28T09:25:00+00:00",
+          "CR",
+          2,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-07-03T08:00:00+00:00",
+          "O2",
+          0,
+          3,
+          "ROZE",
+          "LCQ"
+        ],
+        [
+          "2026-07-03T09:45:00+00:00",
+          "CR",
+          3,
+          1,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-03T11:35:00+00:00",
+          "ZETA",
+          0,
+          3,
+          "T1",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-04T06:00:00+00:00",
+          "CB",
+          3,
+          0,
+          "SB",
+          "LCQ"
+        ],
+        [
+          "2026-07-04T07:40:00+00:00",
+          "CR",
+          3,
+          1,
+          "T1",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-04T09:40:00+00:00",
+          "ZETA",
+          3,
+          2,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-05T06:00:00+00:00",
+          "O2",
+          3,
+          1,
+          "CB",
+          "LCQ"
+        ],
+        [
+          "2026-07-05T07:55:00+00:00",
+          "CR",
+          3,
+          1,
+          "ZETA",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-05T09:50:00+00:00",
+          "T1",
+          3,
+          0,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-07-10T08:00:00+00:00",
+          "ZETA",
+          4,
+          0,
+          "O2",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-10T10:00:00+00:00",
+          "FLC",
+          2,
+          4,
+          "ROZE",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-11T06:00:00+00:00",
+          "CR",
+          4,
+          1,
+          "ROZE",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-11T08:20:00+00:00",
+          "T1",
+          1,
+          4,
+          "ZETA",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-12T06:00:00+00:00",
+          "ROZE",
+          1,
+          4,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-07-12T08:10:00+00:00",
+          "CR",
+          2,
+          4,
+          "ZETA",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "ZETA"
+        ],
+        [
+          "CR"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "ROZE"
+        ],
+        [
+          "O2",
+          "FLC"
+        ],
+        [
+          "CB"
+        ],
+        [
+          "SB"
+        ],
+        [
+          "PF"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjM4Ng==": {
+          "O2 Blast": 3,
+          "RØDE ZANSIDE GAMING": 0
+        },
+        "TWF0Y2g6MjM4Nw==": {
+          "Team Falcons": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjM4OA==": {
+          "T1": 3,
+          "ZETA DIVISION": 2
+        },
+        "TWF0Y2g6MjM4OQ==": {
+          "POKER FACE": 0,
+          "Cheeseburger": 3
+        },
+        "TWF0Y2g6MjM5MA==": {
+          "T1": 3,
+          "SuperBad": 0
+        },
+        "TWF0Y2g6MjM5MQ==": {
+          "RØDE ZANSIDE GAMING": 0,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MjM5Mg==": {
+          "SuperBad": 0,
+          "O2 Blast": 3
+        },
+        "TWF0Y2g6MjM5Mw==": {
+          "ZETA DIVISION": 3,
+          "Cheeseburger": 0
+        },
+        "TWF0Y2g6MjM5NA==": {
+          "Crazy Raccoon": 3,
+          "POKER FACE": 0
+        },
+        "TWF0Y2g6MjM5NQ==": {
+          "Cheeseburger": 3,
+          "SuperBad": 0
+        },
+        "TWF0Y2g6MjM5Ng==": {
+          "O2 Blast": 0,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MjM5Nw==": {
+          "Crazy Raccoon": 3,
+          "RØDE ZANSIDE GAMING": 0
+        },
+        "TWF0Y2g6MjM5OA==": {
+          "POKER FACE": 0,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MjM5OQ==": {
+          "T1": 3,
+          "O2 Blast": 0
+        },
+        "TWF0Y2g6MjQwMA==": {
+          "SuperBad": 0,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MjQwMQ==": {
+          "RØDE ZANSIDE GAMING": 3,
+          "POKER FACE": 0
+        },
+        "TWF0Y2g6MjQwMg==": {
+          "Crazy Raccoon": 3,
+          "Cheeseburger": 0
+        },
+        "TWF0Y2g6MjQwMw==": {
+          "Team Falcons": 3,
+          "T1": 2
+        },
+        "TWF0Y2g6MjQwNA==": {
+          "RØDE ZANSIDE GAMING": 3,
+          "Cheeseburger": 1
+        },
+        "TWF0Y2g6MjQwNQ==": {
+          "Team Falcons": 3,
+          "O2 Blast": 0
+        },
+        "TWF0Y2g6MjQwNg==": {
+          "T1": 1,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjQwNw==": {
+          "POKER FACE": 2,
+          "SuperBad": 3
+        },
+        "TWF0Y2g6MjQwOA==": {
+          "ZETA DIVISION": 3,
+          "RØDE ZANSIDE GAMING": 2
+        },
+        "TWF0Y2g6MjQwOQ==": {
+          "Cheeseburger": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjQxMA==": {
+          "Team Falcons": 3,
+          "SuperBad": 0
+        },
+        "TWF0Y2g6MjQxMQ==": {
+          "O2 Blast": 1,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjQxMg==": {
+          "ZETA DIVISION": 3,
+          "POKER FACE": 0
+        },
+        "TWF0Y2g6MjQxMw==": {
+          "Cheeseburger": 1,
+          "O2 Blast": 3
+        },
+        "TWF0Y2g6MjQxNA==": {
+          "ZETA DIVISION": 3,
+          "Team Falcons": 0
+        },
+        "TWF0Y2g6MjQxNQ==": {
+          "SuperBad": 1,
+          "RØDE ZANSIDE GAMING": 3
+        },
+        "TWF0Y2g6MjQxNg==": {
+          "POKER FACE": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjQxNw==": {
+          "Cheeseburger": 0,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MjQxOA==": {
+          "SuperBad": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MjQxOQ==": {
+          "O2 Blast": 3,
+          "POKER FACE": 1
+        },
+        "TWF0Y2g6MjQyMQ==": {
+          "RØDE ZANSIDE GAMING": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjQyMg==": {
+          "Crazy Raccoon": 2,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MjU2Ng==": {
+          "O2 Blast": 0,
+          "RØDE ZANSIDE GAMING": 3
+        },
+        "TWF0Y2g6MjU2Nw==": {
+          "Crazy Raccoon": 3,
+          "Team Falcons": 1
+        },
+        "TWF0Y2g6MjU3NQ==": {
+          "ZETA DIVISION": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MjU3Ng==": {
+          "Cheeseburger": 3,
+          "SuperBad": 0
+        },
+        "TWF0Y2g6MjU3Nw==": {
+          "Crazy Raccoon": 3,
+          "T1": 1
+        },
+        "TWF0Y2g6MjU3OA==": {
+          "ZETA DIVISION": 3,
+          "Team Falcons": 2
+        },
+        "TWF0Y2g6MjU3OQ==": {
+          "O2 Blast": 3,
+          "Cheeseburger": 1
+        },
+        "TWF0Y2g6MjU4MA==": {
+          "Crazy Raccoon": 3,
+          "ZETA DIVISION": 1
+        },
+        "TWF0Y2g6MjU4MQ==": {
+          "T1": 3,
+          "Team Falcons": 0
+        },
+        "TWF0Y2g6MjYwNg==": {
+          "ZETA DIVISION": 4,
+          "O2 Blast": 0
+        },
+        "TWF0Y2g6MjYwNw==": {
+          "Team Falcons": 2,
+          "RØDE ZANSIDE GAMING": 4
+        },
+        "TWF0Y2g6MjYwOA==": {
+          "Crazy Raccoon": 4,
+          "RØDE ZANSIDE GAMING": 1
+        },
+        "TWF0Y2g6MjYwOQ==": {
+          "T1": 1,
+          "ZETA DIVISION": 4
+        },
+        "TWF0Y2g6MjYxMQ==": {
+          "RØDE ZANSIDE GAMING": 1,
+          "T1": 4
+        },
+        "TWF0Y2g6MjYxMA==": {
+          "Crazy Raccoon": 2,
+          "ZETA DIVISION": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:01.660882+00:00"
+    },
+    "2026-owcs-asia-korea-stage-1": {
+      "name": "2026 OWCS ASIA - KOREA STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-korea-stage-1",
+      "teams": {
+        "ZETA": "ZETA DIVISION",
+        "FLC": "Team Falcons",
+        "CR": "Crazy Raccoon",
+        "T1": "T1",
+        "ZAN": "ZAN",
+        "CB": "Cheeseburger",
+        "PF": "POKER FACE",
+        "RONG": "RØDE ONSIDE GAMING",
+        "NE": "New Era"
+      },
+      "matches": [
+        [
+          "2026-03-20T08:15:00+00:00",
+          "CB",
+          0,
+          3,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-20T09:50:00+00:00",
+          "CR",
+          1,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-20T10:40:00+00:00",
+          "ZAN",
+          2,
+          3,
+          "RONG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T06:00:00+00:00",
+          "NE",
+          0,
+          3,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T07:25:00+00:00",
+          "CB",
+          0,
+          3,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-21T08:40:00+00:00",
+          "ZAN",
+          1,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T06:00:00+00:00",
+          "PF",
+          3,
+          0,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T07:35:00+00:00",
+          "RONG",
+          3,
+          2,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-22T09:40:00+00:00",
+          "ZETA",
+          3,
+          2,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-03T08:05:00+00:00",
+          "CB",
+          0,
+          3,
+          "ZAN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-03T09:25:00+00:00",
+          "PF",
+          0,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-03T10:50:00+00:00",
+          "CR",
+          3,
+          2,
+          "RONG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T06:00:00+00:00",
+          "NE",
+          0,
+          3,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T07:30:00+00:00",
+          "T1",
+          3,
+          0,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-04T08:40:00+00:00",
+          "CR",
+          3,
+          0,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T06:00:00+00:00",
+          "RONG",
+          3,
+          0,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T07:30:00+00:00",
+          "ZAN",
+          0,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-05T09:00:00+00:00",
+          "FLC",
+          3,
+          1,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-10T08:00:00+00:00",
+          "RONG",
+          3,
+          0,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-10T09:30:00+00:00",
+          "FLC",
+          3,
+          0,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-10T11:00:00+00:00",
+          "T1",
+          3,
+          2,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-11T06:00:00+00:00",
+          "NE",
+          0,
+          3,
+          "ZAN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-11T07:30:00+00:00",
+          "ZETA",
+          3,
+          2,
+          "RONG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-11T09:00:00+00:00",
+          "CB",
+          0,
+          3,
+          "T1",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-12T06:00:00+00:00",
+          "FLC",
+          3,
+          0,
+          "ZAN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-12T07:35:00+00:00",
+          "PF",
+          0,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-12T09:00:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-17T08:00:00+00:00",
+          "PF",
+          0,
+          3,
+          "RONG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-17T09:40:00+00:00",
+          "T1",
+          1,
+          3,
+          "ZETA",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-17T11:30:00+00:00",
+          "CR",
+          3,
+          0,
+          "NE",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-18T06:00:00+00:00",
+          "T1",
+          3,
+          0,
+          "ZAN",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-18T07:40:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-18T09:00:00+00:00",
+          "FLC",
+          0,
+          3,
+          "CR",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-19T06:00:00+00:00",
+          "ZAN",
+          3,
+          0,
+          "PF",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-19T07:30:00+00:00",
+          "RONG",
+          2,
+          3,
+          "FLC",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-19T09:20:00+00:00",
+          "NE",
+          0,
+          3,
+          "CB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-24T08:00:00+00:00",
+          "T1",
+          3,
+          0,
+          "ZAN",
+          "LCQ"
+        ],
+        [
+          "2026-04-24T09:45:00+00:00",
+          "ZETA",
+          3,
+          1,
+          "RONG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-04-24T11:40:00+00:00",
+          "CR",
+          3,
+          0,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-04-25T06:00:00+00:00",
+          "PF",
+          2,
+          3,
+          "CB",
+          "LCQ"
+        ],
+        [
+          "2026-04-25T08:20:00+00:00",
+          "ZETA",
+          3,
+          1,
+          "FLC",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-04-25T10:25:00+00:00",
+          "CR",
+          3,
+          0,
+          "RONG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-04-26T06:00:00+00:00",
+          "ZAN",
+          3,
+          0,
+          "CB",
+          "LCQ"
+        ],
+        [
+          "2026-04-26T07:20:00+00:00",
+          "ZETA",
+          3,
+          0,
+          "CR",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-04-26T08:50:00+00:00",
+          "FLC",
+          3,
+          0,
+          "RONG",
+          "PLAYOFFS_SD"
+        ],
+        [
+          "2026-05-01T08:00:00+00:00",
+          "FLC",
+          4,
+          0,
+          "ZAN",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-01T10:00:00+00:00",
+          "RONG",
+          0,
+          4,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-02T06:00:00+00:00",
+          "ZETA",
+          4,
+          2,
+          "T1",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-02T08:00:00+00:00",
+          "CR",
+          1,
+          4,
+          "FLC",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-03T06:00:00+00:00",
+          "T1",
+          1,
+          4,
+          "CR",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-05-03T08:30:00+00:00",
+          "ZETA",
+          4,
+          1,
+          "FLC",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "ZETA"
+        ],
+        [
+          "FLC"
+        ],
+        [
+          "CR"
+        ],
+        [
+          "T1"
+        ],
+        [
+          "RONG",
+          "ZAN"
+        ],
+        [
+          "CB"
+        ],
+        [
+          "PF"
+        ],
+        [
+          "NE"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MTk2Ng==": {
+          "Cheeseburger": 0,
+          "POKER FACE": 3
+        },
+        "TWF0Y2g6MTk2Nw==": {
+          "Crazy Raccoon": 1,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MTk2OA==": {
+          "ZAN": 2,
+          "RØDE ONSIDE GAMING": 3
+        },
+        "TWF0Y2g6MTk2OQ==": {
+          "New Era": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MTk3MA==": {
+          "Cheeseburger": 0,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MTk3MQ==": {
+          "ZAN": 1,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MTk3Mg==": {
+          "POKER FACE": 3,
+          "New Era": 0
+        },
+        "TWF0Y2g6MTk3Mw==": {
+          "RØDE ONSIDE GAMING": 3,
+          "T1": 2
+        },
+        "TWF0Y2g6MTk3NA==": {
+          "ZETA DIVISION": 3,
+          "Team Falcons": 2
+        },
+        "TWF0Y2g6MTk3NQ==": {
+          "Cheeseburger": 0,
+          "ZAN": 3
+        },
+        "TWF0Y2g6MTk3Ng==": {
+          "POKER FACE": 0,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MTk3Nw==": {
+          "Crazy Raccoon": 3,
+          "RØDE ONSIDE GAMING": 2
+        },
+        "TWF0Y2g6MTk3OA==": {
+          "New Era": 0,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MTk3OQ==": {
+          "T1": 3,
+          "POKER FACE": 0
+        },
+        "TWF0Y2g6MTk4MA==": {
+          "Crazy Raccoon": 3,
+          "Cheeseburger": 0
+        },
+        "TWF0Y2g6MTk4MQ==": {
+          "RØDE ONSIDE GAMING": 3,
+          "New Era": 0
+        },
+        "TWF0Y2g6MTk4Mg==": {
+          "ZAN": 0,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MTk4Mw==": {
+          "Team Falcons": 3,
+          "T1": 1
+        },
+        "TWF0Y2g6MTk4NA==": {
+          "RØDE ONSIDE GAMING": 3,
+          "Cheeseburger": 0
+        },
+        "TWF0Y2g6MTk4NQ==": {
+          "Team Falcons": 3,
+          "POKER FACE": 0
+        },
+        "TWF0Y2g6MTk4Ng==": {
+          "T1": 3,
+          "Crazy Raccoon": 2
+        },
+        "TWF0Y2g6MTk4Nw==": {
+          "New Era": 0,
+          "ZAN": 3
+        },
+        "TWF0Y2g6MTk4OA==": {
+          "ZETA DIVISION": 3,
+          "RØDE ONSIDE GAMING": 2
+        },
+        "TWF0Y2g6MTk4OQ==": {
+          "Cheeseburger": 0,
+          "T1": 3
+        },
+        "TWF0Y2g6MTk5MA==": {
+          "Team Falcons": 3,
+          "ZAN": 0
+        },
+        "TWF0Y2g6MTk5MQ==": {
+          "POKER FACE": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MTk5Mg==": {
+          "ZETA DIVISION": 3,
+          "New Era": 0
+        },
+        "TWF0Y2g6MTk5Mw==": {
+          "POKER FACE": 0,
+          "RØDE ONSIDE GAMING": 3
+        },
+        "TWF0Y2g6MTk5NA==": {
+          "T1": 1,
+          "ZETA DIVISION": 3
+        },
+        "TWF0Y2g6MTk5NQ==": {
+          "Crazy Raccoon": 3,
+          "New Era": 0
+        },
+        "TWF0Y2g6MTk5Ng==": {
+          "T1": 3,
+          "ZAN": 0
+        },
+        "TWF0Y2g6MTk5Nw==": {
+          "ZETA DIVISION": 3,
+          "Cheeseburger": 0
+        },
+        "TWF0Y2g6MTk5OA==": {
+          "Team Falcons": 0,
+          "Crazy Raccoon": 3
+        },
+        "TWF0Y2g6MTk5OQ==": {
+          "ZAN": 3,
+          "POKER FACE": 0
+        },
+        "TWF0Y2g6MjAwMA==": {
+          "RØDE ONSIDE GAMING": 2,
+          "Team Falcons": 3
+        },
+        "TWF0Y2g6MjAwMQ==": {
+          "New Era": 0,
+          "Cheeseburger": 3
+        },
+        "TWF0Y2g6MjIyMQ==": {
+          "T1": 3,
+          "ZAN": 0
+        },
+        "TWF0Y2g6MjIyMg==": {
+          "ZETA DIVISION": 3,
+          "RØDE ONSIDE GAMING": 1
+        },
+        "TWF0Y2g6MjIyMw==": {
+          "Crazy Raccoon": 3,
+          "Team Falcons": 0
+        },
+        "TWF0Y2g6MjIyNw==": {
+          "POKER FACE": 2,
+          "Cheeseburger": 3
+        },
+        "TWF0Y2g6MjIyOA==": {
+          "ZETA DIVISION": 3,
+          "Team Falcons": 1
+        },
+        "TWF0Y2g6MjIyOQ==": {
+          "Crazy Raccoon": 3,
+          "RØDE ONSIDE GAMING": 0
+        },
+        "TWF0Y2g6MjIzMA==": {
+          "ZAN": 3,
+          "Cheeseburger": 0
+        },
+        "TWF0Y2g6MjIzMQ==": {
+          "ZETA DIVISION": 3,
+          "Crazy Raccoon": 0
+        },
+        "TWF0Y2g6MjIzMg==": {
+          "Team Falcons": 3,
+          "RØDE ONSIDE GAMING": 0
+        },
+        "TWF0Y2g6MjIzMw==": {
+          "Team Falcons": 4,
+          "ZAN": 0
+        },
+        "TWF0Y2g6MjIzNA==": {
+          "RØDE ONSIDE GAMING": 0,
+          "T1": 4
+        },
+        "TWF0Y2g6MjIzNQ==": {
+          "ZETA DIVISION": 4,
+          "T1": 2
+        },
+        "TWF0Y2g6MjIzNg==": {
+          "Crazy Raccoon": 1,
+          "Team Falcons": 4
+        },
+        "TWF0Y2g6MjIzOA==": {
+          "T1": 1,
+          "Crazy Raccoon": 4
+        },
+        "TWF0Y2g6MjIzNw==": {
+          "ZETA DIVISION": 4,
+          "Team Falcons": 1
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:02.081218+00:00"
+    },
+    "2026-owcs-asia-japan-stage-2": {
+      "name": "2026 OWCS ASIA - JAPAN STAGE 2",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-japan-stage-2",
+      "teams": {
+        "LZ": "Lazuli",
+        "PNHB": "Please Not Hero Ban",
+        "REV": "REVATI",
+        "UWS": "Uwinks",
+        "99D": "99DIVINE",
+        "VL": "VARREL",
+        "E36": "ENTER FORCE.36",
+        "MRG": "MURASH GAMING"
+      },
+      "matches": [
+        [
+          "2026-06-01T09:00:00+00:00",
+          "MRG",
+          3,
+          1,
+          "REV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-01T11:00:00+00:00",
+          "E36",
+          2,
+          3,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-01T13:00:00+00:00",
+          "PNHB",
+          0,
+          3,
+          "VL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-02T09:00:00+00:00",
+          "LZ",
+          2,
+          3,
+          "99D",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-02T11:00:00+00:00",
+          "PNHB",
+          3,
+          2,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-02T13:00:00+00:00",
+          "MRG",
+          0,
+          3,
+          "VL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-08T09:00:00+00:00",
+          "PNHB",
+          3,
+          0,
+          "99D",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-08T11:00:00+00:00",
+          "MRG",
+          3,
+          2,
+          "LZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-08T13:00:00+00:00",
+          "VL",
+          3,
+          0,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-09T09:00:00+00:00",
+          "REV",
+          0,
+          3,
+          "LZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-09T10:10:00+00:00",
+          "PNHB",
+          0,
+          3,
+          "MRG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-09T11:15:00+00:00",
+          "99D",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-15T09:00:00+00:00",
+          "99D",
+          0,
+          3,
+          "MRG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-15T10:20:00+00:00",
+          "REV",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-15T12:00:00+00:00",
+          "VL",
+          3,
+          0,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-16T09:00:00+00:00",
+          "VL",
+          3,
+          0,
+          "LZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-16T11:00:00+00:00",
+          "REV",
+          0,
+          3,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-16T12:00:00+00:00",
+          "E36",
+          3,
+          1,
+          "PNHB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-22T09:00:00+00:00",
+          "99D",
+          1,
+          3,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-22T10:40:00+00:00",
+          "VL",
+          3,
+          0,
+          "REV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-22T11:45:00+00:00",
+          "LZ",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-23T09:00:00+00:00",
+          "MRG",
+          3,
+          1,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-23T10:50:00+00:00",
+          "LZ",
+          1,
+          3,
+          "PNHB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-23T12:25:00+00:00",
+          "99D",
+          3,
+          1,
+          "REV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-24T09:00:00+00:00",
+          "MRG",
+          1,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-24T11:00:00+00:00",
+          "LZ",
+          3,
+          2,
+          "UWS",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-24T12:50:00+00:00",
+          "VL",
+          3,
+          0,
+          "99D",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-24T14:00:00+00:00",
+          "PNHB",
+          3,
+          0,
+          "REV",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-06-29T09:00:00+00:00",
+          "E36",
+          2,
+          4,
+          "MRG",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-06-29T12:20:00+00:00",
+          "VL",
+          4,
+          1,
+          "PNHB",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-06-30T09:00:00+00:00",
+          "E36",
+          4,
+          0,
+          "PNHB",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-06-30T10:50:00+00:00",
+          "MRG",
+          0,
+          4,
+          "VL",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "VL"
+        ],
+        [
+          "MRG"
+        ],
+        [
+          "E36"
+        ],
+        [
+          "PNHB"
+        ],
+        [
+          "UWS"
+        ],
+        [
+          "LZ"
+        ],
+        [
+          "99D"
+        ],
+        [
+          "REV"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjQyMw==": {
+          "MURASH GAMING": 3,
+          "REVATI": 1
+        },
+        "TWF0Y2g6MjQyNA==": {
+          "ENTER FORCE.36": 2,
+          "Uwinks": 3
+        },
+        "TWF0Y2g6MjQyNQ==": {
+          "Please Not Hero Ban": 0,
+          "VARREL": 3
+        },
+        "TWF0Y2g6MjQyNg==": {
+          "Lazuli": 2,
+          "99DIVINE": 3
+        },
+        "TWF0Y2g6MjQyNw==": {
+          "Please Not Hero Ban": 3,
+          "Uwinks": 2
+        },
+        "TWF0Y2g6MjQyOA==": {
+          "MURASH GAMING": 0,
+          "VARREL": 3
+        },
+        "TWF0Y2g6MjQyOQ==": {
+          "Please Not Hero Ban": 3,
+          "99DIVINE": 0
+        },
+        "TWF0Y2g6MjQzMA==": {
+          "MURASH GAMING": 3,
+          "Lazuli": 2
+        },
+        "TWF0Y2g6MjQzMQ==": {
+          "VARREL": 3,
+          "ENTER FORCE.36": 0
+        },
+        "TWF0Y2g6MjQzMg==": {
+          "REVATI": 0,
+          "Lazuli": 3
+        },
+        "TWF0Y2g6MjQzMw==": {
+          "Please Not Hero Ban": 0,
+          "MURASH GAMING": 3
+        },
+        "TWF0Y2g6MjQzNA==": {
+          "99DIVINE": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjQzNQ==": {
+          "99DIVINE": 0,
+          "MURASH GAMING": 3
+        },
+        "TWF0Y2g6MjQzNg==": {
+          "REVATI": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjQzNw==": {
+          "VARREL": 3,
+          "Uwinks": 0
+        },
+        "TWF0Y2g6MjQzOA==": {
+          "VARREL": 3,
+          "Lazuli": 0
+        },
+        "TWF0Y2g6MjQzOQ==": {
+          "REVATI": 0,
+          "Uwinks": 3
+        },
+        "TWF0Y2g6MjQ0MA==": {
+          "ENTER FORCE.36": 3,
+          "Please Not Hero Ban": 1
+        },
+        "TWF0Y2g6MjQ0MQ==": {
+          "99DIVINE": 1,
+          "Uwinks": 3
+        },
+        "TWF0Y2g6MjQ0Mg==": {
+          "VARREL": 3,
+          "REVATI": 0
+        },
+        "TWF0Y2g6MjQ0Mw==": {
+          "Lazuli": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjQ0NA==": {
+          "MURASH GAMING": 3,
+          "Uwinks": 1
+        },
+        "TWF0Y2g6MjQ0NQ==": {
+          "Lazuli": 1,
+          "Please Not Hero Ban": 3
+        },
+        "TWF0Y2g6MjQ0Ng==": {
+          "99DIVINE": 3,
+          "REVATI": 1
+        },
+        "TWF0Y2g6MjQ1Mg==": {
+          "MURASH GAMING": 1,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjQ1Mw==": {
+          "Lazuli": 3,
+          "Uwinks": 2
+        },
+        "TWF0Y2g6MjQ1NA==": {
+          "VARREL": 3,
+          "99DIVINE": 0
+        },
+        "TWF0Y2g6MjQ1NQ==": {
+          "Please Not Hero Ban": 3,
+          "REVATI": 0
+        },
+        "TWF0Y2g6MjUyMQ==": {
+          "ENTER FORCE.36": 2,
+          "MURASH GAMING": 4
+        },
+        "TWF0Y2g6MjUyMg==": {
+          "VARREL": 4,
+          "Please Not Hero Ban": 1
+        },
+        "TWF0Y2g6MjUyNA==": {
+          "ENTER FORCE.36": 4,
+          "Please Not Hero Ban": 0
+        },
+        "TWF0Y2g6MjUyMw==": {
+          "MURASH GAMING": 0,
+          "VARREL": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:02.443135+00:00"
+    },
+    "2026-owcs-asia-japan-stage-1": {
+      "name": "2026 OWCS ASIA - JAPAN STAGE 1",
+      "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-japan-stage-1",
+      "teams": {
+        "E36": "ENTER FORCE.36",
+        "NG": "Nyam Gaming",
+        "99D": "99DIVINE",
+        "VL": "VARREL",
+        "LZ": "Lazuli",
+        "PNHB": "Please Not Hero Ban",
+        "TLM": "Telomere",
+        "TT": "TOKYO TAIYOs"
+      },
+      "matches": [
+        [
+          "2026-03-16T09:00:00+00:00",
+          "PNHB",
+          3,
+          1,
+          "TLM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-16T10:30:00+00:00",
+          "E36",
+          3,
+          0,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-16T12:00:00+00:00",
+          "TT",
+          0,
+          3,
+          "VL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-17T09:00:00+00:00",
+          "LZ",
+          0,
+          3,
+          "99D",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-17T10:30:00+00:00",
+          "PNHB",
+          0,
+          3,
+          "VL",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-17T12:00:00+00:00",
+          "TT",
+          1,
+          3,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-23T09:00:00+00:00",
+          "PNHB",
+          3,
+          0,
+          "LZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-23T10:20:00+00:00",
+          "TT",
+          1,
+          3,
+          "99D",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-23T12:00:00+00:00",
+          "VL",
+          3,
+          1,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-24T09:00:00+00:00",
+          "TLM",
+          0,
+          3,
+          "LZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-24T10:30:00+00:00",
+          "TT",
+          2,
+          3,
+          "PNHB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-24T12:30:00+00:00",
+          "99D",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-30T09:30:00+00:00",
+          "99D",
+          1,
+          3,
+          "PNHB",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-30T10:50:00+00:00",
+          "TLM",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-30T11:55:00+00:00",
+          "VL",
+          3,
+          0,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-31T09:00:00+00:00",
+          "VL",
+          3,
+          0,
+          "LZ",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-31T10:20:00+00:00",
+          "TLM",
+          1,
+          3,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-03-31T12:35:00+00:00",
+          "E36",
+          2,
+          3,
+          "TT",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-06T09:00:00+00:00",
+          "99D",
+          3,
+          1,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-06T10:45:00+00:00",
+          "VL",
+          3,
+          0,
+          "TLM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-06T11:55:00+00:00",
+          "LZ",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-07T09:00:00+00:00",
+          "PNHB",
+          3,
+          0,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-07T10:30:00+00:00",
+          "LZ",
+          1,
+          3,
+          "TT",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-07T12:00:00+00:00",
+          "99D",
+          3,
+          1,
+          "TLM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-08T09:00:00+00:00",
+          "PNHB",
+          0,
+          3,
+          "E36",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-08T10:30:00+00:00",
+          "LZ",
+          3,
+          2,
+          "NG",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-08T12:00:00+00:00",
+          "VL",
+          3,
+          0,
+          "99D",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-08T13:30:00+00:00",
+          "TT",
+          3,
+          0,
+          "TLM",
+          "REGULAR_SEASON"
+        ],
+        [
+          "2026-04-13T09:00:00+00:00",
+          "E36",
+          4,
+          0,
+          "PNHB",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-13T09:35:00+00:00",
+          "VL",
+          4,
+          0,
+          "99D",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-14T09:00:00+00:00",
+          "PNHB",
+          4,
+          0,
+          "99D",
+          "PLAYOFFS"
+        ],
+        [
+          "2026-04-14T10:25:00+00:00",
+          "E36",
+          0,
+          4,
+          "VL",
+          "PLAYOFFS"
+        ]
+      ],
+      "ranks": [
+        [
+          "VL"
+        ],
+        [
+          "E36"
+        ],
+        [
+          "PNHB"
+        ],
+        [
+          "99D"
+        ],
+        [
+          "TT"
+        ],
+        [
+          "NG"
+        ],
+        [
+          "LZ"
+        ],
+        [
+          "TLM"
+        ]
+      ],
+      "results": {
+        "TWF0Y2g6MjAwMg==": {
+          "Please Not Hero Ban": 3,
+          "Telomere": 1
+        },
+        "TWF0Y2g6MjAwMw==": {
+          "ENTER FORCE.36": 3,
+          "Nyam Gaming": 0
+        },
+        "TWF0Y2g6MjAwNA==": {
+          "TOKYO TAIYOs": 0,
+          "VARREL": 3
+        },
+        "TWF0Y2g6MjAwNQ==": {
+          "Lazuli": 0,
+          "99DIVINE": 3
+        },
+        "TWF0Y2g6MjAwNg==": {
+          "Please Not Hero Ban": 0,
+          "VARREL": 3
+        },
+        "TWF0Y2g6MjAwNw==": {
+          "TOKYO TAIYOs": 1,
+          "Nyam Gaming": 3
+        },
+        "TWF0Y2g6MjAwOA==": {
+          "Please Not Hero Ban": 3,
+          "Lazuli": 0
+        },
+        "TWF0Y2g6MjAwOQ==": {
+          "TOKYO TAIYOs": 1,
+          "99DIVINE": 3
+        },
+        "TWF0Y2g6MjAxMA==": {
+          "VARREL": 3,
+          "ENTER FORCE.36": 1
+        },
+        "TWF0Y2g6MjAxMQ==": {
+          "Telomere": 0,
+          "Lazuli": 3
+        },
+        "TWF0Y2g6MjAxMg==": {
+          "TOKYO TAIYOs": 2,
+          "Please Not Hero Ban": 3
+        },
+        "TWF0Y2g6MjAxMw==": {
+          "99DIVINE": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjAxNA==": {
+          "99DIVINE": 1,
+          "Please Not Hero Ban": 3
+        },
+        "TWF0Y2g6MjAxNQ==": {
+          "Telomere": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjAxNg==": {
+          "VARREL": 3,
+          "Nyam Gaming": 0
+        },
+        "TWF0Y2g6MjAxNw==": {
+          "VARREL": 3,
+          "Lazuli": 0
+        },
+        "TWF0Y2g6MjAxOA==": {
+          "Telomere": 1,
+          "Nyam Gaming": 3
+        },
+        "TWF0Y2g6MjAxOQ==": {
+          "ENTER FORCE.36": 2,
+          "TOKYO TAIYOs": 3
+        },
+        "TWF0Y2g6MjAyMA==": {
+          "99DIVINE": 3,
+          "Nyam Gaming": 1
+        },
+        "TWF0Y2g6MjAyMQ==": {
+          "VARREL": 3,
+          "Telomere": 0
+        },
+        "TWF0Y2g6MjAyMg==": {
+          "Lazuli": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjAyMw==": {
+          "Please Not Hero Ban": 3,
+          "Nyam Gaming": 0
+        },
+        "TWF0Y2g6MjAyNA==": {
+          "Lazuli": 1,
+          "TOKYO TAIYOs": 3
+        },
+        "TWF0Y2g6MjAyNQ==": {
+          "99DIVINE": 3,
+          "Telomere": 1
+        },
+        "TWF0Y2g6MjAyNg==": {
+          "Please Not Hero Ban": 0,
+          "ENTER FORCE.36": 3
+        },
+        "TWF0Y2g6MjAyNw==": {
+          "Lazuli": 3,
+          "Nyam Gaming": 2
+        },
+        "TWF0Y2g6MjAyOA==": {
+          "VARREL": 3,
+          "99DIVINE": 0
+        },
+        "TWF0Y2g6MjAyOQ==": {
+          "TOKYO TAIYOs": 3,
+          "Telomere": 0
+        },
+        "TWF0Y2g6MjE4MA==": {
+          "ENTER FORCE.36": 4,
+          "Please Not Hero Ban": 0
+        },
+        "TWF0Y2g6MjE4MQ==": {
+          "VARREL": 4,
+          "99DIVINE": 0
+        },
+        "TWF0Y2g6MjE4Mw==": {
+          "Please Not Hero Ban": 4,
+          "99DIVINE": 0
+        },
+        "TWF0Y2g6MjE4Mg==": {
+          "ENTER FORCE.36": 0,
+          "VARREL": 4
+        }
+      },
+      "checkedAt": "2026-12-13T07:32:02.773892+00:00"
+    }
+  },
+  "pendingEvents": []
 }
