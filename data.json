@@ -2059,7 +2059,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 JP",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-japan-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-18T19:27:55.369716+00:00",
+          "checkedAt": "2026-12-19T18:59:03.628342+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -2085,11 +2085,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-18T19:27:55.369716+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:55.369716+00:00",
+        "matchesCheckedAt": "2026-12-19T18:59:03.628342+00:00",
+        "standingsCheckedAt": "2026-12-19T18:59:03.628342+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-18T19:27:55.369716+00:00",
+        "supplementalCheckedAt": "2026-12-19T18:59:03.628342+00:00",
         "supplementalMatchCount": 32,
         "resolvedMatchCount": 32,
         "unresolvedMatchIds": [],
@@ -2223,7 +2223,7 @@
             "id": "VGVhbToxMQ==",
             "name": "99DIVINE",
             "abbreviation": "99D",
-            "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
+            "logoUrl": "https://assets.owtics.gg/team/99divine-2897c194.webp",
             "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
@@ -2255,7 +2255,7 @@
             "id": "VGVhbToxMQ==",
             "name": "99DIVINE",
             "abbreviation": "99D",
-            "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
+            "logoUrl": "https://assets.owtics.gg/team/99divine-2897c194.webp",
             "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
@@ -2315,7 +2315,7 @@
             "id": "VGVhbToxMQ==",
             "name": "99DIVINE",
             "abbreviation": "99D",
-            "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
+            "logoUrl": "https://assets.owtics.gg/team/99divine-2897c194.webp",
             "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
@@ -2345,7 +2345,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
@@ -2375,7 +2375,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
@@ -2407,7 +2407,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
@@ -2527,7 +2527,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": null,
@@ -2681,7 +2681,7 @@
             "id": "VGVhbToxMQ==",
             "name": "99DIVINE",
             "abbreviation": "99D",
-            "logoUrl": "https://assets.owtics.gg/team/99divine.webp",
+            "logoUrl": "https://assets.owtics.gg/team/99divine-2897c194.webp",
             "detailsUrl": "/esports/team/99divine"
           },
           "group": null,
@@ -2955,7 +2955,7 @@
             "id": "VGVhbTo2MQ==",
             "name": "REVATI",
             "abbreviation": "REV",
-            "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
+            "logoUrl": "https://assets.owtics.gg/team/revati-b99eb600.webp",
             "detailsUrl": "/esports/team/revati"
           },
           "group": null,
@@ -2985,7 +2985,7 @@
             "id": "VGVhbTo2MQ==",
             "name": "REVATI",
             "abbreviation": "REV",
-            "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
+            "logoUrl": "https://assets.owtics.gg/team/revati-b99eb600.webp",
             "detailsUrl": "/esports/team/revati"
           },
           "group": null,
@@ -3015,7 +3015,7 @@
             "id": "VGVhbTo2MQ==",
             "name": "REVATI",
             "abbreviation": "REV",
-            "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
+            "logoUrl": "https://assets.owtics.gg/team/revati-b99eb600.webp",
             "detailsUrl": "/esports/team/revati"
           },
           "group": null,
@@ -3047,7 +3047,7 @@
             "id": "VGVhbTo2MQ==",
             "name": "REVATI",
             "abbreviation": "REV",
-            "logoUrl": "https://assets.owtics.gg/team/revati-f7e675e0.webp",
+            "logoUrl": "https://assets.owtics.gg/team/revati-b99eb600.webp",
             "detailsUrl": "/esports/team/revati"
           },
           "group": null,
@@ -4346,14 +4346,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-18T19:27:50.960103+00:00",
+          "checkedAt": "2026-12-19T18:58:59.499905+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-18T19:27:50.960103+00:00",
+          "checkedAt": "2026-12-19T18:58:59.499905+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -4387,8 +4387,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-18T19:27:50.960103+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:50.960103+00:00",
+        "matchesCheckedAt": "2026-12-19T18:58:59.499905+00:00",
+        "standingsCheckedAt": "2026-12-19T18:58:59.499905+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -5617,14 +5617,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-18T19:27:50.960103+00:00",
+          "checkedAt": "2026-12-19T18:58:59.499905+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-18T19:27:50.960103+00:00",
+          "checkedAt": "2026-12-19T18:58:59.499905+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -5658,8 +5658,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-18T19:27:50.960103+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:50.960103+00:00",
+        "matchesCheckedAt": "2026-12-19T18:58:59.499905+00:00",
+        "standingsCheckedAt": "2026-12-19T18:58:59.499905+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -7871,7 +7871,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 KR",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-korea-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-18T19:27:55.869802+00:00",
+          "checkedAt": "2026-12-19T18:59:04.181469+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -7897,11 +7897,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-18T19:27:55.869802+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:55.869802+00:00",
+        "matchesCheckedAt": "2026-12-19T18:59:04.181469+00:00",
+        "standingsCheckedAt": "2026-12-19T18:59:04.181469+00:00",
         "standingsTeamCount": 9,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-18T19:27:55.869802+00:00",
+        "supplementalCheckedAt": "2026-12-19T18:59:04.181469+00:00",
         "supplementalMatchCount": 51,
         "resolvedMatchCount": 51,
         "unresolvedMatchIds": [],
@@ -7914,7 +7914,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
@@ -7974,7 +7974,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
@@ -8006,7 +8006,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
@@ -8038,7 +8038,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
@@ -8068,7 +8068,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": null,
@@ -8652,7 +8652,7 @@
             "id": "VGVhbToyMzI=",
             "name": "O2 Blast",
             "abbreviation": "O2",
-            "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
+            "logoUrl": "https://assets.owtics.gg/team/o2-blast-6f3b36f4.webp",
             "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
@@ -8682,7 +8682,7 @@
             "id": "VGVhbToyMzI=",
             "name": "O2 Blast",
             "abbreviation": "O2",
-            "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
+            "logoUrl": "https://assets.owtics.gg/team/o2-blast-6f3b36f4.webp",
             "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
@@ -8712,7 +8712,7 @@
             "id": "VGVhbTozNDg=",
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
-            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
+            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-978d668a.webp",
             "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
@@ -8744,7 +8744,7 @@
             "id": "VGVhbToyMzI=",
             "name": "O2 Blast",
             "abbreviation": "O2",
-            "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
+            "logoUrl": "https://assets.owtics.gg/team/o2-blast-6f3b36f4.webp",
             "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
@@ -8774,7 +8774,7 @@
             "id": "VGVhbTozMTM=",
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
-            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
+            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-469d93e8.webp",
             "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
@@ -8806,7 +8806,7 @@
             "id": "VGVhbTozNDg=",
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
-            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
+            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-978d668a.webp",
             "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
@@ -8836,7 +8836,7 @@
             "id": "VGVhbTozNDg=",
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
-            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
+            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-978d668a.webp",
             "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
@@ -8866,7 +8866,7 @@
             "id": "VGVhbTozMTM=",
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
-            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
+            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-469d93e8.webp",
             "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
@@ -8896,7 +8896,7 @@
             "id": "VGVhbTozMTM=",
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
-            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
+            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-469d93e8.webp",
             "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
@@ -8926,7 +8926,7 @@
             "id": "VGVhbTozMTM=",
             "name": "RØDE ZANSIDE GAMING",
             "abbreviation": "ROZE",
-            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-74b45e87.webp",
+            "logoUrl": "https://assets.owtics.gg/team/rde-zanside-gaming-469d93e8.webp",
             "detailsUrl": "/esports/team/rde-zanside-gaming"
           },
           "group": null,
@@ -8956,7 +8956,7 @@
             "id": "VGVhbTozNDg=",
             "name": "SEIJI ESPORTS",
             "abbreviation": "SEJ",
-            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-8efa623d.webp",
+            "logoUrl": "https://assets.owtics.gg/team/seiji-esports-978d668a.webp",
             "detailsUrl": "/esports/team/seiji-esports"
           },
           "group": null,
@@ -8986,7 +8986,7 @@
             "id": "VGVhbToyMzI=",
             "name": "O2 Blast",
             "abbreviation": "O2",
-            "logoUrl": "https://assets.owtics.gg/team/o2-blast-92e3f2cc.webp",
+            "logoUrl": "https://assets.owtics.gg/team/o2-blast-6f3b36f4.webp",
             "detailsUrl": "/esports/team/o2-blast"
           },
           "group": null,
@@ -9018,7 +9018,7 @@
             "id": "VGVhbTo1Nw==",
             "name": "POKER FACE",
             "abbreviation": "PF",
-            "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
+            "logoUrl": "https://assets.owtics.gg/team/poker-face-d08a9aff.webp",
             "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
@@ -9048,7 +9048,7 @@
             "id": "VGVhbTo1Nw==",
             "name": "POKER FACE",
             "abbreviation": "PF",
-            "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
+            "logoUrl": "https://assets.owtics.gg/team/poker-face-d08a9aff.webp",
             "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
@@ -9080,7 +9080,7 @@
             "id": "VGVhbTo1Nw==",
             "name": "POKER FACE",
             "abbreviation": "PF",
-            "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
+            "logoUrl": "https://assets.owtics.gg/team/poker-face-d08a9aff.webp",
             "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
@@ -9110,7 +9110,7 @@
             "id": "VGVhbTo1Nw==",
             "name": "POKER FACE",
             "abbreviation": "PF",
-            "logoUrl": "https://assets.owtics.gg/team/poker-face-14cf97c5.webp",
+            "logoUrl": "https://assets.owtics.gg/team/poker-face-d08a9aff.webp",
             "detailsUrl": "/esports/team/poker-face"
           },
           "group": null,
@@ -10910,7 +10910,7 @@
           "cn-auto-standings-6ad30108ad4833475faf43c2"
         ],
         "sourceUpdatedLabel": "公式更新日時の表示なし",
-        "checkedAt": "2026-12-18T19:27:51.386106+00:00"
+        "checkedAt": "2026-12-19T18:59:00.717946+00:00"
       },
       "events": [
         {
@@ -11020,28 +11020,28 @@
           "title": "中国公式：常规赛-瑞士轮",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6aba339090913e8f755fc7b4",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-18T19:27:51.386106+00:00"
+          "checkedAt": "2026-12-19T18:59:00.717946+00:00"
         },
         {
           "id": "cn-auto-6ad30108ad4833475faf43c2",
           "title": "中国公式：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-18T19:27:51.386106+00:00"
+          "checkedAt": "2026-12-19T18:59:00.717946+00:00"
         },
         {
           "id": "cn-auto-6ae721fdaaa57cd583a8c970",
           "title": "中国公式：季后赛",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=playoffs&match_uuid=6ae721fdaaa57cd583a8c970",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-18T19:27:51.386106+00:00"
+          "checkedAt": "2026-12-19T18:59:00.717946+00:00"
         },
         {
           "id": "cn-auto-standings-6ad30108ad4833475faf43c2",
           "title": "中国公式順位：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/team_statistics?match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-18T19:27:51.386106+00:00"
+          "checkedAt": "2026-12-19T18:59:00.717946+00:00"
         }
       ],
       "platforms": [
@@ -11074,8 +11074,8 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-18T19:27:51.386106+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:51.386106+00:00",
+        "matchesCheckedAt": "2026-12-19T18:59:00.717946+00:00",
+        "standingsCheckedAt": "2026-12-19T18:59:00.717946+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "standingsTeamCount": 6,
         "sourceType": "official"
@@ -11589,18 +11589,18 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 PAC",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-pacific-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-18T19:27:56.269060+00:00",
+          "checkedAt": "2026-12-19T18:59:04.501249+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-12-18T19:27:56.269060+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:56.269060+00:00",
+        "matchesCheckedAt": "2026-12-19T18:59:04.501249+00:00",
+        "standingsCheckedAt": "2026-12-19T18:59:04.501249+00:00",
         "standingsTeamCount": 6,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-18T19:27:56.269060+00:00",
+        "supplementalCheckedAt": "2026-12-19T18:59:04.501249+00:00",
         "supplementalMatchCount": 19,
         "resolvedMatchCount": 19,
         "unresolvedMatchIds": [],
@@ -13130,7 +13130,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 ASIA",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-stage-3-grand-finals",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-18T19:27:56.684494+00:00",
+          "checkedAt": "2026-12-19T18:59:04.711645+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         },
         {
@@ -13138,22 +13138,22 @@
           "title": "WDG公式：OWCS Asia Stage 3日程",
           "url": "https://www.owcsasia.com/competition.js",
           "publisher": "WDG / Overwatch Esports Asia",
-          "checkedAt": "2026-12-18T19:27:57.381992+00:00"
+          "checkedAt": "2026-12-19T18:59:05.609641+00:00"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-12-18T19:27:56.684494+00:00",
-        "standingsCheckedAt": "2026-12-18T19:27:56.684494+00:00",
+        "matchesCheckedAt": "2026-12-19T18:59:04.711645+00:00",
+        "standingsCheckedAt": "2026-12-19T18:59:04.711645+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-18T19:27:56.684494+00:00",
+        "supplementalCheckedAt": "2026-12-19T18:59:04.711645+00:00",
         "supplementalMatchCount": 20,
         "resolvedMatchCount": 20,
         "unresolvedMatchIds": [],
         "supplementalSource": "OWTICS.GG（第三者・補助資料）",
-        "officialScheduleCheckedAt": "2026-12-18T19:27:57.381992+00:00",
+        "officialScheduleCheckedAt": "2026-12-19T18:59:05.609641+00:00",
         "officialScheduleMatchCount": 12,
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false
@@ -13197,7 +13197,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
@@ -13263,7 +13263,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
@@ -13331,7 +13331,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
@@ -13399,7 +13399,7 @@
             "id": "VGVhbToz",
             "name": "ZETA DIVISION",
             "abbreviation": "ZETA",
-            "logoUrl": "https://assets.owtics.gg/team/zeta-division.webp",
+            "logoUrl": "https://assets.owtics.gg/team/zeta-division-0374401c.webp",
             "detailsUrl": "/esports/team/zeta-division"
           },
           "group": {
@@ -13968,7 +13968,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
@@ -14067,7 +14067,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
@@ -14100,7 +14100,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
@@ -14168,7 +14168,7 @@
             "id": "VGVhbTozMjE=",
             "name": "MURASH GAMING",
             "abbreviation": "MRG",
-            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-86abe306.webp",
+            "logoUrl": "https://assets.owtics.gg/team/murash-gaming-98e4af7e.webp",
             "detailsUrl": "/esports/team/murash-gaming"
           },
           "group": {
@@ -14235,8 +14235,8 @@
     }
   },
   "refresh": {
-    "attemptedAt": "2026-12-18T19:27:50.960103+00:00",
-    "completedAt": "2026-12-18T19:28:04.553122+00:00",
+    "attemptedAt": "2026-12-19T18:58:59.499905+00:00",
+    "completedAt": "2026-12-19T18:59:11.546591+00:00",
     "errors": {},
     "aiCalls": 0,
     "automatedRegions": [
@@ -14567,7 +14567,7 @@
           "ZETA DIVISION": 3
         }
       },
-      "checkedAt": "2026-12-18T19:27:57.984913+00:00"
+      "checkedAt": "2026-12-19T18:59:06.218089+00:00"
     },
     "2026-owcs-pre-season-bootcamp": {
       "name": "2026 OWCS Pre-Season Bootcamp",
@@ -14746,7 +14746,7 @@
           "Twisted Minds": 4
         }
       },
-      "checkedAt": "2026-12-18T19:27:58.364669+00:00"
+      "checkedAt": "2026-12-19T18:59:06.513471+00:00"
     },
     "2026-owcs-na-stage-2": {
       "name": "2026 OWCS NA STAGE 2",
@@ -15035,7 +15035,7 @@
           "Dallas Fuel": 4
         }
       },
-      "checkedAt": "2026-12-18T19:27:58.777489+00:00"
+      "checkedAt": "2026-12-19T18:59:06.813871+00:00"
     },
     "2026-owcs-na-stage-1": {
       "name": "2026 OWCS NA STAGE 1",
@@ -15324,7 +15324,7 @@
           "Spacestation Gaming": 1
         }
       },
-      "checkedAt": "2026-12-18T19:27:59.238299+00:00"
+      "checkedAt": "2026-12-19T18:59:07.125318+00:00"
     },
     "2026-owcs-midseason-championship": {
       "name": "2026 OWCS MIDSEASON CHAMPIONSHIP",
@@ -15719,7 +15719,7 @@
           "ZETA DIVISION": 4
         }
       },
-      "checkedAt": "2026-12-18T19:27:59.658094+00:00"
+      "checkedAt": "2026-12-19T18:59:07.457882+00:00"
     },
     "2026-owcs-emea-stage-2": {
       "name": "2026 OWCS EMEA STAGE 2",
@@ -16008,7 +16008,7 @@
           "Geekay Esports": 3
         }
       },
-      "checkedAt": "2026-12-18T19:28:00.030039+00:00"
+      "checkedAt": "2026-12-19T18:59:07.773221+00:00"
     },
     "2026-owcs-emea-stage-1": {
       "name": "2026 OWCS EMEA STAGE 1",
@@ -16297,7 +16297,7 @@
           "Virtus.Pro": 1
         }
       },
-      "checkedAt": "2026-12-18T19:28:00.488180+00:00"
+      "checkedAt": "2026-12-19T18:59:08.368413+00:00"
     },
     "2026-owcs-china-stage-2": {
       "name": "2026 OWCS CHINA STAGE 2",
@@ -16772,7 +16772,7 @@
           "JD Gaming": 1
         }
       },
-      "checkedAt": "2026-12-18T19:28:00.968272+00:00"
+      "checkedAt": "2026-12-19T18:59:08.717446+00:00"
     },
     "2026-owcs-china-stage-1": {
       "name": "2026 OWCS CHINA STAGE 1",
@@ -17249,7 +17249,7 @@
           "All Gamers": 1
         }
       },
-      "checkedAt": "2026-12-18T19:28:01.376889+00:00"
+      "checkedAt": "2026-12-19T18:59:09.062928+00:00"
     },
     "2026-owcs-champions-clash": {
       "name": "2026 OWCS CHAMPIONS CLASH",
@@ -17458,7 +17458,7 @@
           "Twisted Minds": 3
         }
       },
-      "checkedAt": "2026-12-18T19:28:01.784855+00:00"
+      "checkedAt": "2026-12-19T18:59:09.359550+00:00"
     },
     "2026-owcs-asia-stage-1": {
       "name": "2026 OWCS ASIA STAGE 1",
@@ -17715,7 +17715,7 @@
           "Crazy Raccoon": 3
         }
       },
-      "checkedAt": "2026-12-18T19:28:02.174619+00:00"
+      "checkedAt": "2026-12-19T18:59:09.667980+00:00"
     },
     "2026-owcs-asia-pacific-stage-2": {
       "name": "2026 OWCS ASIA - PACIFIC STAGE 2",
@@ -17980,7 +17980,7 @@
           "Team Secret": 4
         }
       },
-      "checkedAt": "2026-12-18T19:28:02.566815+00:00"
+      "checkedAt": "2026-12-19T18:59:09.948068+00:00"
     },
     "2026-owcs-asia-pacific-stage-1": {
       "name": "2026 OWCS ASIA - PACIFIC STAGE 1",
@@ -18245,7 +18245,7 @@
           "Team Secret": 1
         }
       },
-      "checkedAt": "2026-12-18T19:28:02.953741+00:00"
+      "checkedAt": "2026-12-19T18:59:10.227004+00:00"
     },
     "2026-owcs-asia-korea-stage-2": {
       "name": "2026 OWCS ASIA - KOREA STAGE 2",
@@ -18904,7 +18904,7 @@
           "ZETA DIVISION": 4
         }
       },
-      "checkedAt": "2026-12-18T19:28:03.230631+00:00"
+      "checkedAt": "2026-12-19T18:59:10.574569+00:00"
     },
     "2026-owcs-asia-korea-stage-1": {
       "name": "2026 OWCS ASIA - KOREA STAGE 1",
@@ -19563,7 +19563,7 @@
           "Team Falcons": 1
         }
       },
-      "checkedAt": "2026-12-18T19:28:03.697489+00:00"
+      "checkedAt": "2026-12-19T18:59:10.912742+00:00"
     },
     "2026-owcs-asia-japan-stage-2": {
       "name": "2026 OWCS ASIA - JAPAN STAGE 2",
@@ -19992,7 +19992,7 @@
           "VARREL": 4
         }
       },
-      "checkedAt": "2026-12-18T19:28:04.149566+00:00"
+      "checkedAt": "2026-12-19T18:59:11.230715+00:00"
     },
     "2026-owcs-asia-japan-stage-1": {
       "name": "2026 OWCS ASIA - JAPAN STAGE 1",
@@ -20421,7 +20421,7 @@
           "VARREL": 4
         }
       },
-      "checkedAt": "2026-12-18T19:28:04.553105+00:00"
+      "checkedAt": "2026-12-19T18:59:11.546572+00:00"
     }
   },
   "pendingEvents": []
