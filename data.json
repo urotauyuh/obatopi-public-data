@@ -2059,7 +2059,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 JP",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-japan-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-22T20:39:37.480741+00:00",
+          "checkedAt": "2026-12-23T20:25:03.286153+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -2085,11 +2085,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-22T20:39:37.480741+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:37.480741+00:00",
+        "matchesCheckedAt": "2026-12-23T20:25:03.286153+00:00",
+        "standingsCheckedAt": "2026-12-23T20:25:03.286153+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-22T20:39:37.480741+00:00",
+        "supplementalCheckedAt": "2026-12-23T20:25:03.286153+00:00",
         "supplementalMatchCount": 32,
         "resolvedMatchCount": 32,
         "unresolvedMatchIds": [],
@@ -4346,14 +4346,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-22T20:39:32.462460+00:00",
+          "checkedAt": "2026-12-23T20:24:58.555018+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-22T20:39:32.462460+00:00",
+          "checkedAt": "2026-12-23T20:24:58.555018+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -4387,8 +4387,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-22T20:39:32.462460+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:32.462460+00:00",
+        "matchesCheckedAt": "2026-12-23T20:24:58.555018+00:00",
+        "standingsCheckedAt": "2026-12-23T20:24:58.555018+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -5617,14 +5617,14 @@
           "id": "official-schedule-daily",
           "title": "Overwatch Esports公式 日程・結果",
           "url": "https://esports.overwatch.com/en-us/schedule",
-          "checkedAt": "2026-12-22T20:39:32.462460+00:00",
+          "checkedAt": "2026-12-23T20:24:58.555018+00:00",
           "publisher": "Overwatch Esports"
         },
         {
           "id": "official-rankings-daily",
           "title": "Stage 3 Rankings (Updated 10/25)",
           "url": "https://esports.overwatch.com/en-us/rankings",
-          "checkedAt": "2026-12-22T20:39:32.462460+00:00",
+          "checkedAt": "2026-12-23T20:24:58.555018+00:00",
           "publisher": "Overwatch Esports",
           "note": "公式掲載表「Stage 3 Rankings (Updated 10/25)」の順序・勝敗です。以後のプレーオフ結果から順位を再計算していません。"
         }
@@ -5658,8 +5658,8 @@
       "updateStatus": {
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
-        "matchesCheckedAt": "2026-12-22T20:39:32.462460+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:32.462460+00:00",
+        "matchesCheckedAt": "2026-12-23T20:24:58.555018+00:00",
+        "standingsCheckedAt": "2026-12-23T20:24:58.555018+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "unresolvedOfficialMatches": [],
         "liveTrackingConfigured": false
@@ -7871,7 +7871,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 KR",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-korea-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-22T20:39:38.058691+00:00",
+          "checkedAt": "2026-12-23T20:25:03.785368+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
@@ -7897,11 +7897,11 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-22T20:39:38.058691+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:38.058691+00:00",
+        "matchesCheckedAt": "2026-12-23T20:25:03.785368+00:00",
+        "standingsCheckedAt": "2026-12-23T20:25:03.785368+00:00",
         "standingsTeamCount": 9,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-22T20:39:38.058691+00:00",
+        "supplementalCheckedAt": "2026-12-23T20:25:03.785368+00:00",
         "supplementalMatchCount": 51,
         "resolvedMatchCount": 51,
         "unresolvedMatchIds": [],
@@ -10910,7 +10910,7 @@
           "cn-auto-standings-6ad30108ad4833475faf43c2"
         ],
         "sourceUpdatedLabel": "公式更新日時の表示なし",
-        "checkedAt": "2026-12-22T20:39:32.955507+00:00"
+        "checkedAt": "2026-12-23T20:24:59.004332+00:00"
       },
       "events": [
         {
@@ -11020,28 +11020,28 @@
           "title": "中国公式：常规赛-瑞士轮",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6aba339090913e8f755fc7b4",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-22T20:39:32.955507+00:00"
+          "checkedAt": "2026-12-23T20:24:59.004332+00:00"
         },
         {
           "id": "cn-auto-6ad30108ad4833475faf43c2",
           "title": "中国公式：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=regular&match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-22T20:39:32.955507+00:00"
+          "checkedAt": "2026-12-23T20:24:59.004332+00:00"
         },
         {
           "id": "cn-auto-6ae721fdaaa57cd583a8c970",
           "title": "中国公式：季后赛",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/match_list?comp_type=S3&year=2026&game_type=playoffs&match_uuid=6ae721fdaaa57cd583a8c970",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-22T20:39:32.955507+00:00"
+          "checkedAt": "2026-12-23T20:24:59.004332+00:00"
         },
         {
           "id": "cn-auto-standings-6ad30108ad4833475faf43c2",
           "title": "中国公式順位：常规赛-单循环",
           "url": "https://webapi.blizzard.cn/ow-game-center-server-release-app/team_statistics?match_uuid=6ad30108ad4833475faf43c2",
           "publisher": "Blizzard Entertainment / NetEase",
-          "checkedAt": "2026-12-22T20:39:32.955507+00:00"
+          "checkedAt": "2026-12-23T20:24:59.004332+00:00"
         }
       ],
       "platforms": [
@@ -11074,8 +11074,8 @@
         "mode": "daily-program",
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false,
-        "matchesCheckedAt": "2026-12-22T20:39:32.955507+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:32.955507+00:00",
+        "matchesCheckedAt": "2026-12-23T20:24:59.004332+00:00",
+        "standingsCheckedAt": "2026-12-23T20:24:59.004332+00:00",
         "rosterCheckedAt": "2026-10-24T20:47:32.036020+00:00",
         "standingsTeamCount": 6,
         "sourceType": "official"
@@ -11589,18 +11589,18 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 PAC",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-pacific-stage-3",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-22T20:39:38.539044+00:00",
+          "checkedAt": "2026-12-23T20:25:04.244866+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-12-22T20:39:38.539044+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:38.539044+00:00",
+        "matchesCheckedAt": "2026-12-23T20:25:04.244866+00:00",
+        "standingsCheckedAt": "2026-12-23T20:25:04.244866+00:00",
         "standingsTeamCount": 6,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-22T20:39:38.539044+00:00",
+        "supplementalCheckedAt": "2026-12-23T20:25:04.244866+00:00",
         "supplementalMatchCount": 19,
         "resolvedMatchCount": 19,
         "unresolvedMatchIds": [],
@@ -13130,7 +13130,7 @@
           "title": "OWTICS.GG補助資料：2026 Stage 3 ASIA",
           "url": "https://owtics.gg/en-US/esports/tournament/2026-owcs-asia-stage-3-grand-finals",
           "publisher": "OWTICS.GG（第三者・補助資料）",
-          "checkedAt": "2026-12-22T20:39:39.031758+00:00",
+          "checkedAt": "2026-12-23T20:25:04.746766+00:00",
           "note": "公式順位表ではありません。公開構造化データを取得。"
         },
         {
@@ -13138,22 +13138,22 @@
           "title": "WDG公式：OWCS Asia Stage 3日程",
           "url": "https://www.owcsasia.com/competition.js",
           "publisher": "WDG / Overwatch Esports Asia",
-          "checkedAt": "2026-12-22T20:39:40.942783+00:00"
+          "checkedAt": "2026-12-23T20:25:07.744195+00:00"
         }
       ],
       "platforms": [],
       "updateStatus": {
         "mode": "daily-program",
-        "matchesCheckedAt": "2026-12-22T20:39:39.031758+00:00",
-        "standingsCheckedAt": "2026-12-22T20:39:39.031758+00:00",
+        "matchesCheckedAt": "2026-12-23T20:25:04.746766+00:00",
+        "standingsCheckedAt": "2026-12-23T20:25:04.746766+00:00",
         "standingsTeamCount": 8,
         "sourceType": "third_party",
-        "supplementalCheckedAt": "2026-12-22T20:39:39.031758+00:00",
+        "supplementalCheckedAt": "2026-12-23T20:25:04.746766+00:00",
         "supplementalMatchCount": 20,
         "resolvedMatchCount": 20,
         "unresolvedMatchIds": [],
         "supplementalSource": "OWTICS.GG（第三者・補助資料）",
-        "officialScheduleCheckedAt": "2026-12-22T20:39:40.942783+00:00",
+        "officialScheduleCheckedAt": "2026-12-23T20:25:07.744195+00:00",
         "officialScheduleMatchCount": 12,
         "automaticRefreshConfigured": true,
         "liveTrackingConfigured": false
@@ -14235,8 +14235,8 @@
     }
   },
   "refresh": {
-    "attemptedAt": "2026-12-22T20:39:32.462460+00:00",
-    "completedAt": "2026-12-22T20:39:49.299645+00:00",
+    "attemptedAt": "2026-12-23T20:24:58.555018+00:00",
+    "completedAt": "2026-12-23T20:25:15.338858+00:00",
     "errors": {},
     "aiCalls": 0,
     "automatedRegions": [
@@ -14567,7 +14567,7 @@
           "ZETA DIVISION": 3
         }
       },
-      "checkedAt": "2026-12-22T20:39:41.860590+00:00"
+      "checkedAt": "2026-12-23T20:25:08.516096+00:00"
     },
     "2026-owcs-pre-season-bootcamp": {
       "name": "2026 OWCS Pre-Season Bootcamp",
@@ -14746,7 +14746,7 @@
           "Twisted Minds": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:42.270619+00:00"
+      "checkedAt": "2026-12-23T20:25:08.885129+00:00"
     },
     "2026-owcs-na-stage-2": {
       "name": "2026 OWCS NA STAGE 2",
@@ -15035,7 +15035,7 @@
           "Dallas Fuel": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:42.878869+00:00"
+      "checkedAt": "2026-12-23T20:25:09.264267+00:00"
     },
     "2026-owcs-na-stage-1": {
       "name": "2026 OWCS NA STAGE 1",
@@ -15324,7 +15324,7 @@
           "Spacestation Gaming": 1
         }
       },
-      "checkedAt": "2026-12-22T20:39:43.296073+00:00"
+      "checkedAt": "2026-12-23T20:25:09.670986+00:00"
     },
     "2026-owcs-midseason-championship": {
       "name": "2026 OWCS MIDSEASON CHAMPIONSHIP",
@@ -15719,7 +15719,7 @@
           "ZETA DIVISION": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:43.776739+00:00"
+      "checkedAt": "2026-12-23T20:25:10.057643+00:00"
     },
     "2026-owcs-emea-stage-2": {
       "name": "2026 OWCS EMEA STAGE 2",
@@ -16008,7 +16008,7 @@
           "Geekay Esports": 3
         }
       },
-      "checkedAt": "2026-12-22T20:39:44.154421+00:00"
+      "checkedAt": "2026-12-23T20:25:10.468144+00:00"
     },
     "2026-owcs-emea-stage-1": {
       "name": "2026 OWCS EMEA STAGE 1",
@@ -16297,7 +16297,7 @@
           "Virtus.Pro": 1
         }
       },
-      "checkedAt": "2026-12-22T20:39:44.533715+00:00"
+      "checkedAt": "2026-12-23T20:25:10.935047+00:00"
     },
     "2026-owcs-china-stage-2": {
       "name": "2026 OWCS CHINA STAGE 2",
@@ -16772,7 +16772,7 @@
           "JD Gaming": 1
         }
       },
-      "checkedAt": "2026-12-22T20:39:45.083674+00:00"
+      "checkedAt": "2026-12-23T20:25:11.363094+00:00"
     },
     "2026-owcs-china-stage-1": {
       "name": "2026 OWCS CHINA STAGE 1",
@@ -17249,7 +17249,7 @@
           "All Gamers": 1
         }
       },
-      "checkedAt": "2026-12-22T20:39:45.421160+00:00"
+      "checkedAt": "2026-12-23T20:25:11.830064+00:00"
     },
     "2026-owcs-champions-clash": {
       "name": "2026 OWCS CHAMPIONS CLASH",
@@ -17458,7 +17458,7 @@
           "Twisted Minds": 3
         }
       },
-      "checkedAt": "2026-12-22T20:39:45.707456+00:00"
+      "checkedAt": "2026-12-23T20:25:12.270363+00:00"
     },
     "2026-owcs-asia-stage-1": {
       "name": "2026 OWCS ASIA STAGE 1",
@@ -17715,7 +17715,7 @@
           "Crazy Raccoon": 3
         }
       },
-      "checkedAt": "2026-12-22T20:39:46.280921+00:00"
+      "checkedAt": "2026-12-23T20:25:12.662327+00:00"
     },
     "2026-owcs-asia-pacific-stage-2": {
       "name": "2026 OWCS ASIA - PACIFIC STAGE 2",
@@ -17980,7 +17980,7 @@
           "Team Secret": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:46.737108+00:00"
+      "checkedAt": "2026-12-23T20:25:13.055413+00:00"
     },
     "2026-owcs-asia-pacific-stage-1": {
       "name": "2026 OWCS ASIA - PACIFIC STAGE 1",
@@ -18245,7 +18245,7 @@
           "Team Secret": 1
         }
       },
-      "checkedAt": "2026-12-22T20:39:47.183237+00:00"
+      "checkedAt": "2026-12-23T20:25:13.436792+00:00"
     },
     "2026-owcs-asia-korea-stage-2": {
       "name": "2026 OWCS ASIA - KOREA STAGE 2",
@@ -18904,7 +18904,7 @@
           "ZETA DIVISION": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:47.813967+00:00"
+      "checkedAt": "2026-12-23T20:25:13.978504+00:00"
     },
     "2026-owcs-asia-korea-stage-1": {
       "name": "2026 OWCS ASIA - KOREA STAGE 1",
@@ -19563,7 +19563,7 @@
           "Team Falcons": 1
         }
       },
-      "checkedAt": "2026-12-22T20:39:48.381286+00:00"
+      "checkedAt": "2026-12-23T20:25:14.472696+00:00"
     },
     "2026-owcs-asia-japan-stage-2": {
       "name": "2026 OWCS ASIA - JAPAN STAGE 2",
@@ -19992,7 +19992,7 @@
           "VARREL": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:48.829940+00:00"
+      "checkedAt": "2026-12-23T20:25:14.897475+00:00"
     },
     "2026-owcs-asia-japan-stage-1": {
       "name": "2026 OWCS ASIA - JAPAN STAGE 1",
@@ -20421,7 +20421,7 @@
           "VARREL": 4
         }
       },
-      "checkedAt": "2026-12-22T20:39:49.299630+00:00"
+      "checkedAt": "2026-12-23T20:25:15.338843+00:00"
     }
   },
   "pendingEvents": []
